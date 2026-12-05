@@ -1,0 +1,1033 @@
+{
+ "run_id": "7bb36203e733f278",
+ "kind": "REAL_HARDWARE",
+ "label": "REAL camera + REAL ESP32 servos (hardware run)",
+ "started_utc": "2026-09-29T22:28:11Z",
+ "software": {
+  "version": "1.0.0-softwareonly",
+  "source_sha256": "1c87cc00db6fdf97f760e8631c9ffd588c17af9f3e6b2a5613717c6c7d2fe08c",
+  "source_files": 55,
+  "python": "3.13.3",
+  "opencv": "5.0.0",
+  "numpy": "2.2.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "codex_firmware_core_sha256": "8c112e680c25963ae67ab8988ca04d8b58cc59cd36a39d14229ed352cb6451ef",
+  "darkhorse_runtime": {
+   "runtime_sha256": "d337b9a98e510b2b669469f0c49cd5aa9ed64b94890c71c3b7ef2f163cac14d0",
+   "source_commit": "b110a7df916ea7a745a9f1fe6b0661360a01232f",
+   "source_branch": "darkhorse/runtime-bridge",
+   "source_dirty": false
+  },
+  "git": {
+   "commit": "d3d0a3bf0f29f5302919c6eee71e3655111611bb",
+   "dirty": true
+  }
+ },
+ "config_sha256": "e298e3e8beb66c821562fee27c824b52e17624218dbedef43e996fb8a86db78a",
+ "camera": {
+  "source": "PHONE_SCRCPY",
+  "label": "PHONE CAMERA",
+  "camera_id": "PHONE-SERIAL-REDACTED:0",
+  "device": "adb PHONE-SERIAL-REDACTED camera 0",
+  "orientation": {
+   "rotation": 0,
+   "flip_h": false,
+   "flip_v": false
+  },
+  "requested": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0
+  },
+  "actual": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30.0
+  }
+ },
+ "actuator": {
+  "protocol": "cardboard",
+  "port": "/dev/cu.usbserial-5A770550981",
+  "kind": "REAL_ESP32",
+  "gimbal": "CARDBOARD backup (test firmware)",
+  "mock_is": null,
+  "camera_moves_with_commands": true
+ },
+ "tracker_mode": "darkhorse",
+ "search_mode": "hold",
+ "calibration_profile": "DEFAULT",
+ "seed": null,
+ "phone": {
+  "usb_visible": true,
+  "usb": {
+   "name": "realme P3 5G",
+   "vendor_id": 8921,
+   "product_id": 10089,
+   "serial": "PHONE-SERIAL-REDACTED",
+   "vendor_name": "realme",
+   "speed": "480 Mb/s",
+   "location": "0x01100000"
+  },
+  "usb_all": [
+   {
+    "name": "realme P3 5G",
+    "vendor_id": 8921,
+    "product_id": 10089,
+    "serial": "PHONE-SERIAL-REDACTED",
+    "vendor_name": "realme",
+    "speed": "480 Mb/s",
+    "location": "0x01100000"
+   }
+  ],
+  "adb": "YES",
+  "adb_detail": null,
+  "adb_serial": "PHONE-SERIAL-REDACTED",
+  "model": "RMX5070",
+  "android": "16",
+  "sdk": "36",
+  "usb_config": "adb",
+  "webcam_app": true,
+  "uvc": false,
+  "uvc_camera": null,
+  "back_camera": "YES",
+  "back_camera_detail": "id 0 4096x3072, id 2 1600x1200, id 3 4096x3072",
+  "cameras": [
+   {
+    "id": "0",
+    "facing": "back",
+    "max_size": [
+     4096,
+     3072
+    ],
+    "fps": [
+     10,
+     15,
+     24,
+     30
+    ],
+    "sizes": [
+     [
+      4096,
+      3072
+     ],
+     [
+      3648,
+      2736
+     ],
+     [
+      3840,
+      2160
+     ],
+     [
+      3280,
+      2464
+     ],
+     [
+      3264,
+      2448
+     ],
+     [
+      3840,
+      1644
+     ],
+     [
+      3280,
+      1856
+     ],
+     [
+      3264,
+      1836
+     ],
+     [
+      3264,
+      1486
+     ],
+     [
+      2304,
+      1728
+     ],
+     [
+      2560,
+      1440
+     ],
+     [
+      2304,
+      1296
+     ],
+     [
+      1728,
+      1728
+     ],
+     [
+      1920,
+      1440
+     ],
+     [
+      2520,
+      1080
+     ],
+     [
+      2400,
+      1080
+     ],
+     [
+      2376,
+      1080
+     ],
+     [
+      2304,
+      1080
+     ],
+     [
+      2304,
+      1048
+     ],
+     [
+      2160,
+      1080
+     ],
+     [
+      1920,
+      1080
+     ],
+     [
+      1440,
+      1080
+     ],
+     [
+      1200,
+      1200
+     ],
+     [
+      1600,
+      800
+     ],
+     [
+      1728,
+      720
+     ],
+     [
+      1280,
+      960
+     ],
+     [
+      1080,
+      1080
+     ],
+     [
+      1608,
+      720
+     ],
+     [
+      1584,
+      720
+     ],
+     [
+      1280,
+      720
+     ],
+     [
+      960,
+      960
+     ],
+     [
+      1024,
+      768
+     ],
+     [
+      960,
+      720
+     ],
+     [
+      1188,
+      540
+     ],
+     [
+      864,
+      480
+     ],
+     [
+      720,
+      540
+     ],
+     [
+      720,
+      480
+     ],
+     [
+      800,
+      400
+     ],
+     [
+      640,
+      480
+     ],
+     [
+      792,
+      360
+     ],
+     [
+      640,
+      360
+     ],
+     [
+      480,
+      480
+     ],
+     [
+      640,
+      290
+     ],
+     [
+      352,
+      288
+     ],
+     [
+      320,
+      240
+     ],
+     [
+      176,
+      144
+     ]
+    ],
+    "high_speed": [
+     [
+      1280,
+      720
+     ],
+     [
+      720,
+      480
+     ],
+     [
+      640,
+      480
+     ],
+     [
+      1920,
+      1080
+     ]
+    ]
+   },
+   {
+    "id": "1",
+    "facing": "front",
+    "max_size": [
+     2304,
+     1728
+    ],
+    "fps": [
+     10,
+     15,
+     24,
+     30
+    ],
+    "sizes": [
+     [
+      2304,
+      1728
+     ],
+     [
+      2304,
+      1296
+     ],
+     [
+      1728,
+      1728
+     ],
+     [
+      1920,
+      1440
+     ],
+     [
+      2304,
+      1080
+     ],
+     [
+      2304,
+      1048
+     ],
+     [
+      2160,
+      1080
+     ],
+     [
+      1920,
+      1080
+     ],
+     [
+      1440,
+      1080
+     ],
+     [
+      1200,
+      1200
+     ],
+     [
+      1600,
+      800
+     ],
+     [
+      1728,
+      720
+     ],
+     [
+      1280,
+      960
+     ],
+     [
+      1080,
+      1080
+     ],
+     [
+      1608,
+      720
+     ],
+     [
+      1584,
+      720
+     ],
+     [
+      1280,
+      720
+     ],
+     [
+      960,
+      960
+     ],
+     [
+      1024,
+      768
+     ],
+     [
+      960,
+      720
+     ],
+     [
+      1188,
+      540
+     ],
+     [
+      864,
+      480
+     ],
+     [
+      720,
+      540
+     ],
+     [
+      720,
+      480
+     ],
+     [
+      800,
+      400
+     ],
+     [
+      640,
+      480
+     ],
+     [
+      792,
+      360
+     ],
+     [
+      640,
+      360
+     ],
+     [
+      480,
+      480
+     ],
+     [
+      640,
+      290
+     ],
+     [
+      352,
+      288
+     ],
+     [
+      320,
+      240
+     ],
+     [
+      176,
+      144
+     ]
+    ],
+    "high_speed": []
+   },
+   {
+    "id": "2",
+    "facing": "back",
+    "max_size": [
+     1600,
+     1200
+    ],
+    "fps": [
+     10,
+     15,
+     24,
+     30
+    ],
+    "sizes": [
+     [
+      1440,
+      1080
+     ],
+     [
+      1200,
+      1200
+     ],
+     [
+      1600,
+      800
+     ],
+     [
+      1280,
+      960
+     ],
+     [
+      1080,
+      1080
+     ],
+     [
+      1584,
+      720
+     ],
+     [
+      1280,
+      720
+     ],
+     [
+      960,
+      960
+     ],
+     [
+      1024,
+      768
+     ],
+     [
+      960,
+      720
+     ],
+     [
+      1188,
+      540
+     ],
+     [
+      864,
+      480
+     ],
+     [
+      720,
+      540
+     ],
+     [
+      720,
+      480
+     ],
+     [
+      800,
+      400
+     ],
+     [
+      640,
+      480
+     ],
+     [
+      792,
+      360
+     ],
+     [
+      640,
+      360
+     ],
+     [
+      480,
+      480
+     ],
+     [
+      640,
+      290
+     ],
+     [
+      352,
+      288
+     ],
+     [
+      320,
+      240
+     ],
+     [
+      176,
+      144
+     ]
+    ],
+    "high_speed": []
+   },
+   {
+    "id": "3",
+    "facing": "back",
+    "max_size": [
+     4096,
+     3072
+    ],
+    "fps": [
+     10,
+     15,
+     24,
+     30
+    ],
+    "sizes": [
+     [
+      4096,
+      3072
+     ],
+     [
+      3840,
+      2160
+     ],
+     [
+      3840,
+      1644
+     ],
+     [
+      3648,
+      2736
+     ],
+     [
+      3280,
+      2464
+     ],
+     [
+      3280,
+      1856
+     ],
+     [
+      3264,
+      2448
+     ],
+     [
+      3264,
+      1836
+     ],
+     [
+      3264,
+      1486
+     ],
+     [
+      2560,
+      1440
+     ],
+     [
+      2520,
+      1080
+     ],
+     [
+      2400,
+      1080
+     ],
+     [
+      2376,
+      1080
+     ],
+     [
+      2304,
+      1728
+     ],
+     [
+      2304,
+      1296
+     ],
+     [
+      2304,
+      1080
+     ],
+     [
+      2304,
+      1048
+     ],
+     [
+      2160,
+      1080
+     ],
+     [
+      1920,
+      1440
+     ],
+     [
+      1920,
+      1080
+     ],
+     [
+      1728,
+      1728
+     ],
+     [
+      1728,
+      720
+     ],
+     [
+      1608,
+      720
+     ],
+     [
+      1600,
+      800
+     ],
+     [
+      1584,
+      720
+     ],
+     [
+      1440,
+      1080
+     ],
+     [
+      1280,
+      960
+     ],
+     [
+      1280,
+      720
+     ],
+     [
+      1200,
+      1200
+     ],
+     [
+      1188,
+      540
+     ],
+     [
+      1080,
+      1080
+     ],
+     [
+      1024,
+      768
+     ],
+     [
+      960,
+      960
+     ],
+     [
+      960,
+      720
+     ],
+     [
+      864,
+      480
+     ],
+     [
+      800,
+      400
+     ],
+     [
+      792,
+      360
+     ],
+     [
+      720,
+      540
+     ],
+     [
+      720,
+      480
+     ],
+     [
+      640,
+      480
+     ],
+     [
+      640,
+      360
+     ],
+     [
+      640,
+      290
+     ],
+     [
+      480,
+      480
+     ],
+     [
+      352,
+      288
+     ],
+     [
+      320,
+      240
+     ],
+     [
+      176,
+      144
+     ]
+    ],
+    "high_speed": [
+     [
+      1280,
+      720
+     ],
+     [
+      720,
+      480
+     ],
+     [
+      640,
+      480
+     ],
+     [
+      1920,
+      1080
+     ]
+    ]
+   }
+  ]
+ },
+ "darkhorse": {
+  "runtime_cfg": {
+   "image": {
+    "width": 1920,
+    "height": 1080
+   },
+   "px_per_deg": {
+    "pan": 27.45,
+    "tilt": 27.45
+   },
+   "limits_deg": {
+    "pan": [
+     -19.98,
+     19.98
+    ],
+    "tilt": [
+     -19.98,
+     19.98
+    ]
+   },
+   "search_rate_deg_s": 30.0,
+   "target_rate_deg_s": 300.0,
+   "fps": 30.0,
+   "search_mode": "hold",
+   "spot_px": 6,
+   "servo_lag_s": 0.04,
+   "cgt": {
+    "searchMaxPasses": 3
+   },
+   "fixed_camera": false
+  },
+  "describe": {
+   "search_mode": "hold",
+   "resolved_mode": "hold",
+   "auto_rule": null,
+   "promoted": false,
+   "evidence": "T1-C+ search study: hybrid lawnmower cut restricted-mean acquisition by 3.33 s [-3.66, -2.99] on fresh seeds, NOT promoted (1 feasibility contradiction under the registered rule); the existing spiral is the default.",
+   "k": {
+    "pan": 0.1716322145320121,
+    "tilt": 0.1716322145320121
+   },
+   "fov_deg": [
+    62.79881160133584,
+    37.89914736564942
+   ],
+   "region_deg": [
+    -51.379405800667925,
+    51.379405800667925,
+    -38.92957368282471,
+    38.92957368282471
+   ],
+   "lane_pitch_deg": [
+    50.00589809709783,
+    30.08616670854868
+   ],
+   "lock_enter_deg": 0.6409053236301584,
+   "lock_exit_deg": 1.747923609900432,
+   "coast_limit_s": 2.6,
+   "process_noise_deg2_s3": 81.47298522792954,
+   "phys_gate_rate_deg_s": 300,
+   "lock_basis": "estimate relative to the pointing"
+  },
+  "envelope": {
+   "input": {
+    "resolution": {
+     "width": 1920,
+     "height": 1080
+    },
+    "fovDeg": {
+     "x": 62.79881160133584,
+     "y": 37.89914736564942
+    },
+    "screenPx": {
+     "width": 4194,
+     "height": 2687
+    },
+    "slewDegS": {
+     "pan": 30,
+     "tilt": 30
+    },
+    "targetRateDegS": 300,
+    "jitterPx": 0,
+    "jitterSemantics": "excursion",
+    "platformPxPerFrame": 0,
+    "fps": 30,
+    "dwellS": {
+     "acquire": 0.1,
+     "lock": 0.26666666666666666,
+     "reacquire": 0.06666666666666667
+    },
+    "missToleranceS": 0.06666666666666667,
+    "lockEnterDeg": 0.6409053236301584,
+    "lagS": 0.04,
+    "qDeg2S3": 81.47298522792954,
+    "searchPitchFovFraction": 0.8,
+    "searchSpeedFraction": 0.9,
+    "initialOffsetDeg": null,
+    "occlusion": null,
+    "durationS": 60,
+    "thresholds": {
+     "acquisitionS": 2,
+     "errorPx": 10,
+     "lossPercent": 5,
+     "reacquisitionS": 1,
+     "fps": 20
+    },
+    "errorStatistic": "max"
+   },
+   "rows": [
+    {
+     "row": "PS-16 acquisition",
+     "label": "UNKNOWN",
+     "reason": "Random start: at most 87 % of the screen can be searched within 2 s by any pattern (ideal sweep bound)."
+    },
+    {
+     "row": "PS-17 tracking error",
+     "label": "INFEASIBLE_UNDER_ASSUMPTIONS",
+     "reason": "Relative rate 300.00 deg/s exceeds the slower slew limit 30 deg/s."
+    },
+    {
+     "row": "PS-18 target loss",
+     "label": "UNKNOWN",
+     "reason": "No forced loss; depends on the tracker."
+    },
+    {
+     "row": "PS-19 reacquisition",
+     "label": "UNKNOWN",
+     "reason": "No scheduled outage; any loss is tracker-induced."
+    },
+    {
+     "row": "PS-20 processing",
+     "label": "UNKNOWN",
+     "reason": "Throughput is machine- and load-dependent: measured only."
+    }
+   ],
+   "geometry": {
+    "focal_px": 1572.7691476341097,
+    "ifov_deg": 0.03642986758629597,
+    "px_per_deg": 27.450003699057522,
+    "threshold_error_deg": 0.36429867586295966,
+    "screen_deg_x": 106.25953505905984,
+    "screen_deg_y": 81.00961512928734,
+    "screen_area_deg2": 8608.044038951453,
+    "fov_area_deg2": 2380.0214152666813,
+    "fov_diagonal_deg": 73.34872943400782,
+    "max_boresight_speed_deg_s": 42.42640687119285,
+    "platform_rate_deg_s": 0,
+    "relative_rate_deg_s": 300,
+    "max_trackable_rate_deg_s": 30
+   }
+  },
+  "manifest": {
+   "runtime_sha256": "d337b9a98e510b2b669469f0c49cd5aa9ed64b94890c71c3b7ef2f163cac14d0",
+   "source_commit": "b110a7df916ea7a745a9f1fe6b0661360a01232f",
+   "source_branch": "darkhorse/runtime-bridge"
+  }
+ },
+ "finished_utc": "2026-09-29T22:38:11Z",
+ "duration_s": 600.3193962574005,
+ "frames": 16319,
+ "decisions_sha256": "bdcce4f5daeceed6b47e7e1843c5861f7b26063efd29623d158dd8eb8d5d13af",
+ "metrics": {
+  "label": "MEASURED on this Mac. Phone-side exposure/ISP time is not visible to the Mac unless the source maps the capture clock.",
+  "frames": 16319,
+  "camera_fps": 29.94,
+  "backend_fps": 27.060221812231575,
+  "dropped_frames": 1779,
+  "camera_frames_total": 18099,
+  "capture_to_host_ms": {
+   "n": 900,
+   "min": 91.79683355614543,
+   "median": 110.37754156859592,
+   "p95": 134.1829165467061,
+   "max": 195.150708546862
+  },
+  "frame_age_ms": {
+   "n": 16319,
+   "p50": 123.07358358521014,
+   "p95": 140.37930439808406,
+   "max": 3207.914750557393
+  },
+  "detect_ms": {
+   "n": 16319,
+   "p50": 5.540542013477534,
+   "p95": 7.100383017677811,
+   "max": 1074.6652079978958
+  },
+  "command_latency_ms": {
+   "n": 1191,
+   "p50": 128.89825052116066,
+   "p95": 152.74287507054396,
+   "max": 234.85720856115222
+  },
+  "serial_rtt_ms": {
+   "n": 1191,
+   "p50": 42.15299995848909,
+   "p95": 63.232458487618715,
+   "max": 124.66383300488815
+  },
+  "darkhorse_rtt_ms_last": 0.13508304255083203,
+  "detection_rate_pct": 11.832832894172437,
+  "states": {
+   "SEARCH": 337,
+   "ACQUIRE": 1722,
+   "DEGRADED": 1210,
+   "SAFE_STOP": 13050
+  },
+  "events": {
+   "ARM": 43,
+   "HOLD": 43
+  },
+  "safe_stop": true,
+  "mock_esp32": {
+   "frames_written": 1281,
+   "replies_read": 1723,
+   "moves": 1191,
+   "by_command": {
+    "STATUS": 44,
+    "STOP": 45,
+    "BOTH": 1191,
+    "ESTOP": 1
+   },
+   "last_move_centideg": null,
+   "last_move_servo_deg": [
+    90,
+    70
+   ]
+  }
+ },
+ "failure_reason": "emergency stop",
+ "artifacts": [
+  "annotated.mp4",
+  "config_used.json",
+  "darkhorse.jsonl",
+  "frames.csv",
+  "run.json",
+  "serial_wire.log",
+  "summary.json",
+  "telemetry.csv",
+  "tracker_inputs.jsonl"
+ ],
+ "replay": "python replay_tracker.py runs/phone-20260930-035811"
+}

@@ -1,0 +1,235 @@
+{
+ "run_id": "681fc66a6cc9113f",
+ "kind": "SIMULATION",
+ "label": "SIMULATED camera and servos (software only)",
+ "started_utc": "2026-09-30T06:57:21Z",
+ "software": {
+  "version": "1.0.0-softwareonly",
+  "source_sha256": "faf7584db66f9495985da954b6c50e5acbe71f9d165c51c6a11becbd7cfe1277",
+  "source_files": 58,
+  "python": "3.13.3",
+  "opencv": "5.0.0",
+  "numpy": "2.2.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "codex_firmware_core_sha256": "8c112e680c25963ae67ab8988ca04d8b58cc59cd36a39d14229ed352cb6451ef",
+  "darkhorse_runtime": {
+   "runtime_sha256": "d337b9a98e510b2b669469f0c49cd5aa9ed64b94890c71c3b7ef2f163cac14d0",
+   "source_commit": "b110a7df916ea7a745a9f1fe6b0661360a01232f",
+   "source_branch": "darkhorse/runtime-bridge",
+   "source_dirty": false
+  },
+  "git": {
+   "commit": "d01c502e573117374ba4e1481a6220da7a4cd897",
+   "dirty": false
+  }
+ },
+ "config_sha256": "dc0d30b9ab8068b231063f1bca12c31a7a956195136044e725051719b92fdde8",
+ "camera": {
+  "source": "SYNTHETIC",
+  "label": "SIMULATION",
+  "camera_id": "synthetic:1280x720@30",
+  "device": "synthetic",
+  "orientation": {
+   "rotation": 0,
+   "flip_h": false,
+   "flip_v": false
+  },
+  "requested": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0
+  },
+  "actual": {
+   "width": 1280,
+   "height": 720,
+   "fps": 30.0
+  }
+ },
+ "actuator": {
+  "protocol": "codex",
+  "port": "mock",
+  "kind": "MOCK_ESP32",
+  "gimbal": "none (mock)",
+  "mock_is": "Codex ControlCore.cpp compiled on this Mac (wall clock)",
+  "camera_moves_with_commands": false
+ },
+ "tracker_mode": "darkhorse",
+ "search_mode": "spiral",
+ "calibration_profile": "DEFAULT",
+ "seed": null,
+ "phone": {
+  "usb_visible": false,
+  "usb": null,
+  "usb_all": [],
+  "adb": "NO",
+  "adb_detail": null,
+  "adb_serial": null,
+  "model": null,
+  "android": null,
+  "sdk": null,
+  "usb_config": null,
+  "webcam_app": null,
+  "uvc": false,
+  "uvc_camera": null,
+  "back_camera": "UNKNOWN",
+  "back_camera_detail": "needs ADB",
+  "cameras": []
+ },
+ "darkhorse": {
+  "runtime_cfg": {
+   "image": {
+    "width": 1280,
+    "height": 720
+   },
+   "px_per_deg": {
+    "pan": 18.3,
+    "tilt": 18.3
+   },
+   "limits_deg": {
+    "pan": [
+     -9.98,
+     9.98
+    ],
+    "tilt": [
+     -9.98,
+     9.98
+    ]
+   },
+   "search_rate_deg_s": 30.0,
+   "target_rate_deg_s": 300.0,
+   "fps": 30.0,
+   "search_mode": "spiral",
+   "spot_px": 6,
+   "servo_lag_s": 0.04,
+   "cgt": {
+    "searchMaxPasses": 3
+   },
+   "fixed_camera": true
+  },
+  "describe": {
+   "search_mode": "spiral",
+   "resolved_mode": "spiral",
+   "auto_rule": null,
+   "promoted": false,
+   "evidence": "T1-C+ search study: hybrid lawnmower cut restricted-mean acquisition by 3.33 s [-3.66, -2.99] on fresh seeds, NOT promoted (1 feasibility contradiction under the registered rule); the existing spiral is the default.",
+   "k": {
+    "pan": 0.11442147635467476,
+    "tilt": 0.11442147635467476
+   },
+   "fov_deg": [
+    62.79881160133584,
+    37.89914736564942
+   ],
+   "region_deg": [
+    -41.37940580066792,
+    41.37940580066792,
+    -28.929573682824714,
+    28.929573682824714
+   ],
+   "lane_pitch_deg": [
+    49.88932250511239,
+    29.969591116563254
+   ],
+   "lock_enter_deg": 0.9613579854452375,
+   "lock_exit_deg": 2.6218854148506474,
+   "coast_limit_s": 2.6,
+   "process_noise_deg2_s3": 183.3142167628414,
+   "phys_gate_rate_deg_s": 300,
+   "lock_basis": "association (fixed camera: commands advisory)"
+  },
+  "envelope": {
+   "input": {
+    "resolution": {
+     "width": 1280,
+     "height": 720
+    },
+    "fovDeg": {
+     "x": 62.79881160133584,
+     "y": 37.89914736564942
+    },
+    "screenPx": {
+     "width": 2796,
+     "height": 1792
+    },
+    "slewDegS": {
+     "pan": 30,
+     "tilt": 30
+    },
+    "targetRateDegS": 300,
+    "jitterPx": 0,
+    "jitterSemantics": "excursion",
+    "platformPxPerFrame": 0,
+    "fps": 30,
+    "dwellS": {
+     "acquire": 0.1,
+     "lock": 0.26666666666666666,
+     "reacquire": 0.06666666666666667
+    },
+    "missToleranceS": 0.06666666666666667,
+    "lockEnterDeg": 0.9613579854452375,
+    "lagS": 0.04,
+    "qDeg2S3": 183.3142167628414,
+    "searchPitchFovFraction": 0.8,
+    "searchSpeedFraction": 0.9,
+    "initialOffsetDeg": null,
+    "occlusion": null,
+    "durationS": 60,
+    "thresholds": {
+     "acquisitionS": 2,
+     "errorPx": 10,
+     "lossPercent": 5,
+     "reacquisitionS": 1,
+     "fps": 20
+    },
+    "errorStatistic": "max"
+   },
+   "rows": [
+    {
+     "row": "PS-16 acquisition",
+     "label": "UNKNOWN",
+     "reason": "Random start: at most 87 % of the screen can be searched within 2 s by any pattern (ideal sweep bound)."
+    },
+    {
+     "row": "PS-17 tracking error",
+     "label": "INFEASIBLE_UNDER_ASSUMPTIONS",
+     "reason": "Relative rate 300.00 deg/s exceeds the slower slew limit 30 deg/s."
+    },
+    {
+     "row": "PS-18 target loss",
+     "label": "UNKNOWN",
+     "reason": "No forced loss; depends on the tracker."
+    },
+    {
+     "row": "PS-19 reacquisition",
+     "label": "UNKNOWN",
+     "reason": "No scheduled outage; any loss is tracker-induced."
+    },
+    {
+     "row": "PS-20 processing",
+     "label": "UNKNOWN",
+     "reason": "Throughput is machine- and load-dependent: measured only."
+    }
+   ],
+   "geometry": {
+    "focal_px": 1048.5127650894065,
+    "ifov_deg": 0.054644792174792164,
+    "px_per_deg": 18.300005548585535,
+    "threshold_error_deg": 0.5464479217479217,
+    "screen_deg_x": 106.25953505905984,
+    "screen_deg_y": 81.03067318378099,
+    "screen_area_deg2": 8610.281658031196,
+    "fov_area_deg2": 2380.0214152666813,
+    "fov_diagonal_deg": 73.34872943400782,
+    "max_boresight_speed_deg_s": 42.42640687119285,
+    "platform_rate_deg_s": 0,
+    "relative_rate_deg_s": 300,
+    "max_trackable_rate_deg_s": 30
+   }
+  },
+  "manifest": {
+   "runtime_sha256": "d337b9a98e510b2b669469f0c49cd5aa9ed64b94890c71c3b7ef2f163cac14d0",
+   "source_commit": "b110a7df916ea7a745a9f1fe6b0661360a01232f",
+   "source_branch": "darkhorse/runtime-bridge"
+  }
+ }
+}

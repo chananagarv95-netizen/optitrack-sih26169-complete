@@ -1,0 +1,54 @@
+{
+ "label": "MEASURED on this run (laptop side). Frame arrival is the laptop clock; camera exposure/ISP/transport delay is not visible here - see calibrate.py latency test.",
+ "mode": "mock",
+ "protocol": "codex",
+ "port": "mock",
+ "frames": 104,
+ "delivered_fps": 25.753777216315616,
+ "camera_frames_dropped_stale": 18,
+ "frame_age_ms": {
+  "n": 104,
+  "p50": 6.515749992104247,
+  "p95": 27.804603608092282,
+  "max": 175.36004196153954
+ },
+ "detect_ms": {
+  "n": 104,
+  "p50": 5.969729507341981,
+  "p95": 19.467839354183525,
+  "max": 147.2232500091195
+ },
+ "command_latency_ms": {
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "serial_rtt_ms": {
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "detection_rate_pct": 0.0,
+ "state_fraction": {
+  "SEARCH": 1.0
+ },
+ "events": {},
+ "safe_stop": false,
+ "last_note": "",
+ "firmware_limits_deg": [
+  [
+   -10.0,
+   10.0
+  ],
+  [
+   -10.0,
+   10.0
+  ]
+ ],
+ "firmware_slew_deg_s": [
+  10.0,
+  10.0
+ ]
+}

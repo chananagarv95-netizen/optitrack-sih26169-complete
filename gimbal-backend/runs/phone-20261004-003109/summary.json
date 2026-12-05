@@ -1,0 +1,55 @@
+{
+ "label": "MEASURED on this Mac. Phone-side exposure/ISP time is not visible to the Mac unless the source maps the capture clock.",
+ "frames": 783,
+ "camera_fps": 30.12,
+ "backend_fps": 26.648564726021238,
+ "dropped_frames": 104,
+ "camera_frames_total": 888,
+ "capture_to_host_ms": {
+  "n": 888,
+  "min": 105.74404150247574,
+  "median": 120.98416648223065,
+  "p95": 133.9936665026471,
+  "max": 237.54504146927502
+ },
+ "frame_age_ms": {
+  "n": 783,
+  "p50": 139.37691650062334,
+  "p95": 153.57399989443365,
+  "max": 2438.6599164718064
+ },
+ "detect_ms": {
+  "n": 783,
+  "p50": 6.572832993697375,
+  "p95": 7.62969520437764,
+  "max": 21.535416002734564
+ },
+ "command_latency_ms": {
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "serial_rtt_ms": {
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "max": null
+ },
+ "darkhorse_rtt_ms_last": 0.11783299851231277,
+ "detection_rate_pct": 0.0,
+ "states": {
+  "SEARCH": 783
+ },
+ "events": {},
+ "safe_stop": false,
+ "real_esp32_wire": {
+  "frames_written": 1,
+  "replies_read": 1,
+  "moves": 0,
+  "by_command": {
+   "STOP": 1
+  },
+  "last_move_centideg": null
+ }
+}

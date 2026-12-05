@@ -1,0 +1,18 @@
+[
+ [
+  14559.326,
+  "TRACK: closed loop on (MOCK ESP32)"
+ ],
+ [
+  14572.281,
+  "HOLD: the web console stopped polling for 3.0 s (servos hold, PWM on); press TRACK to resume"
+ ],
+ [
+  14577.545,
+  "TRACK: closed loop on (MOCK ESP32)"
+ ],
+ [
+  14582.653,
+  "EMERGENCY STOP latched. Clear it after inspection: the Codex bench tool (CLEAR)."
+ ]
+]

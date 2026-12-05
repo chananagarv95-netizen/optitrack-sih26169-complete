@@ -1,0 +1,6 @@
+[
+ [
+  531076.76,
+  "camera stopped delivering frames (phone stream ended (USB unplugged, phone locked or server stopped). The phone camera is busy: close the camera app / turn off USB Webcam mode. Server log: [server] INFO: Device: [realme] realme RMX5070 (Android 16)\n[server] INFO: Using camera '0'\n[server] WARN: Camera disconnected\n[server] WARN: Camera capture failed: frame 3493\n[server] WARN: Camera capture failed: frame 3494\n[server] WARN: Camera capture failed: frame 3496\n[server] WARN: Camera capture failed: frame 3495) - stopping safely (servos hold)"
+ ]
+]

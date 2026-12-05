@@ -1,0 +1,66 @@
+{
+ "label": "MEASURED on this Mac. Phone-side exposure/ISP time is not visible to the Mac unless the source maps the capture clock.",
+ "frames": 1791,
+ "camera_fps": 30.05,
+ "backend_fps": 19.978240459442222,
+ "dropped_frames": 898,
+ "camera_frames_total": 2689,
+ "capture_to_host_ms": {
+  "n": 900,
+  "min": 97.6245830534026,
+  "median": 117.39216599380597,
+  "p95": 128.05875002231915,
+  "max": 141.69312504236586
+ },
+ "frame_age_ms": {
+  "n": 1791,
+  "p50": 130.49095806491096,
+  "p95": 158.42662502109306,
+  "max": 2117.304375045933
+ },
+ "detect_ms": {
+  "n": 1791,
+  "p50": 1.9631659961305559,
+  "p95": 17.673604503215756,
+  "max": 27.830583989270963
+ },
+ "command_latency_ms": {
+  "n": 312,
+  "p50": 136.93695802794537,
+  "p95": 159.04412491363473,
+  "max": 203.20604099833872
+ },
+ "serial_rtt_ms": {
+  "n": 312,
+  "p50": 42.22283299895935,
+  "p95": 146.90506874176208,
+  "max": 272.90745900245383
+ },
+ "darkhorse_rtt_ms_last": 0.10408299567643553,
+ "detection_rate_pct": 65.60580681183696,
+ "states": {
+  "SEARCH": 275,
+  "ACQUIRE": 1176,
+  "DEGRADED": 340
+ },
+ "events": {
+  "ARM": 11,
+  "HOLD": 11
+ },
+ "safe_stop": false,
+ "real_esp32_wire": {
+  "frames_written": 337,
+  "replies_read": 456,
+  "moves": 312,
+  "by_command": {
+   "STATUS": 12,
+   "STOP": 13,
+   "BOTH": 312
+  },
+  "last_move_centideg": null,
+  "last_move_servo_deg": [
+   78,
+   101
+  ]
+ }
+}

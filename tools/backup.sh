@@ -50,7 +50,7 @@ leak=$(rg -l --hidden -g '!.git' -e 'gh[opsu]_[A-Za-z0-9]{30,}' -e 'sk-[A-Za-z0-
 
 [ -z "${STAGE_ONLY:-}" ] || { echo "Staged only (STAGE_ONLY set): $(du -sh . | cut -f1)"; exit 0; }
 [ -d .git ] || { git init -q -b main; }
-git add -A
+git add -A && git add -f gimbal-backend/runs           # the run records; the folder's own .gitignore skips runs/
 git diff --cached --quiet && { echo "Nothing changed since the last backup."; exit 0; }
 git commit -q -m "$MSG"
 if git remote get-url origin >/dev/null 2>&1; then git push -q origin main; else echo "Committed locally; no remote yet."; fi

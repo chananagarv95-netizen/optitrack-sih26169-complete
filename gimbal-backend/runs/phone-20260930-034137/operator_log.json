@@ -1,0 +1,30 @@
+[
+ [
+  521030.089,
+  "TEST: layer check + guarded move (REAL servos move 2 deg)"
+ ],
+ [
+  521032.803,
+  "TEST PASS camera: PHONE_SCRCPY 30.0 fps, dropped 222"
+ ],
+ [
+  521032.803,
+  "TEST PASS darkhorse runtime: 1.25 ms ping"
+ ],
+ [
+  521032.803,
+  "TEST PASS serial + firmware: firmware ENABLED, limits ((-20, 20), (-20, 20))"
+ ],
+ [
+  521032.803,
+  "TEST PASS guarded move: commanded pan 2.00 -> firmware 2.00, back 0.00"
+ ],
+ [
+  521129.439,
+  "TRACK: closed loop on (REAL servos)"
+ ],
+ [
+  521199.47,
+  "EMERGENCY STOP latched (PWM off). Clear it with the Codex bench tool after inspection."
+ ]
+]

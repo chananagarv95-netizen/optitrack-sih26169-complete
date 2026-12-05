@@ -1,0 +1,1165 @@
+{
+ "label": "SIMULATED / SOFTWARE-ONLY - synthetic camera, modelled MG996R, Codex firmware logic on this computer. NOT verified on hardware; not a physical tracking-accuracy claim.",
+ "suite": "qualification",
+ "protocol": "codex",
+ "software": {
+  "version": "1.0.0-softwareonly",
+  "source_sha256": "899adbf1999f26054b21b4a5e80e9168a1f1be8fc5710ef2a2e0fecb1f21551c",
+  "source_files": 38,
+  "python": "3.13.3",
+  "opencv": "5.0.0",
+  "numpy": "2.2.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "codex_firmware_core_sha256": "8c112e680c25963ae67ab8988ca04d8b58cc59cd36a39d14229ed352cb6451ef"
+ },
+ "simulation_config": {
+  "_about": "Hardware-free closed-loop simulation (simulate.py). ALL values are ASSUMED model parameters, not measurements.",
+  "width": 640,
+  "height": 360,
+  "hfov_deg": 70.0,
+  "fps": 30.0,
+  "latency_s": 0.06,
+  "latency_jitter_s": 0.01,
+  "exposure_s": 0.004,
+  "noise_sigma": 3.0,
+  "seed": 1,
+  "protocol": "codex",
+  "servo": {
+   "speed_deg_s": 200.0,
+   "lag_s": 0.06,
+   "dead_time_s": 0.03,
+   "backlash_deg": 0.5,
+   "deadband_deg": 0.5
+  },
+  "_servo": "Physical MG996R stand-in, deliberately different from servo.model_* (the tracker's own assumption). Backlash = gear play (hysteresis); deadband = the servo ignores position errors smaller than this.",
+  "firmware_profile": {
+   "PAN": [
+    1500,
+    1000,
+    -4500,
+    4500,
+    3000,
+    1
+   ],
+   "TILT": [
+    1500,
+    1000,
+    -3000,
+    3000,
+    3000,
+    1
+   ]
+  },
+  "_firmware_profile": "Codex CAL loaded into the firmware core for simulation: neutral_us, slope_x100, min_cd, max_cd, rate_cd_s, direction. Plausible post-bench profile (pan +/-45, tilt +/-30, 30 deg/s ceiling); NOT a measurement."
+ },
+ "scenarios": {
+  "stationary": {
+   "frames": 300,
+   "visible_frames": 300,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.66666666666667,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.7624553794325615,
+    "p95": 0.8223415412661992,
+    "max": 2.8619968859659957
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 1.1516456547372698,
+    "p95": 1.8636707177351743,
+    "max": 6.708203932499369
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.2739842924942949,
+    "p95": 0.3757392876709887,
+    "max": 0.3757392876709887,
+    "frames": 269
+   },
+   "centroid_error_px": {
+    "mean": 0.4977054754798531,
+    "p95": 0.508020893103494
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 4.2364139877089375,
+    "p95": 16.115683826363128,
+    "max": 53.673516773432226,
+    "n": 300
+   },
+   "image_error_px_while_locked": {
+    "mean": 4.07107250682023,
+    "p95": 14.868342664728665,
+    "max": 53.673516773432226,
+    "n": 299
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.7400417673358508,
+    "p95": 1.1609790073281119,
+    "max": 2.880239847252926,
+    "n": 300
+   },
+   "command_rate_hz": 13.2,
+   "processing_rate_fps": 1517.5964541049393,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     6.24,
+     2.6
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x11238e270>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "fixed dot 6.7 deg off-axis at start",
+   "log_sha256": "96e3d8b37214fe0fd1e815dab4379bd19156fca0d1ecc42b7b6f26046a349cf9",
+   "deterministic_over_repeats": true
+  },
+  "slow_horizontal": {
+   "frames": 600,
+   "visible_frames": 600,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.83333333333333,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.5375538498422165,
+    "p95": 0.7029766785841164,
+    "max": 0.9133568914658865
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.6338488550632217,
+    "p95": 0.9313218282901079,
+    "max": 1.3845529740031441
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.6187793120721159,
+    "p95": 0.9128491063215515,
+    "max": 1.1375461685995503,
+    "frames": 569
+   },
+   "centroid_error_px": {
+    "mean": 0.555512134038738,
+    "p95": 0.6570362251110118
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 4.594644486947012,
+    "p95": 7.357028291647753,
+    "max": 10.971014181361909,
+    "n": 600
+   },
+   "image_error_px_while_locked": {
+    "mean": 4.602189511643729,
+    "p95": 7.358202198414836,
+    "max": 10.971014181361909,
+    "n": 599
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.6154670540320287,
+    "p95": 0.9637734707678254,
+    "max": 1.180495716610145,
+    "n": 600
+   },
+   "command_rate_hz": 13.25,
+   "processing_rate_fps": 1752.2624510950077,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     -0.01,
+     0.0
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x112811bd0>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "pan only, <= 4.7 deg/s",
+   "log_sha256": "7ccc807f8aa7e1f1241a92ae61b0f6a97690f01def4fdbe76d44f955532979b2",
+   "deterministic_over_repeats": true
+  },
+  "slow_vertical": {
+   "frames": 600,
+   "visible_frames": 600,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.83333333333333,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.5134148303028375,
+    "p95": 0.6513265796076845,
+    "max": 0.9074837807761252
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.49721146146003575,
+    "p95": 0.7352708208065682,
+    "max": 1.1493715049286661
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.4886235612551029,
+    "p95": 0.7204391636917888,
+    "max": 0.922661744708948,
+    "frames": 569
+   },
+   "centroid_error_px": {
+    "mean": 0.5624305055582012,
+    "p95": 0.6679642108928858
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 3.618277529128931,
+    "p95": 5.815529749949249,
+    "max": 9.119136471352789,
+    "n": 600
+   },
+   "image_error_px_while_locked": {
+    "mean": 3.6242343923459117,
+    "p95": 5.815668285259079,
+    "max": 9.119136471352789,
+    "n": 599
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.5631990587606619,
+    "p95": 0.8055461627041913,
+    "max": 1.0569412714907962,
+    "n": 600
+   },
+   "command_rate_hz": 13.25,
+   "processing_rate_fps": 1815.9367245426056,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     0.0,
+     0.26
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x11242f100>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "tilt only, <= 3.1 deg/s",
+   "log_sha256": "76b4ea00ce4091e3cbf649fa3abbd1ad65fa5bdc86fbb8cecdbccb6cda93f77a",
+   "deterministic_over_repeats": true
+  },
+  "diagonal": {
+   "frames": 600,
+   "visible_frames": 600,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.83333333333333,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.7238825762433801,
+    "p95": 0.9106682909424996,
+    "max": 1.0627144590507784
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.7031746170257301,
+    "p95": 1.028221118184195,
+    "max": 1.626332980896363
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.6869250472705656,
+    "p95": 0.9933872292796441,
+    "max": 1.3476627319688472,
+    "frames": 569
+   },
+   "centroid_error_px": {
+    "mean": 0.3527103856350729,
+    "p95": 0.5612510215223265
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 5.153853784784978,
+    "p95": 8.135683313311775,
+    "max": 12.902232083110883,
+    "n": 600
+   },
+   "image_error_px_while_locked": {
+    "mean": 5.1623372151607825,
+    "p95": 8.13650496449605,
+    "max": 12.902232083110883,
+    "n": 599
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.8035866380879862,
+    "p95": 1.149762183452433,
+    "max": 1.6202925893266766,
+    "n": 600
+   },
+   "command_rate_hz": 13.25,
+   "processing_rate_fps": 1868.9199629513494,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     0.22,
+     0.23
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x1127f6250>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "both axes, <= 4.5 deg/s",
+   "log_sha256": "f78a9a3c7dcd1ceb248e311969a7f65273b633366106cc892fa26d9f2d463c49",
+   "deterministic_over_repeats": true
+  },
+  "moderate": {
+   "frames": 600,
+   "visible_frames": 600,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.83333333333333,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 1.2693941963587676,
+    "p95": 1.928950867610846,
+    "max": 3.1009862046162113
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 2.1743557936418005,
+    "p95": 3.144971321221836,
+    "max": 4.216794516959989
+   },
+   "pointing_error_deg_settled": {
+    "rms": 2.1463949698141853,
+    "p95": 3.100298712882614,
+    "max": 3.632561086169911,
+    "frames": 569
+   },
+   "centroid_error_px": {
+    "mean": 0.2768136916415925,
+    "p95": 0.4744328996145865
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 15.891442962079145,
+    "p95": 24.796392292399936,
+    "max": 33.388127647972205,
+    "n": 600
+   },
+   "image_error_px_while_locked": {
+    "mean": 15.917448812636247,
+    "p95": 24.801585404710696,
+    "max": 33.388127647972205,
+    "n": 599
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 1.406695230885724,
+    "p95": 2.191025881660789,
+    "max": 2.610906997541872,
+    "n": 600
+   },
+   "command_rate_hz": 13.25,
+   "processing_rate_fps": 1354.1265594760514,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     -0.45,
+     0.05
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x1124b1a50>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "<= 19 deg/s, inside the 30 deg/s firmware slew",
+   "log_sha256": "3d2438695c914db4e9f41c8dec5d31a7b776ef791b05383ae042bb155cb73389",
+   "deterministic_over_repeats": true
+  },
+  "temporary_disappearance": {
+   "frames": 450,
+   "visible_frames": 419,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.52267303102626,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.8098700121658627,
+    "p95": 1.0281864962831886,
+    "max": 1.9317230557593636
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.8285428907722286,
+    "p95": 1.1856945658346267,
+    "max": 2.193694156610455
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.7828337507798311,
+    "p95": 1.1241854486953962,
+    "max": 1.4937836657560903,
+    "frames": 357
+   },
+   "centroid_error_px": {
+    "mean": 0.5149943819236691,
+    "p95": 0.6339135695471663
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333,
+    0.0,
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ],
+    [
+     4.191,
+     "PREDICT"
+    ],
+    [
+     4.418,
+     "TRACK"
+    ],
+    [
+     8.161,
+     "PREDICT"
+    ],
+    [
+     8.418,
+     "LOST"
+    ],
+    [
+     8.951,
+     "REACQUIRE"
+    ],
+    [
+     9.002,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 5.876257342583932,
+    "p95": 9.397845148435835,
+    "max": 17.45955862050502,
+    "n": 419
+   },
+   "image_error_px_while_locked": {
+    "mean": 5.848961564018537,
+    "p95": 9.381749644896267,
+    "max": 17.45955862050502,
+    "n": 417
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.8384580378000255,
+    "p95": 1.2279524119283456,
+    "max": 1.8379073976657134,
+    "n": 450
+   },
+   "command_rate_hz": 12.666666666666666,
+   "processing_rate_fps": 1075.440383653312,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     11.51,
+     1.51
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x11246d9a0>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "0.25 s and 0.8 s gaps",
+   "log_sha256": "59023f59af7d35a82a9301943f8d0aebfaba7f4601e162e61565974befdca2a7",
+   "deterministic_over_repeats": true
+  },
+  "false_candidates": {
+   "frames": 450,
+   "visible_frames": 450,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.77777777777777,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.7912111049685264,
+    "p95": 0.9723492203815544,
+    "max": 1.4115868445873079
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.8185728371319405,
+    "p95": 1.195228641732799,
+    "max": 2.193694156610455
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.7562307477309513,
+    "p95": 1.105832602978905,
+    "max": 1.3694470909535483,
+    "frames": 419
+   },
+   "centroid_error_px": {
+    "mean": 0.5145433116089811,
+    "p95": 0.6287927679301634
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 5.850376156525215,
+    "p95": 9.508886698855225,
+    "max": 17.45955862050502,
+    "n": 450
+   },
+   "image_error_px_while_locked": {
+    "mean": 5.827861763036608,
+    "p95": 9.46165701166203,
+    "max": 17.45955862050502,
+    "n": 449
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.8441147609053952,
+    "p95": 1.1964298934350575,
+    "max": 1.8379073976657134,
+    "n": 450
+   },
+   "command_rate_hz": 13.2,
+   "processing_rate_fps": 1438.526008377056,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     11.46,
+     1.51
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x112495e10>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "white lamp, green object, random glints, 3 brief decoy lasers",
+   "log_sha256": "68916544ee8701d277ff18ff76f2ea919bcbf7f6edeae49a18552b7bc685149c",
+   "deterministic_over_repeats": true
+  },
+  "complete_loss": {
+   "frames": 420,
+   "visible_frames": 150,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.33333333333333,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.828481431974465,
+    "p95": 1.2345196788233428,
+    "max": 2.6076544522163805
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 1.2765038855294777,
+    "p95": 3.196177372087038,
+    "max": 5.385164807134504
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.17252258844367765,
+    "p95": 0.3574014654568392,
+    "max": 0.5602827383292729,
+    "frames": 119
+   },
+   "centroid_error_px": {
+    "mean": 0.2746827529096918,
+    "p95": 0.5018787906595028
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ],
+    [
+     5.165,
+     "PREDICT"
+    ],
+    [
+     5.467,
+     "LOST"
+    ],
+    [
+     7.498,
+     "SEARCH"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 4.653370015280284,
+    "p95": 32.16718335418011,
+    "max": 43.05030306727097,
+    "n": 150
+   },
+   "image_error_px_while_locked": {
+    "mean": 4.395672478018601,
+    "p95": 25.518694463079946,
+    "max": 43.05030306727097,
+    "n": 149
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.7187011323118137,
+    "p95": 0.7717682052094187,
+    "max": 2.603287694315049,
+    "n": 420
+   },
+   "command_rate_hz": 4.857142857142857,
+   "processing_rate_fps": 381.33383340061675,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "STOPPED",
+    "pwm": true,
+    "commanded_deg": [
+     5.39,
+     1.58
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x112819570>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "laser switched off for good at 5 s",
+   "log_sha256": "842587217bb7ce3d6ee41222a9e60502e75753372c88ad28ab356e60922bc097",
+   "deterministic_over_repeats": true
+  },
+  "reacquisition": {
+   "frames": 480,
+   "visible_frames": 390,
+   "detection_rate_pct": 99.74358974358974,
+   "false_detection_frames": 1,
+   "tracking_continuity_pct": 99.23076923076923,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 1.0033250428410714,
+    "p95": 2.446654477963642,
+    "max": 4.129014651209351
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 2.944915468186611,
+    "p95": 5.385164807134504,
+    "max": 16.49746794290634
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.24432728140803286,
+    "p95": 0.5602827383292729,
+    "max": 1.261139346866964,
+    "frames": 327
+   },
+   "centroid_error_px": {
+    "mean": 0.2586410994469431,
+    "p95": 0.474937400411694
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333,
+    0.06666666666666667
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ],
+    [
+     5.165,
+     "PREDICT"
+    ],
+    [
+     5.467,
+     "LOST"
+    ],
+    [
+     7.498,
+     "SEARCH"
+    ],
+    [
+     8.161,
+     "ACQUIRE"
+    ],
+    [
+     8.234,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 8.31059272101939,
+    "p95": 43.05030306727097,
+    "max": 134.20646791034997,
+    "n": 390
+   },
+   "image_error_px_while_locked": {
+    "mean": 7.914610128359123,
+    "p95": 43.05030306727097,
+    "max": 134.20646791034997,
+    "n": 387
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.8158950561627947,
+    "p95": 1.9339865931017974,
+    "max": 3.8289587843912583,
+    "n": 480
+   },
+   "command_rate_hz": 10.875,
+   "processing_rate_fps": 594.0210590483971,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     -10.4,
+     -5.32
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x11249b650>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "off 3 s, reappears 16 deg away",
+   "log_sha256": "a12a234a242fdc0989be5cd9fb26d5609b1570c539497853748676d81302d198",
+   "deterministic_over_repeats": true
+  },
+  "command_saturation": {
+   "frames": 420,
+   "visible_frames": 420,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.76190476190476,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.5899534560647381,
+    "p95": 0.9035548673229309,
+    "max": 1.38314323886586
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 11.104639126576961,
+    "p95": 15.501134693215512,
+    "max": 15.501134693215512
+   },
+   "pointing_error_deg_settled": {
+    "rms": 11.51900581436311,
+    "p95": 15.501134693215512,
+    "max": 15.501134693215512,
+    "frames": 389
+   },
+   "centroid_error_px": {
+    "mean": 0.543992982270009,
+    "p95": 0.5903166657713851
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 71.31612371202611,
+    "p95": 126.74910510460921,
+    "max": 126.74910510460921,
+    "n": 420
+   },
+   "image_error_px_while_locked": {
+    "mean": 71.48602467426456,
+    "p95": 126.74910510460921,
+    "max": 126.74910510460921,
+    "n": 419
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.6473658458985532,
+    "p95": 1.2415405538850213,
+    "max": 1.6764241697023037,
+    "n": 420
+   },
+   "command_rate_hz": 13.214285714285714,
+   "processing_rate_fps": 1475.1174513880278,
+   "saturated_command_frames": 253,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     44.98,
+     0.0
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x1124822b0>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "target walks to pan 60 deg, beyond the 45 deg limit",
+   "log_sha256": "781e0bbb026f8eeeb15c680db67e4d6b51969a9b9af6dcac9bd522b3a2927e32",
+   "deterministic_over_repeats": true
+  },
+  "serial_timeout": {
+   "frames": 300,
+   "visible_frames": 300,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 50.0,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.5532785350024384,
+    "p95": 0.7551023165586238,
+    "max": 0.9349737742747939
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.698731441427381,
+    "p95": 1.1044116460868387,
+    "max": 1.4749825821066085
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.6369799320578579,
+    "p95": 0.9758504434244302,
+    "max": 1.1393583978928747,
+    "frames": 120
+   },
+   "centroid_error_px": {
+    "mean": 0.555194817915951,
+    "p95": 0.6524217827447244
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ],
+    [
+     5.199,
+     "SAFE_STOP"
+    ]
+   ],
+   "safe_stop": true,
+   "image_error_px_all_visible": {
+    "mean": 25.457701766784012,
+    "p95": 68.61216383176011,
+    "max": 69.50307685811103,
+    "n": 300
+   },
+   "image_error_px_while_locked": {
+    "mean": 4.930173049370764,
+    "p95": 8.754558245882775,
+    "max": 11.68934773180689,
+    "n": 150
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.5494414279458054,
+    "p95": 0.87865642127199,
+    "max": 1.2090785812770428,
+    "n": 300
+   },
+   "command_rate_hz": 6.7,
+   "processing_rate_fps": 1324.1554182050972,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "serial: OSError: harness link cut",
+   "final_firmware": {
+    "state": "TIMED_OUT",
+    "pwm": true,
+    "commanded_deg": [
+     0.15,
+     0.0
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x11281ccd0>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 3.0,
+    "protocol": "codex"
+   },
+   "note": "USB cable pulled at 5 s",
+   "log_sha256": "3700b53d5fd65621b1bfd1a09d113859134452004d8c92254a79d7ac0f6969c3",
+   "deterministic_over_repeats": true
+  },
+  "noisy_frames": {
+   "frames": 450,
+   "visible_frames": 450,
+   "detection_rate_pct": 100.0,
+   "false_detection_frames": 0,
+   "tracking_continuity_pct": 99.77777777777777,
+   "wrong_target_lock_frames": 0,
+   "estimate_error_deg_when_locked": {
+    "rms": 0.8138684744110821,
+    "p95": 0.9723301657764565,
+    "max": 1.9764586572026
+   },
+   "pointing_error_deg_when_locked": {
+    "rms": 0.869561872125887,
+    "p95": 1.2202453874371124,
+    "max": 3.1165794839078593
+   },
+   "pointing_error_deg_settled": {
+    "rms": 0.7539208098191283,
+    "p95": 1.095964455881836,
+    "max": 1.3261924219025962,
+    "frames": 419
+   },
+   "centroid_error_px": {
+    "mean": 0.4111088357962952,
+    "p95": 0.5379387535219903
+   },
+   "acquisition_and_reacquisition_s": [
+    0.03333333333333333
+   ],
+   "state_transitions": [
+    [
+     0.169,
+     "ACQUIRE"
+    ],
+    [
+     0.191,
+     "TRACK"
+    ]
+   ],
+   "safe_stop": false,
+   "image_error_px_all_visible": {
+    "mean": 6.0522142744317495,
+    "p95": 9.8545844941931,
+    "max": 24.847980782412332,
+    "n": 450
+   },
+   "image_error_px_while_locked": {
+    "mean": 6.01235075553727,
+    "p95": 9.67995531025999,
+    "max": 24.847980782412332,
+    "n": 449
+   },
+   "false_lock_events": 0,
+   "missed_detection_frames": 0,
+   "tracker_state_during_misses": {},
+   "simulated_servo_lag_deg": {
+    "mean": 0.8557526064088381,
+    "p95": 1.2379858101329164,
+    "max": 2.2128213576169564,
+    "n": 450
+   },
+   "command_rate_hz": 13.2,
+   "processing_rate_fps": 1696.28365210816,
+   "saturated_command_frames": 0,
+   "safe_stop_note": "",
+   "final_firmware": {
+    "state": "ENABLED",
+    "pwm": true,
+    "commanded_deg": [
+     11.48,
+     2.52
+    ]
+   },
+   "run_parameters": {
+    "fps": 30.0,
+    "seed": 1,
+    "servo": "<simulation.sim.PhysicalServo object at 0x1124a1520>",
+    "latency_s": 0.06,
+    "jitter_s": 0.01,
+    "noise": 14.0,
+    "protocol": "codex"
+   },
+   "note": "sensor noise sigma 14 DN + glints",
+   "log_sha256": "af55d6f9ddfcfcb010b872666ff10093e27a6060c7aa8ffad90dadf6b66f1af4",
+   "deterministic_over_repeats": true
+  }
+ },
+ "all_deterministic": true
+}

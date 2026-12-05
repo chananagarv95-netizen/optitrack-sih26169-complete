@@ -1,0 +1,10 @@
+[
+ [
+  531496.737,
+  "TRACK: closed loop on (REAL servos)"
+ ],
+ [
+  532479.993,
+  "camera stopped delivering frames (phone stream ended (USB unplugged, phone locked or server stopped). The phone camera is busy: close the camera app / turn off USB Webcam mode. Server log: [server] INFO: Device: [realme] realme RMX5070 (Android 16)\n[server] INFO: Using camera '0'\n[server] WARN: Camera disconnected\n[server] WARN: Camera capture failed: frame 30851\n[server] WARN: Camera capture failed: frame 30847\n[server] WARN: Camera capture failed: frame 30848\n[server] WARN: Camera capture failed: frame 30849\n[server] WARN: Camera capture failed: frame 30850) - stopping safely (servos hold)"
+ ]
+]

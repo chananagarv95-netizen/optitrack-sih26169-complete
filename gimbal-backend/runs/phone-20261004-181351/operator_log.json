@@ -1,0 +1,10 @@
+[
+ [
+  119780.678,
+  "TRACK: closed loop on (REAL servos)"
+ ],
+ [
+  119921.466,
+  "camera stopped delivering frames (phone stream ended (USB unplugged, phone locked or server stopped). Server log: [server] INFO: Device: [realme] realme RMX5070 (Android 16)\n[server] INFO: Using camera '0') - stopping safely (servos hold)"
+ ]
+]

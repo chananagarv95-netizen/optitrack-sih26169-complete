@@ -1,0 +1,130 @@
+{
+ "frames": 898,
+ "detection_rate_pct": 98.55233853006682,
+ "tracking_continuity_pct": 99.77628635346755,
+ "reacquisition_times_s": [
+  0.208
+ ],
+ "offset_from_aim_point_px": {
+  "mean": 284.64715181365375,
+  "p95": 524.6000540899901,
+  "max": 642.5351408239876,
+  "note": "where the spot sat relative to the aim point in a FIXED recording; not tracking accuracy"
+ },
+ "mean_confidence": 0.8958555932203389,
+ "advisory_commands": {
+  "sent": 447,
+  "rate_hz": 11.963045696871943,
+  "events": {
+   "ARM": 2,
+   "HOLD": 1
+  }
+ },
+ "processing_ms_per_frame": {
+  "p50": 2.611604519188404,
+  "p95": 8.808983050403182,
+  "max": 169.547124998644,
+  "note": "MEASURED wall time of pipeline.process on this computer (decode excluded)"
+ },
+ "processing_rate_fps": 242.68225762931343,
+ "wall_clock_s": 32.85715329099912,
+ "state_transitions": [
+  [
+   0.0,
+   "ACQUIRE"
+  ],
+  [
+   0.042,
+   "TRACK"
+  ],
+  [
+   0.125,
+   "PREDICT"
+  ],
+  [
+   0.417,
+   "LOST"
+  ],
+  [
+   0.583,
+   "REACQUIRE"
+  ],
+  [
+   0.625,
+   "TRACK"
+  ],
+  [
+   37.323,
+   "PREDICT"
+  ]
+ ],
+ "label": "MEASURED FROM REAL VIDEO (detector/tracker behaviour on this recording; commands advisory through a SIMULATED ESP32). NOT an accuracy result (no ground truth) and NOT verified on hardware.",
+ "input": {
+  "source": "/Users/garvchanana/Downloads/20260920_063934.mp4",
+  "is_file": true,
+  "sha256": "12d7975365ce087a592bfa211e72974f89482e0c8c4c479639e59be5a6b3df18",
+  "native_resolution": [
+   3840,
+   2160
+  ],
+  "processed_resolution": [
+   1280,
+   720
+  ],
+  "source_fps": 24.006380314886957,
+  "frames_read": 898,
+  "frames_processed": 898,
+  "skip": 0,
+  "max_frames": null
+ },
+ "log_sha256": "23b257d10b7a3fc3b09946bf812d0c9dbc478e4742db61e2cf239128f2d11c52",
+ "deterministic": true,
+ "digest_excludes": [
+  "detect_ms"
+ ],
+ "invalid_frames": 0,
+ "software": {
+  "version": "1.0.0-softwareonly",
+  "source_sha256": "899adbf1999f26054b21b4a5e80e9168a1f1be8fc5710ef2a2e0fecb1f21551c",
+  "source_files": 38,
+  "python": "3.13.3",
+  "opencv": "5.0.0",
+  "numpy": "2.2.3",
+  "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "codex_firmware_core_sha256": "8c112e680c25963ae67ab8988ca04d8b58cc59cd36a39d14229ed352cb6451ef"
+ },
+ "calibration": {
+  "image_width": 1280,
+  "image_height": 720,
+  "cx": 639.5,
+  "cy": 359.5,
+  "px_per_deg_pan": 18.3,
+  "px_per_deg_tilt": 18.3,
+  "aim_x": null,
+  "aim_y": null,
+  "_aim": "Aim point in image pixels (calibration resolution) that the target is servoed to. null = image centre. Set with calibrate.py key 'o' (e.g. to compensate the offset between the camera and the gimbal-mounted laser).",
+  "pan_zero_deg": 0.0,
+  "tilt_zero_deg": 0.0,
+  "_zero": "Host-side zero trims (deg) added to every command sent, on top of the firmware neutral. Primary zero = firmware CAL neutral (servo_setup.py).",
+  "pan_image_sign": 1,
+  "tilt_image_sign": 1,
+  "_image_sign": "Camera mounting only. With the Codex firmware, servo DIRECTION is the firmware CAL direction (verify with direction_test.py); these flip the image->angle mapping if the camera image is mirrored/rotated. Set by calibrate.py step test.",
+  "_px_per_deg": "DEFAULT from an ASSUMED 70 deg horizontal FOV at 1280 px. Replace by calibrate.py step test (MEASURED)."
+ },
+ "csv_columns_required": [
+  "timestamp",
+  "frame",
+  "laser_x",
+  "laser_y",
+  "confidence",
+  "state",
+  "error_x",
+  "error_y",
+  "predicted_x",
+  "predicted_y",
+  "pan_command",
+  "tilt_command",
+  "fps",
+  "latency_ms"
+ ]
+}
