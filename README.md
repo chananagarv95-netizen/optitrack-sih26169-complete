@@ -21,6 +21,18 @@
 > The hardware gimbal runs and has been driven live, but **controlled, closed-loop tracking accuracy on the real rig has not been verified**, and no
 > hardware-in-the-loop test has been run. Every number below is labelled **SIMULATED**, **MEASURED** or **NOT VERIFIED**: please read the labels. See [Status and known limits](#-status-and-known-limits).
 
+### ✅ At a glance
+
+| Area | Status | Evidence |
+|---|---|---|
+| Tracker, search and evidence layer in **simulation** | ✅ **Simulated, reproducible** | 2,000 / 2,000 held-out runs re-verified from raw logs |
+| Website (Mission Control, benchmark, A/B, guide) | ✅ **Live and public** | [optitrack-red-demo.vercel.app](https://optitrack-red-demo.vercel.app) |
+| Three real handheld-laser recordings | 🟡 **Measured, no ground truth** | Lock retention 94.9 / 81.6 / 94.7 % (baseline 1.5 / 0 / 10.7 %); tracking error not verifiable |
+| Real 3D-printed gimbal, one demo run | 🟡 **Measured, uncontrolled** | Still dot 0.15–0.18° pan error; 978 of 4,298 frames dropped |
+| Controlled closed-loop tracking on the rig | ❌ **Not verified** | Rig reaches TRACK in only a small share of frames |
+| Hardware-in-the-loop tests (H0–H10) | ❌ **Never run** | Software self-checks and mocks only |
+| Gimbal CAD | 🟡 **Digital checks only** | Not physically validated; fit-coupon print recommended first |
+
 ---
 
 ## 📌 Contents
@@ -97,6 +109,48 @@ flowchart LR
 
 A **baseline** tracker (Singer-model Kalman filter, physical gate, 7-state machine) is kept alongside it, so every comparison is paired: same seed, same physics.
 
+**What happens to every detection**
+
+```mermaid
+flowchart TD
+  Z["📍 Detection at frame t"] --> G1{"Gate 1: physically possible?<br/>innovation ≤ 12·(coast+dt) + (20+6)·IFOV"}
+  G1 -- "no" --> REJ["🚫 Reject the measurement<br/>coast on the estimate"]
+  G1 -- "yes" --> UPD["Kalman update"]
+  UPD --> G2["Gate 2: joint NIS vs χ² (0.999) = 13.8155<br/>never rejects, only adapts"]
+  G2 --> ADA["🔧 Adapt<br/>R̂ ≤ 16 px, rises only on white innovations<br/>Q ×1..16, decay 0.92<br/>manoeuvre: fading-memory scaling"]
+  ADA --> LOCK["🔒 Lock held on the estimate<br/>coasting up to 2.6 s"]
+  REJ --> LOCK
+
+  classDef gate fill:#fff4e5,stroke:#e08a00,stroke-width:2px,color:#5c3500
+  classDef good fill:#eefbf3,stroke:#1f9d55,stroke-width:2px,color:#0a3d1f
+  classDef bad fill:#fdecec,stroke:#d93025,stroke-width:2px,color:#661111
+  class G1,G2 gate
+  class UPD,ADA,LOCK good
+  class REJ bad
+```
+
+**Tracker states**
+
+```mermaid
+stateDiagram-v2
+  [*] --> SEARCH
+  SEARCH --> ACQUIRE
+  ACQUIRE --> TRACK
+  TRACK --> DEGRADED
+  DEGRADED --> TRACK
+  DEGRADED --> REACQUIRE
+  REACQUIRE --> TRACK
+  REACQUIRE --> LOST
+  LOST --> SEARCH
+  SAFE_STOP: SAFE_STOP (servos hold)
+  note right of SAFE_STOP
+    Any serial or tracker fault
+    latches this state
+  end note
+```
+
+Every transition carries a reason code and uses seconds-based dwell times (not frame counts).
+
 ## 🏗️ Architecture
 
 ```mermaid
@@ -128,12 +182,32 @@ flowchart LR
 
 **How the website talks to the real gimbal**
 
-```
-Phone ─USB/scrcpy─▶ Mac: demo_phone.py ──serial──▶ ESP32 ──PWM──▶ pan / tilt servos
-                       │  web bridge 127.0.0.1:8765 (status, 2 MJPEG streams, 9 actions)
-                       │  launcher   127.0.0.1:8764 (/start /stop /health)
-                       ▼
-        Vercel page (Gimbal tab) reads the link and a per-run key from the URL #fragment
+```mermaid
+sequenceDiagram
+  autonumber
+  actor Op as Operator
+  participant Web as Dashboard (Vercel page)
+  participant L as Launcher 127.0.0.1:8764
+  participant B as Backend demo_phone.py (Mac)
+  participant E as ESP32 + servos
+
+  Op->>Web: Start backend
+  Web->>L: /start
+  L->>B: start demo_phone.py --web
+  Note over B: reads phone frames over USB (scrcpy)
+  B-->>Op: prints dashboard link and per-run key (URL #fragment)
+  loop about 10 Hz
+    Web->>B: GET /status?t=key (127.0.0.1:8765)
+    B-->>Web: telemetry, original and tracked MJPEG frames
+  end
+  Op->>Web: TRACK
+  Web->>B: POST /action TRACK
+  loop 20 Hz while a target is held
+    B->>E: MOVE (centidegrees)
+    E-->>B: reply
+  end
+  Note over B,E: Target lost: HOLD, PWM stays on
+  Note over Web,B: Page stops polling: backend holds the servos
 ```
 
 The bridge listens on 127.0.0.1 only, needs the per-run key, accepts requests only from the OptiTrack dashboard origin, and only the console's nine actions (CALIBRATE, TEST, TRACK, HOLD, ESTOP, TOGGLE_TRACKER, CYCLE_SEARCH, HOME, RESET). If the page stops polling while tracking, the backend **holds** the servos.
@@ -200,6 +274,22 @@ Stated plainly, because a public repository should not over-claim.
 **Model limits.** The acquisition-probability model **failed its pre-registered held-out test** (rank correlation ρ = 0.839; tables exist only at σ = 0, 10, 20 px with no interpolation), so its domain is restricted to those values and it makes no prediction for the real rig. This is documented, not hidden: see `web/docs/PHASE6_FINAL_STATUS.md`.
 
 **Hardware safety: read before powering a gimbal**
+
+```mermaid
+flowchart TD
+  EV{"What happened?"}
+  EV -- "Target lost" --> HOLD["✋ HOLD<br/>PWM stays on, servos keep position"]
+  EV -- "Serial or tracker fault" --> SS["🛑 SAFE_STOP<br/>latched, servos hold"]
+  EV -- "Dashboard stops polling<br/>(about 3 s, web mode)" --> HOLD
+  EV -- "Operator DISABLE or E-STOP" --> OFF["⚠️ Firmware removes PWM<br/>tilt payload can drop"]
+  EV -- "Firmware fault, reboot or<br/>scheduler gap over 100 ms" --> OFF
+
+  classDef safe fill:#eefbf3,stroke:#1f9d55,stroke-width:2px,color:#0a3d1f
+  classDef warn fill:#fdecec,stroke:#d93025,stroke-width:2px,color:#661111
+  class HOLD,SS safe
+  class OFF warn
+```
+
 - A lost target means **HOLD** (PWM stays on); the host never cuts servo power as normal behaviour. Serial or tracker faults latch SAFE_STOP and hold.
 - The ESP32 firmware **does** remove PWM on `DISABLE`, a serial `ESTOP`, any fault, a reboot, or a scheduler gap over 100 ms. **The phone on the tilt axis can then drop.** Support the phone when powering the board, opening the serial port (it resets the board), or pressing E-STOP.
 - The firmware's **physical E-stop input is compiled out** by default (`SIH_ESTOP_PIN = -1`). Only the serial E-STOP exists. Fit a physical servo-supply cut-off.
