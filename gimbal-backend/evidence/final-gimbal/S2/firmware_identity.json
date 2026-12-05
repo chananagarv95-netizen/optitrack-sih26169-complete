@@ -1,0 +1,35 @@
+{
+ "port": "/dev/cu.usbserial-5A770550981",
+ "utc": "2026-10-03T23:26:09Z",
+ "sent": [
+  "@1,0,1,STATUS*2690",
+  "STATUS"
+ ],
+ "boot_text": "",
+ "text_status_reply": "\r\n----------- STATUS -----------\r\nPAN: 90\r\nTILT: 90\r\nENABLED: YES\r\nESTOP: NO\r\nPAN LIMIT: 70 .. 110\r\nTILT LIMIT: 70 .. 110\r\nPAN SERVO: ATTACHED\r\nTILT SERVO: ATTACHED\r\n------------------------------\r\n",
+ "firmware": "CARDBOARD test firmware",
+ "raw_log": [
+  {
+   "t": 104316.733,
+   "dir": "tx",
+   "data": "@1,0,1,STATUS*2690\n"
+  },
+  {
+   "t": 104316.835,
+   "dir": "rx",
+   "tag": "codex-status",
+   "data": "ERR: UNKNOWN COMMAND: @1,0,1,STATUS*2690\r\n"
+  },
+  {
+   "t": 104318.283,
+   "dir": "tx",
+   "data": "STATUS\n"
+  },
+  {
+   "t": 104318.385,
+   "dir": "rx",
+   "tag": "text-status",
+   "data": "\r\n----------- STATUS -----------\r\nPAN: 90\r\nTILT: 90\r\nENABLED: YES\r\nESTOP: NO\r\nPAN LIMIT: 70 .. 110\r\nTILT LIMIT: 70 .. 110\r\nPAN SERVO: ATTACHED\r\nTILT SERVO: ATTACHED\r\n------------------------------\r\n"
+  }
+ ]
+}

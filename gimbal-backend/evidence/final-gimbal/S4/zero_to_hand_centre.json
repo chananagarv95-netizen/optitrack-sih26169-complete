@@ -1,0 +1,59 @@
+{
+ "utc": "2026-10-04T12:22:24Z",
+ "label": "MEASURED (fixed laser dot, phone camera)",
+ "target_raw_px": [
+  355.65,
+  394.82
+ ],
+ "gains_raw_px_per_deg": {
+  "pan_y": -16.18,
+  "tilt_x": 15.0
+ },
+ "steps": [
+  {
+   "cmd_deg": [
+    -15.0,
+    -23.0
+   ],
+   "note": "guess",
+   "dot_raw_px": [
+    321.48,
+    27.2
+   ],
+   "err_px": [
+    34.17,
+    367.62
+   ]
+  },
+  {
+   "cmd_deg": [
+    -17.0,
+    -21.0
+   ],
+   "note": "refine 0",
+   "dot_raw_px": [
+    344.29,
+    110.7
+   ],
+   "err_px": [
+    11.36,
+    284.12
+   ]
+  },
+  {
+   "cmd_deg": [
+    -19.0,
+    -20.24
+   ],
+   "note": "refine 1",
+   "dot_raw_px": null,
+   "err_px": null
+  }
+ ],
+ "stopped": "lost the dot",
+ "zero_cmd_deg": [
+  -19.0,
+  -20.24
+ ],
+ "final_err_px": null
+}

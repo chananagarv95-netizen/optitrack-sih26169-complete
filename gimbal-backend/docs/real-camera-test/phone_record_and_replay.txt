@@ -1,0 +1,23 @@
+=== 2026-09-30 02:29:27 camera_diagnostic.py --record .build/real-camera-test/phone_1280x720.mkv --source phone --size 1280x720 --seconds 5
+SOURCE: PHONE_SCRCPY (PHONE CAMERA)  camera_id=PHONE-SERIAL-REDACTED:0  device=adb PHONE-SERIAL-REDACTED camera 0
+RESOLUTION: 1280x720 (requested 1280x720 @ 30 fps), orientation {'rotation': 0, 'flip_h': False, 'flip_v': False}
+MEASURED FPS: 29.96   frames produced 151, consumed 151, dropped (latest-frame policy) 0, run 5.04 s, open 4.41 s
+CAPTURE->HOST LATENCY: median 108.5 ms, p95 116.4, min 96.6, max 132.7 +-12.8 ms (clock mapping)  [pts clock: device-monotonic]
+DECODE LATENCY (packet received -> BGR frame): median 1.7 ms, p95 2.0
+FRAME AGE AT CONSUMER: median 0.1 ms, p95 0.1
+FRAME IDS STRICTLY INCREASING: True   non-monotonic timestamps fixed: 0   connected at end: True
+RECORDED: .build/real-camera-test/phone_1280x720.mkv + .build/real-camera-test/phone_1280x720.mkv.timestamps.json (151 frames)
+rc=0
+total 19656
+drwxr-xr-x@  4 garvchanana  staff       128 Sep 30 02:29 .
+drwxr-xr-x@ 17 garvchanana  staff       544 Sep 30 02:29 ..
+-rw-r--r--@  1 garvchanana  staff  10034794 Sep 30 02:29 phone_1280x720.mkv
+-rw-r--r--@  1 garvchanana  staff     28114 Sep 30 02:29 phone_1280x720.mkv.timestamps.json
+=== replay: camera_diagnostic.py --test --source file .build/real-camera-test/phone_1280x720.mkv --no-window --seconds 30
+SOURCE: FILE (RECORDED VIDEO)  camera_id=.build/real-camera-test/phone_1280x720.mkv  device=.build/real-camera-test/phone_1280x720.mkv
+RESOLUTION: 1280x720 (requested 1280x720 @ 30.0 fps), orientation {'rotation': 0, 'flip_h': False, 'flip_v': False}
+MEASURED FPS: 611.65   frames produced 151, consumed 151, dropped (latest-frame policy) 0, run 0.25 s, open 0.01 s
+CAPTURE->HOST LATENCY: unknown (no device capture clock mapping for this source)
+FRAME AGE AT CONSUMER: median 0.0 ms, p95 0.0
+FRAME IDS STRICTLY INCREASING: True   non-monotonic timestamps fixed: 0   connected at end: False
+rc=0

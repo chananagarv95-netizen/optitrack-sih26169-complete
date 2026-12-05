@@ -1,0 +1,550 @@
+{
+ "version": "phase4d-p5-speed",
+ "campaign_prefix": "phase4d-p5-speed",
+ "description": "Phase 4D Phase 5: operating-point study of the commanded cold-search speed (lawnmower, CGT), actuator 10 and 5 deg/s, sigma 0/10/20 DN.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "log": "docs/phase4d/PREREGISTRATION_4D.md (entry 4D-1)",
+  "written": "2026-10-03, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 106000,
+   "count": {
+    "default": 50
+   }
+  }
+ },
+ "arms": {
+  "p5_a10_s0": [
+   [
+    "lawn_v3",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 3
+     }
+    }
+   ],
+   [
+    "lawn_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "lawn_v5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5
+     }
+    }
+   ],
+   [
+    "lawn_v6",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 6
+     }
+    }
+   ],
+   [
+    "lawn_v7",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 7
+     }
+    }
+   ],
+   [
+    "lawn_v8",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 8
+     }
+    }
+   ],
+   [
+    "lawn_v9",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 9
+     }
+    }
+   ],
+   [
+    "lawn_v10",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 10
+     }
+    }
+   ]
+  ],
+  "p5_a10_s10": [
+   [
+    "lawn_v3",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 3
+     }
+    }
+   ],
+   [
+    "lawn_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "lawn_v5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5
+     }
+    }
+   ],
+   [
+    "lawn_v6",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 6
+     }
+    }
+   ],
+   [
+    "lawn_v7",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 7
+     }
+    }
+   ],
+   [
+    "lawn_v8",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 8
+     }
+    }
+   ],
+   [
+    "lawn_v9",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 9
+     }
+    }
+   ],
+   [
+    "lawn_v10",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 10
+     }
+    }
+   ]
+  ],
+  "p5_a10_s20": [
+   [
+    "lawn_v3",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 3
+     }
+    }
+   ],
+   [
+    "lawn_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "lawn_v5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5
+     }
+    }
+   ],
+   [
+    "lawn_v6",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 6
+     }
+    }
+   ],
+   [
+    "lawn_v7",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 7
+     }
+    }
+   ],
+   [
+    "lawn_v8",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 8
+     }
+    }
+   ],
+   [
+    "lawn_v9",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 9
+     }
+    }
+   ],
+   [
+    "lawn_v10",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 10
+     }
+    }
+   ]
+  ],
+  "p5_a5_s0": [
+   [
+    "lawn_v2",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 2
+     }
+    }
+   ],
+   [
+    "lawn_v3",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 3
+     }
+    }
+   ],
+   [
+    "lawn_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "lawn_v5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5
+     }
+    }
+   ]
+  ],
+  "p5_a5_s10": [
+   [
+    "lawn_v2",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 2
+     }
+    }
+   ],
+   [
+    "lawn_v3",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 3
+     }
+    }
+   ],
+   [
+    "lawn_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "lawn_v5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5
+     }
+    }
+   ]
+  ],
+  "p5_a5_s20": [
+   [
+    "lawn_v2",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 2
+     }
+    }
+   ],
+   [
+    "lawn_v3",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 3
+     }
+    }
+   ],
+   [
+    "lawn_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "lawn_v5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "p5_a10_s0",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 10
+     }
+    }
+   ]
+  },
+  {
+   "name": "p5_a10_s10",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p5_a10_s20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p5_a5_s0",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 5
+     }
+    }
+   ]
+  },
+  {
+   "name": "p5_a5_s10",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p5_a5_s20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

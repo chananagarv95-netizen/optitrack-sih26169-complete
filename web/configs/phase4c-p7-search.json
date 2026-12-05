@@ -1,0 +1,277 @@
+{
+ "version": "phase4c-p7-search",
+ "campaign_prefix": "phase4c-p7-search",
+ "description": "Phase 4C Phase 7: search strategy (lawnmower / constant-speed spiral / uncertainty-aware greedy), acquisition and reacquisition.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "protocol": "docs/PHASE4C_RESEARCH_EXPERIMENT_PLAN.md",
+  "log": "docs/phase4c/PREREGISTRATION_LOG.md (entry 2)",
+  "written": "2026-10-02, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 103000,
+   "count": {
+    "default": 20
+   }
+  }
+ },
+ "arms": {
+  "p7_5_acq": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "cgt_sD_spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "cgt_sD_greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ]
+  ],
+  "p7_5_occl": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "cgt_sD_spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "cgt_sD_greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ]
+  ],
+  "p7_10_acq": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "cgt_sD_spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "cgt_sD_greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ]
+  ],
+  "p7_10_occl": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "cgt_sD_spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "cgt_sD_greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "p7_5_acq",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "clean",
+     "patch": {
+      "gimbal_rate_deg_s": 5
+     }
+    },
+    {
+     "id": "sigma10",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p7_5_occl",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "occ1s",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "occlusion": {
+       "start_s": 7,
+       "duration_s": 1.0
+      }
+     }
+    },
+    {
+     "id": "occ3_5s",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "occlusion": {
+       "start_s": 7,
+       "duration_s": 3.5
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "p7_10_acq",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "clean",
+     "patch": {
+      "gimbal_rate_deg_s": 10
+     }
+    },
+    {
+     "id": "sigma10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p7_10_occl",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "occ1s",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "occlusion": {
+       "start_s": 7,
+       "duration_s": 1.0
+      }
+     }
+    },
+    {
+     "id": "occ3_5s",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "occlusion": {
+       "start_s": 7,
+       "duration_s": 3.5
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

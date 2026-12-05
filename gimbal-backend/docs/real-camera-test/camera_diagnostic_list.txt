@@ -1,0 +1,25 @@
+MACOS:
+  macOS 26.3.1 (25D771280a)
+TOOLS:
+  ffmpeg = /opt/homebrew/bin/ffmpeg
+  adb    = /Users/garvchanana/Library/Android/sdk/platform-tools/adb
+  scrcpy = /opt/homebrew/bin/scrcpy
+  scrcpy version = 4.1, server jar = /opt/homebrew/share/scrcpy/scrcpy-server
+CAMERAS (AVFoundation index <-> name <-> macOS unique id):
+  [0] FaceTime HD Camera  id=FDF90FEB-59E5-4FCF-AABD-DA03C4E19BFB  model=FaceTime HD Camera
+  excluded (screen capture, never a camera): [1] Capture screen 0
+USB (SPUSBHostDataType):
+  realme P3 5G  22d9:2769  serial=PHONE-SERIAL-REDACTED  480 Mb/s  <- Android phone? (OPPO/realme/OnePlus, heuristic)
+  USB Single Serial  1a86:55d4  serial=5A77055098  12 Mb/s
+ADB:
+  PHONE-SERIAL-REDACTED  device  usb:0-1 product:RMX5070IN model:RMX5070 device:RE608EL1 transport_id:3
+ANDROID:
+  USB = YES (realme P3 5G, 22d9:2769)
+  ADB = YES (PHONE-SERIAL-REDACTED, RMX5070, Android 16, SDK 36, USB mode 'adb')
+  UVC = NO
+  BACK CAMERA = YES (id 0 4096x3072, id 2 1600x1200, id 3 4096x3072)
+PHONE SOURCE: PHONE_SCRCPY - scrcpy camera protocol over adb (PHONE-SERIAL-REDACTED, back camera id 0)
+  (UVC is the preferred path when available; scrcpy is the fallback in use)
+OPTIONAL:
+  UVC: the phone is not exposed as a USB webcam (this phone has the Android USB webcam service).
+    -> optional: Android 14+: USB notification > "Webcam"; it then appears in --list as a camera.

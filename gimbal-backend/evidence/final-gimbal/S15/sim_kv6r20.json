@@ -1,0 +1,4 @@
+{"tracker": {"mode": "darkhorse"},
+ "control": {"command_rate_hz": 20, "kp": 0.6, "kv": 0.6},
+ "simulation": {"latency_s": 0.13, "latency_jitter_s": 0.015, "servo": {"speed_deg_s": 200.0, "lag_s": 0.06, "dead_time_s": 0.03, "backlash_deg": 1.8, "deadband_deg": 0.5},
+   "firmware_profile": {"PAN": [1500, 1000, -2000, 2000, 3000, 1], "TILT": [1500, 1000, -1200, 1200, 3000, 1]}}}

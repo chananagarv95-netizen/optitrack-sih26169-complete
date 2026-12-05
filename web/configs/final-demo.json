@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "description": "Deterministic demonstration settings; these settings are not a claim of SIH performance compliance.",
+  "environment": {
+    "FSOC_PORT": "4010",
+    "FSOC_WEB_PORT": "3017",
+    "FSOC_ANALYSIS_MAX_PIXELS": "2073600",
+    "FSOC_FFMPEG_THREADS": "0",
+    "FSOC_ML_ALLOW_ACTIVE": "0"
+  },
+  "simulation": {
+    "mode": "simulation",
+    "seed": 42,
+    "realtime": true,
+    "duration_s": 20,
+    "fps": 30,
+    "motion": "figure8",
+    "resolution": { "width": 640, "height": 480 },
+    "fov_deg": { "x": 4, "y": 3 },
+    "gimbal_rate_deg_s": 5,
+    "pan_rate_deg_s": 5,
+    "tilt_rate_deg_s": 5,
+    "target": { "shape": "square", "size_px": 10, "initial_deg": { "az": 0, "el": 0 } },
+    "noise": { "type": "none" },
+    "jitter_px_per_frame": 0,
+    "atmosphere": "clear",
+    "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 0 },
+    "vibration": 0,
+    "turbulence": 0,
+    "gust": 0,
+    "glint": false,
+    "preprocess": "none",
+    "ml_mode": "off"
+  },
+  "video": {
+    "recording_id": "real_0006",
+    "split": "train",
+    "original_filename": "20260920_064259.mp4",
+    "note": "Use the original 4K phone file. The dataset symlink points to a separately derived 1080p30 recording and is not the same benchmark input. FOV values are uncalibrated estimator assumptions, not measured camera calibration.",
+    "configuration": {
+      "mode": "video",
+      "realtime": false,
+      "target_profile": "green_laser",
+      "fov_deg": { "x": 1.2, "y": 0.67 },
+      "gimbal_rate_deg_s": 5,
+      "preprocess": "none",
+      "ml_mode": "off"
+    }
+  }
+}

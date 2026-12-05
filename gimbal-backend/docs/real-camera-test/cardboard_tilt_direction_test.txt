@@ -1,0 +1,16 @@
+=== cardboard tilt direction test 2026-09-30 03:23:00
+camera: PHONE_SCRCPY RMX5070 back camera 0
+board boot banner seen: True
+armed: {'state': 'ENABLED', 'servo_deg': [90, 90], 'commanded_deg': [0, 0], 'limits_servo_deg': ((70, 110), (70, 110)), 'pan_servo': 'ATTACHED', 'tilt_servo': 'ATTACHED', 'firmware': 'SIH OPTITRACK - CARDBOARD GIMBAL TEST'}
+pose (0,0) frame 87 blocked-rows fraction 0.68 (mean 63, sd 8.3)
+tilt +5 deg (servo [90, 95]): image shift dx=+3.4 dy=+71.6 px (response 0.24); blocked 0.90
+tilt -5 deg (servo [90, 85]): image shift dx=+0.6 dy=-52.3 px (response 0.36); blocked 0.46
+RESULT: camera DOWN = logical tilt sign -1 (servo below 90); rough tilt scale 12.4 px/deg at 1280x720
+down  5 deg (servo [90, 85]): blocked-rows fraction 0.47
+down 10 deg (servo [90, 80]): blocked-rows fraction 0.48
+down 15 deg (servo [90, 75]): blocked-rows fraction 0.40
+down 20 deg (servo [90, 70]): blocked-rows fraction 0.35
+HOLD at (0, -20) (STOP, PWM on)
+2.5 s after closing the port: shift vs the (0,0) view dy=-306.4 px (near 0 = board reset to HOME on close)
+03:24:21 return to centre: port open (board resets, firmware HOME at boot), banner True servo [90, 90]
+holding at servo [90, 90] (STOP, PWM on)

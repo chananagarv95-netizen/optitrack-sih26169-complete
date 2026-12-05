@@ -1,0 +1,326 @@
+{
+ "version": "phase4c-a2-dev",
+ "campaign_prefix": "phase4c-a2-dev",
+ "description": "Phase 4C A2 development set: handover-time fit for the acquisition model (dev seeds 96000-96019 only).",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "protocol": "docs/PHASE4C_RESEARCH_EXPERIMENT_PLAN.md",
+  "log": "docs/phase4c/PREREGISTRATION_LOG.md (entry 2)",
+  "written": "2026-10-02, before the first run"
+ },
+ "seed_sets": {
+  "dev": {
+   "start": 96000,
+   "count": {
+    "default": 20
+   }
+  }
+ },
+ "arms": {
+  "a2dev_5_s0": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_5_s10": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_5_s20": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_7_5_s0": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 30,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_7_5_s10": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 30,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_7_5_s20": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 30,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_10_s0": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_10_s10": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "a2dev_10_s20": [
+   [
+    "cgt_sD_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "a2dev_5_s0",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 5
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_5_s10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_5_s20",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_7_5_s0",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 7.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_7_5_s10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 7.5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_7_5_s20",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 7.5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_10_s0",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 10
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_10_s10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "a2dev_10_s20",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

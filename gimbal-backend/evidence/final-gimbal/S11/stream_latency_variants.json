@@ -1,0 +1,26 @@
+{
+ "utc": "2026-10-04T12:51:39Z",
+ "label": "MEASURED (realme RMX5070 -> Mac, scrcpy camera)",
+ "variants": [
+  {
+   "variant": "baseline 1280x720@30 8M",
+   "error": "CameraError: no authorised adb device (see: python camera_diagnostic.py --phone)"
+  },
+  {
+   "variant": "codec latency=1,priority=0",
+   "error": "CameraError: no authorised adb device (see: python camera_diagnostic.py --phone)"
+  },
+  {
+   "variant": "4M bitrate",
+   "error": "CameraError: no authorised adb device (see: python camera_diagnostic.py --phone)"
+  },
+  {
+   "variant": "60 fps",
+   "error": "CameraError: no authorised adb device (see: python camera_diagnostic.py --phone)"
+  },
+  {
+   "variant": "960x540@30",
+   "error": "CameraError: no authorised adb device (see: python camera_diagnostic.py --phone)"
+  }
+ ]
+}

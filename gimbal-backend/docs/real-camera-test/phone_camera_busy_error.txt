@@ -1,0 +1,47 @@
+Phone camera held by the phone's own camera app (observed by chance, 2026-09-30 02:36-02:37)
+
+--- 02:36:39  ScrcpyCameraSource open (python, same code as camera_diagnostic.py --test) failed with:
+camera.sources.CameraError: connection closed before the codec id. The phone camera is busy: close the camera app / turn off USB Webcam mode. Server log: [server] INFO: Device: [realme] realme RMX5070 (Android 16)
+[server] INFO: Using camera '0'
+[server] ERROR: Video encoding error
+java.io.IOException: android.hardware.camera2.CameraAccessException: CAMERA_IN_USE (4): connectHelper:2682: Higher-priority client using camera, ID "0" currently unavailable
+	at com.genymobile.scrcpy.video.CameraCapture.init(CameraCapture.java:126)
+	at com.genymobile.scrcpy.video.SurfaceCapture.init(SurfaceCapture.java:22)
+	at com.genymobile.scrcpy.video.SurfaceEncoder.streamCapture(SurfaceEncoder.java:97)
+
+--- adb shell dumpsys activity / media.camera at that moment:
+    topResumedActivity=ActivityRecord{4378094 u0 com.oplus.camera/.Camera t6843}
+(Camera ID: 0, Cost: 99, PID: 28762, Score: 0, State: 2User Id: 0, Client Package Name: com.oplus.camera, Conflicting Client Devices: {})
+  09-30 02:36:39 : REJECT device 0 client for package com.android.shell (PID 18908), reason: (Status(-8, EX_SERVICE_SPECIFIC): '7: connectHelper:2682: Higher-priority client using camera, ID "0" currently unavailable')
+  09-30 02:36:39 : DENIED connect device 0 client for package com.android.shell (PID 18908, score 1001 state 20) due to eviction policy
+   - Blocked by existing device 0 client for package com.oplus.camera(PID 28762, score 0, state 2)
+  09-30 02:36:37 : CONNECT device 0 client for package com.oplus.camera (PID 28762)
+
+--- 02:37:02  camera_diagnostic.py --test --source phone --seconds 5 --no-window  (camera app still open), first lines:
+FAILED: PHONE CAMERA not available (the Mac webcam is NOT used as a substitute; use --source mac to test it explicitly).
+BACK CAMERA: UNKNOWN (scrcpy --list-cameras failed: FO: List of cameras:
+    (none)
+rc=1
+  -> scrcpy --list-cameras lists NO cameras while the camera app holds them. Discovery was changed afterwards to
+     report this as "BACK CAMERA = NO (scrcpy lists NO cameras: the phone camera app or USB Webcam mode is
+     probably holding them)" instead of the raw log fragment.
+
+--- 02:37:21  the camera app had been closed on the phone; the same commands work again:
+=== camera_diagnostic.py --phone
+ANDROID:
+  USB = YES (realme P3 5G, 22d9:2769)
+  ADB = YES (PHONE-SERIAL-REDACTED, RMX5070, Android 16, SDK 36, USB mode 'adb')
+  UVC = NO
+  BACK CAMERA = YES (id 0 4096x3072, id 2 1600x1200, id 3 4096x3072)
+PHONE SOURCE: PHONE_SCRCPY - scrcpy camera protocol over adb (PHONE-SERIAL-REDACTED, back camera id 0)
+  (UVC is the preferred path when available; scrcpy is the fallback in use)
+rc=0
+=== camera_diagnostic.py --test --source phone --seconds 5 --no-window
+SOURCE: PHONE_SCRCPY (PHONE CAMERA)  camera_id=PHONE-SERIAL-REDACTED:0  device=adb PHONE-SERIAL-REDACTED camera 0
+RESOLUTION: 1280x720 (requested 1280x720 @ 30 fps), orientation {'rotation': 0, 'flip_h': False, 'flip_v': False}
+MEASURED FPS: 30.05   frames produced 152, consumed 152, dropped (latest-frame policy) 0, skipped upstream (device pts gaps) 1, run 5.03 s, open 4.96 s
+CAPTURE->HOST LATENCY: median 106.5 ms, p95 119.0, min 92.8, max 174.6 +-11.5 ms (clock mapping)  [pts clock: device-monotonic]
+DECODE LATENCY (packet received -> BGR frame): median 9.2 ms, p95 11.0
+FRAME AGE AT CONSUMER: median 0.1 ms, p95 0.1
+FRAME IDS STRICTLY INCREASING: True   non-monotonic timestamps fixed: 0   connected at end: True
+rc=0

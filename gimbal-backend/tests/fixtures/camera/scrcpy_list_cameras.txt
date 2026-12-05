@@ -1,0 +1,10 @@
+/opt/homebrew/Cellar/scrcpy/4.1_1/share/scrcpy/scrcpy-server: 1 file pushed, 0 skipped. 395.8 MB/s (733706 bytes in 0.002s)
+[server] INFO: Device: [realme] realme RMX5070 (Android 16)
+[server] INFO: List of cameras:
+    --camera-id=0    (back, 4096x3072, fps={10, 15, 24, 30}, zoom-range=[1, 10])
+    --camera-id=1    (front, 2304x1728, fps={10, 15, 24, 30}, zoom-range=[1, 10])
+    --camera-id=2    (back, 1600x1200, fps={10, 15, 24, 30}, zoom-range=[1, 10])
+    --camera-id=3    (back, 4096x3072, fps={10, 15, 24, 30}, zoom-range=[0.5, 10])
+scrcpy 4.1 <https://github.com/Genymobile/scrcpy>
+INFO: ADB device found:
+INFO:     -->   (usb)  PHONE-SERIAL-REDACTED                        device  RMX5070

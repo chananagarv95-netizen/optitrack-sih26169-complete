@@ -1,0 +1,167 @@
+{
+ "utc": "2026-10-04T12:41:33Z",
+ "label": "MEASURED (fixed laser dot, portrait frame rotation 90)",
+ "neutral_us": {
+  "pan": 1800,
+  "tilt": 1568
+ },
+ "direction": {
+  "pan": -1,
+  "tilt": 1
+ },
+ "steps": [
+  {
+   "axis": "PAN",
+   "cmd_deg": 4.0,
+   "dot_px": [
+    116.48,
+    375.84
+   ],
+   "shift_px": 72.6,
+   "ok": true
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": 8.0,
+   "dot_px": [
+    42.33,
+    373.61
+   ],
+   "shift_px": 74.1,
+   "ok": true
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": 12.0,
+   "dot_px": null,
+   "shift_px": null,
+   "ok": false
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": -4.0,
+   "dot_px": [
+    229.44,
+    379.58
+   ],
+   "shift_px": 40.3,
+   "ok": true
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": -8.0,
+   "dot_px": [
+    302.28,
+    383.82
+   ],
+   "shift_px": 72.8,
+   "ok": true
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": -12.0,
+   "dot_px": [
+    378.46,
+    390.54
+   ],
+   "shift_px": 76.2,
+   "ok": true
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": -16.0,
+   "dot_px": [
+    453.42,
+    389.66
+   ],
+   "shift_px": 75.0,
+   "ok": true
+  },
+  {
+   "axis": "PAN",
+   "cmd_deg": -20.0,
+   "dot_px": [
+    524.07,
+    388.24
+   ],
+   "shift_px": 70.6,
+   "ok": true
+  },
+  {
+   "axis": "TILT",
+   "cmd_deg": 4.0,
+   "dot_px": [
+    180.51,
+    434.56
+   ],
+   "shift_px": 54.6,
+   "ok": true
+  },
+  {
+   "axis": "TILT",
+   "cmd_deg": 8.0,
+   "dot_px": [
+    181.69,
+    483.21
+   ],
+   "shift_px": 48.6,
+   "ok": true
+  },
+  {
+   "axis": "TILT",
+   "cmd_deg": 12.0,
+   "dot_px": [
+    184.9,
+    548.56
+   ],
+   "shift_px": 65.4,
+   "ok": true
+  },
+  {
+   "axis": "TILT",
+   "cmd_deg": -4.0,
+   "dot_px": [
+    179.75,
+    350.36
+   ],
+   "shift_px": 29.6,
+   "ok": true
+  },
+  {
+   "axis": "TILT",
+   "cmd_deg": -8.0,
+   "dot_px": [
+    176.04,
+    281.67
+   ],
+   "shift_px": 68.7,
+   "ok": true
+  },
+  {
+   "axis": "TILT",
+   "cmd_deg": -12.0,
+   "dot_px": [
+    171.42,
+    206.91
+   ],
+   "shift_px": 74.8,
+   "ok": true
+  }
+ ],
+ "dot_at_centre_px": [
+  189.1,
+  380.0
+ ],
+ "verified_limits_deg": {
+  "PAN": [
+   -20.0,
+   8.0
+  ],
+  "TILT": [
+   -12.0,
+   12.0
+  ]
+ },
+ "px_per_deg_pan": 16.388,
+ "px_per_deg_tilt": 13.502
+}

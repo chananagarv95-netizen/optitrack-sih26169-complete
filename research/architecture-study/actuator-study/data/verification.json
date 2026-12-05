@@ -1,0 +1,12 @@
+{
+  "prior_files_preserved": 265,
+  "five_deliverables_and_markdown_tables": "PASS",
+  "no_manufacturing_models": "PASS",
+  "independent_cantilever_statics": "PASS",
+  "support_zero_idler_limit_and_stiffness_sweep_equilibrium": "PASS",
+  "750_random_states_envelope_audit_max_excess_Nm": -0.0005642935516268488,
+  "newton_euler_vs_lagrange_max_error_Nm": 4.69416172599324e-13,
+  "support_force_and_moment_equilibrium": "PASS",
+  "preserved_phase2b_torque_reproduction": "PASS",
+  "limitations": "Analytical consistency only. No measured loads, servo performance, thermal result, FEA, bearing-life pass or physical assembly."
+}

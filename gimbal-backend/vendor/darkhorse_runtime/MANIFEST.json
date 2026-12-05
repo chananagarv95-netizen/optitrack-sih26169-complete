@@ -1,0 +1,62 @@
+{
+ "what": "Darkhorse Tier-1 + T1-C+ runtime (compiled TypeScript) for the hardware loop: node backend/darkhorse-sidecar.js",
+ "source_repo": "/Users/garvchanana/SIH-Optical-Tracking-Phase1/DARKHORSE-TIER1-IMPL/optitrack-web",
+ "source_commit": "b110a7df916ea7a745a9f1fe6b0661360a01232f",
+ "source_branch": "darkhorse/runtime-bridge",
+ "source_dirty": false,
+ "runtime_sha256": "d337b9a98e510b2b669469f0c49cd5aa9ed64b94890c71c3b7ef2f163cac14d0",
+ "node_required": ">=18",
+ "entry": "backend/darkhorse-sidecar.js",
+ "files": [
+  {
+   "path": "backend/darkhorse-runtime.js",
+   "bytes": 16318,
+   "sha256": "eaeb5830a9563d641f5f73b897b68f99e6154c95e43e1a45b4bd3f38afe30abf"
+  },
+  {
+   "path": "backend/darkhorse-sidecar.js",
+   "bytes": 1900,
+   "sha256": "0949b3c912ec8907b0d07172dc9ff7cf728948474231dc434b813ef648f7780f"
+  },
+  {
+   "path": "sim/config.js",
+   "bytes": 12397,
+   "sha256": "ec026059b634952ad81be874211db28025aa314de548abadd291e79b635a8562"
+  },
+  {
+   "path": "sim/controller.js",
+   "bytes": 7072,
+   "sha256": "844bd00a7127bab081a74dc3f5dd20c0c3d2b6f51716f00fc9ef7d0f53c3eb01"
+  },
+  {
+   "path": "sim/envelope.js",
+   "bytes": 15824,
+   "sha256": "2f5dce5bcc551ce8e35e8d5a4b1671d8770fc07bc03c15c9059b73372e910869"
+  },
+  {
+   "path": "sim/estimator.js",
+   "bytes": 15597,
+   "sha256": "c93f9d96efe7d6294dc8b6896b733eb00cf7e87ce54930c3fb3846e9159f686a"
+  },
+  {
+   "path": "sim/mathx.js",
+   "bytes": 4702,
+   "sha256": "54f5bead3f4bf2a77da0a8412e319b6aa04fd59da04285f3457508857b3a4720"
+  },
+  {
+   "path": "sim/searchPlanner.js",
+   "bytes": 17117,
+   "sha256": "d51c919bb2e08c87c8d671be2d7cac356466b4bbdf0d6f8559dfb7eac8e21dad"
+  },
+  {
+   "path": "sim/searchSupervisor.js",
+   "bytes": 14423,
+   "sha256": "5d279224c92244678b0ca2ec979e8a374d36f49051cd7d3099e3bf11e7503d45"
+  },
+  {
+   "path": "sim/stateMachine.js",
+   "bytes": 10957,
+   "sha256": "c9117ab8a1af1d6f5b498bbaf3fa77fe3366e5d6f0b531e16d8652e73a199a1a"
+  }
+ ]
+}

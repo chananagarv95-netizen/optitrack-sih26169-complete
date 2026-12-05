@@ -1,0 +1,17 @@
+{
+ "utc": "2026-10-04T11:23:38Z",
+ "label": "MEASURED: laser dot (resting laser) at the OPERATOR hand-set centre, motors free",
+ "frames_with_dot": 77,
+ "dot_raw_px": [
+  451.15,
+  503.54
+ ],
+ "spread_px": [
+  0.64,
+  0.51
+ ],
+ "frame_size": [
+  1280,
+  720
+ ]
+}

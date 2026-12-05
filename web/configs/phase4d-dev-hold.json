@@ -1,0 +1,116 @@
+{
+ "version": "phase4d-dev-hold",
+ "campaign_prefix": "phase4d-dev-hold",
+ "description": "Phase 4D DEVELOPMENT sanity (not evidence): candidate hold (N = 9 frames) and noise_cap cold-search speed vs the CGT lawnmower default; PS profile, physical smear, 10 deg/s actuator, L = 38 px = ceil(0.6*(10+1.1)*160/30)+2. Dev seeds only.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "seed_sets": {
+  "dev": {
+   "start": 109010,
+   "count": {
+    "default": 7
+   }
+  }
+ },
+ "arms": {
+  "default": [
+   [
+    "default",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "hold9",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "candidate_hold_frames": 9
+     }
+    }
+   ],
+   [
+    "noise_cap",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_rule": "noise_cap"
+     }
+    }
+   ],
+   [
+    "hold9_noise_cap",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "candidate_hold_frames": 9,
+      "search_speed_rule": "noise_cap"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "dev_s10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dev_s20",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

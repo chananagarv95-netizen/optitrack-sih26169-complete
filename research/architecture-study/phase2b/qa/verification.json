@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-09-27T00:39:41.725999+00:00",
+  "checks": {
+    "all_previous_project_content_preserved": true,
+    "nine_requested_documents_exist": true,
+    "three_concept_sheets_png_svg_exist": true,
+    "no_manufacturing_files_created": true,
+    "local_links_resolve": true,
+    "identical_phone_cradle_and_cable_in_all_architectures": true,
+    "identical_servo_mass_dimensions_and_centroidal_tensor": true,
+    "common_payload_275g_and_3mm_imbalance": true,
+    "saved_body_definitions_match_current_source": true,
+    "Newton_Euler_agrees_with_Lagrange": true,
+    "Coriolis_energy_identity": true,
+    "gravity_matches_potential_energy_gradient": true,
+    "mass_matrices_positive_definite": true,
+    "ideal_support_force_moment_equilibrium": true,
+    "positive_support_springs_and_deflections": true,
+    "reported_motor_radius_matches_geometry": true,
+    "40mm_motor_radius_not_falsely_credited_as_minimum": true,
+    "bare_phone_inertia_uses_cuboid_geometry": true,
+    "continuous_and_stiffness_limits_explicit": true,
+    "assumptions_label_every_document": true,
+    "balanced_markdown_emphasis": true,
+    "sensitivity_csv_files_present": true,
+    "visual_review_recorded": true
+  },
+  "details": {
+    "preservation": {
+      "baseline_files": 233,
+      "changed_project_content": [],
+      "finder_metadata_differences": [
+        ".DS_Store",
+        "Phase2-Architecture/.DS_Store"
+      ]
+    },
+    "missing_links": [],
+    "physics": {
+      "random_poses_per_architecture": 12,
+      "architectures": 5,
+      "max_torque_difference_Nm": 1.087744477823449e-12,
+      "max_energy_identity_residual": 4.84896844898941e-13,
+      "max_gravity_gradient_error_Nm": 3.4190705822112477e-13,
+      "minimum_mass_matrix_eigenvalue": 0.0005991596029634107,
+      "max_support_equilibrium_error": 3.122502256758253e-17
+    }
+  },
+  "hardware_tested": false,
+  "ratings_measured": false,
+  "scope": "Arithmetic, independent dynamics consistency, deliverables and preservation. Does not certify physical performance, full clearance, stiffness, actuator suitability or life."
+}

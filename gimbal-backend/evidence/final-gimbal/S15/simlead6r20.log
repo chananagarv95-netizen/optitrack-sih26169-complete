@@ -1,0 +1,13 @@
+stationary               detect 100.0%  continuity   0.0%  false-lock events 0  image error locked mean   0.0 px max    0.0 px  reacq [None]  servo lag 3.15 deg  cmd 15.9 Hz  safe_stop False  fw ENABLED
+slow_horizontal          detect 100.0%  continuity  98.0%  false-lock events 0  image error locked mean  18.7 px max   42.7 px  reacq [0.4]  servo lag 1.93 deg  cmd 15.8 Hz  safe_stop False  fw ENABLED
+slow_vertical            detect 100.0%  continuity  98.0%  false-lock events 0  image error locked mean  19.9 px max   43.5 px  reacq [0.4]  servo lag 2.22 deg  cmd 15.8 Hz  safe_stop False  fw ENABLED
+diagonal                 detect 100.0%  continuity  98.0%  false-lock events 0  image error locked mean  28.2 px max   51.6 px  reacq [0.4]  servo lag 2.88 deg  cmd 15.8 Hz  safe_stop False  fw ENABLED
+moderate                 detect 100.0%  continuity  96.0%  false-lock events 0  image error locked mean  27.7 px max   53.9 px  reacq [0.8]  servo lag 2.96 deg  cmd 15.8 Hz  safe_stop False  fw ENABLED
+temporary_disappearance  detect 100.0%  continuity  96.4%  false-lock events 0  image error locked mean  21.4 px max   44.7 px  reacq [0.4, 0.07, 0.03]  servo lag 2.40 deg  cmd 14.9 Hz  safe_stop False  fw ENABLED
+false_candidates         detect 100.0%  continuity  97.3%  false-lock events 0  image error locked mean  29.4 px max   54.2 px  reacq [0.4]  servo lag 2.94 deg  cmd 15.9 Hz  safe_stop False  fw ENABLED
+complete_loss            detect 100.0%  continuity   0.0%  false-lock events 0  image error locked mean   0.0 px max    0.0 px  reacq [None]  servo lag 2.42 deg  cmd 13.1 Hz  safe_stop False  fw ENABLED
+reacquisition            detect  99.7%  continuity   0.0%  false-lock events 0  image error locked mean   0.0 px max    0.0 px  reacq [None, None]  servo lag 2.92 deg  cmd 13.4 Hz  safe_stop False  fw ENABLED
+command_saturation       detect 100.0%  continuity  44.3%  false-lock events 0  image error locked mean  17.8 px max   69.7 px  reacq [0.4]  servo lag 1.33 deg  cmd 15.9 Hz  safe_stop False  fw ENABLED
+serial_timeout           detect 100.0%  continuity  45.7%  false-lock events 0  image error locked mean  13.0 px max   38.2 px  reacq [0.4]  servo lag 1.36 deg  cmd 8.1 Hz  safe_stop True  fw TIMED_OUT
+noisy_frames             detect 100.0%  continuity  96.9%  false-lock events 0  image error locked mean  29.9 px max   57.3 px  reacq [0.47]  servo lag 2.97 deg  cmd 15.9 Hz  safe_stop False  fw ENABLED
+wrote /private/tmp/claude-501/-Users-garvchanana/2609a06a-4091-4111-9568-e2f6d5123eb5/scratchpad/simlead6r20/summary.json 

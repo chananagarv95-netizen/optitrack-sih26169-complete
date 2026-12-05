@@ -1,0 +1,4080 @@
+{
+ "limits": "Rigid nominal meshes at sampled poses. No tolerance stack, flexible-cable motion, strength, creep or real-hardware fit.",
+ "A_printable_stl_integrity": {
+  "files": 13,
+  "all_pass": true,
+  "detail": [
+   {
+    "file": "STL/01_BASE.stl",
+    "triangles": 9136,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     179.999,
+     149.994,
+     56.6
+    ]
+   },
+   {
+    "file": "STL/02_PAN_DECK.stl",
+    "triangles": 7712,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     181.0,
+     127.0,
+     12.0
+    ]
+   },
+   {
+    "file": "STL/03_TILT_CARRIER.stl",
+    "triangles": 8932,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     60.0,
+     115.0,
+     48.0
+    ]
+   },
+   {
+    "file": "STL/04_TILT_SERVO_UPRIGHT.stl",
+    "triangles": 4684,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     126.0,
+     52.0,
+     19.8
+    ]
+   },
+   {
+    "file": "STL/05_PASSIVE_UPRIGHT.stl",
+    "triangles": 3504,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     22.0,
+     52.0,
+     124.0
+    ]
+   },
+   {
+    "file": "STL/06_BUSHING_CARTRIDGE.stl",
+    "triangles": 2040,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     26.0,
+     36.0,
+     9.0
+    ]
+   },
+   {
+    "file": "STL/07_TRUNNION.stl",
+    "triangles": 3516,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     41.0,
+     29.991,
+     20.0
+    ]
+   },
+   {
+    "file": "STL/08A_HORN_ADAPTER_PAN.stl",
+    "triangles": 4616,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     44.0,
+     44.0,
+     4.0
+    ]
+   },
+   {
+    "file": "STL/08B_HORN_ADAPTER_TILT.stl",
+    "triangles": 4616,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     44.0,
+     44.0,
+     4.0
+    ]
+   },
+   {
+    "file": "STL/09_CLAMP_ADAPTER.stl",
+    "triangles": 3232,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     22.0,
+     19.0,
+     40.0
+    ]
+   },
+   {
+    "file": "STL/10_CLAMP_BACKING_PLATE.stl",
+    "triangles": 1028,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     19.0,
+     40.0,
+     5.0
+    ]
+   },
+   {
+    "file": "STL/11_LASER_MOUNT.stl",
+    "triangles": 1104,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     30.0,
+     26.0,
+     11.0
+    ]
+   },
+   {
+    "file": "STL/12_CLAMP_ANTIROTATION_SHIM.stl",
+    "triangles": 26,
+    "watertight": true,
+    "winding_consistent": true,
+    "positive_volume": true,
+    "degenerate_faces": 0,
+    "duplicate_faces": 0,
+    "non_manifold_or_open_edges": 0,
+    "bodies": 1,
+    "manifold3d_status": "NoError",
+    "manifold3d_volume_matches": true,
+    "extents_mm": [
+     19.5,
+     34.0,
+     6.0
+    ]
+   }
+  ]
+ },
+ "A_reference_stl_integrity": {
+  "files": 149,
+  "all_watertight": true,
+  "failures": []
+ },
+ "B_manifest_hashes": {
+  "components": 162,
+  "mismatches": [],
+  "source_and_parameter_hashes_match": true
+ },
+ "C_neutral_interference": {
+  "primary_pairs_over_0.1mm3": [],
+  "fastener_cable_contacts": [
+   {
+    "a": "H_pan_horn_center",
+    "b": "R_pan_servo",
+    "mm3": 12.738,
+    "class": "factory horn screw threads into the servo output"
+   },
+   {
+    "a": "H_panhorn0",
+    "b": "R_pan_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_panhorn1",
+    "b": "R_pan_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_panhorn2",
+    "b": "R_pan_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_panhorn3",
+    "b": "R_pan_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_tilt_horn_center",
+    "b": "R_tilt_servo",
+    "mm3": 12.738,
+    "class": "factory horn screw threads into the servo output"
+   },
+   {
+    "a": "H_tilthorn0",
+    "b": "R_tilt_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_tilthorn1",
+    "b": "R_tilt_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_tilthorn2",
+    "b": "R_tilt_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "H_tilthorn3",
+    "b": "R_tilt_horn",
+    "mm3": 1.79,
+    "class": "self-tapping horn screw cuts its thread in the horn hole"
+   },
+   {
+    "a": "R_usb_cable",
+    "b": "R_usb_plug",
+    "mm3": 30.137,
+    "class": "cable enters its plug"
+   },
+   {
+    "a": "R_tilt_wire",
+    "b": "R_tilt_servo",
+    "mm3": 2.501,
+    "class": "lead exits its servo"
+   },
+   {
+    "a": "R_pan_wire",
+    "b": "R_pan_servo",
+    "mm3": 1.583,
+    "class": "lead exits its servo"
+   },
+   {
+    "a": "R_laser_wire",
+    "b": "R_laser_module",
+    "mm3": 0.308,
+    "class": "lead exits the laser"
+   }
+  ],
+  "unresolved": []
+ },
+ "E_hard_stops": {
+  "pan_positive_deg": 100.001,
+  "pan_negative_deg": -100.001,
+  "tilt_positive_deg": 70.385,
+  "tilt_negative_deg": -70.385,
+  "pan_overlap_2deg_past_stop_mm3": 43.05,
+  "tilt_overlap_2deg_past_stop_mm3": 3.76
+ },
+ "D_pose_sweep": {
+  "pan_samples_deg": [
+   -100,
+   -99.8,
+   -95,
+   -90,
+   -85,
+   -80,
+   -75,
+   -70,
+   -65,
+   -60,
+   -55,
+   -50,
+   -45,
+   -40,
+   -35,
+   -30,
+   -25,
+   -20,
+   -15,
+   -10,
+   -5,
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   55,
+   60,
+   65,
+   70,
+   75,
+   80,
+   85,
+   90,
+   95,
+   99.8,
+   100
+  ],
+  "tilt_samples_deg": [
+   -70.19,
+   -70,
+   -65,
+   -60,
+   -55,
+   -50,
+   -45,
+   -40,
+   -35,
+   -30,
+   -25,
+   -20,
+   -15,
+   -10,
+   -5,
+   0,
+   5,
+   10,
+   15,
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50,
+   55,
+   60,
+   65,
+   70,
+   70.19
+  ],
+  "poses": 1333,
+  "cross_stage_boolean_tests": 139458,
+  "required_grid": {
+   "pan": [
+    -99.8,
+    -45,
+    0,
+    45,
+    99.8
+   ],
+   "tilt": [
+    -70.19,
+    -30,
+    0,
+    30,
+    70.19
+   ]
+  },
+  "required_grid_all_included": true,
+  "collisions": [],
+  "unplanned_collisions": []
+ },
+ "D_required_pose_table": [
+  {
+   "pan": -99.8,
+   "tilt": -70.19,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": -99.8,
+   "tilt": -30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": -99.8,
+   "tilt": 0,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.15,
+   "min_gap_tilt_to_fixed_mm": 20.741,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": -99.8,
+   "tilt": 30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 29.266,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": -99.8,
+   "tilt": 70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": -45,
+   "tilt": -70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": -45,
+   "tilt": -30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": -45,
+   "tilt": 0,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.15,
+   "min_gap_tilt_to_fixed_mm": 20.741,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": -45,
+   "tilt": 30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 20.849,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": -45,
+   "tilt": 70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": 0,
+   "tilt": -70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.724
+  },
+  {
+   "pan": 0,
+   "tilt": -30,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.724
+  },
+  {
+   "pan": 0,
+   "tilt": 0,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.15,
+   "min_gap_tilt_to_fixed_mm": 20.741,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.724
+  },
+  {
+   "pan": 0,
+   "tilt": 30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.724
+  },
+  {
+   "pan": 0,
+   "tilt": 70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.724
+  },
+  {
+   "pan": 45,
+   "tilt": -70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": 45,
+   "tilt": -30,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": 45,
+   "tilt": 0,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.15,
+   "min_gap_tilt_to_fixed_mm": 20.741,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": 45,
+   "tilt": 30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 21.77,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": 45,
+   "tilt": 70.19,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": 0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.89
+  },
+  {
+   "pan": 99.8,
+   "tilt": -70.19,
+   "tilt_vs_pan_overlap_mm3": -0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": 99.8,
+   "tilt": -30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": 99.8,
+   "tilt": 0,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.15,
+   "min_gap_tilt_to_fixed_mm": 20.741,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": 99.8,
+   "tilt": 30,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 5.149,
+   "min_gap_tilt_to_fixed_mm": 24.263,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  },
+  {
+   "pan": 99.8,
+   "tilt": 70.19,
+   "tilt_vs_pan_overlap_mm3": 0.0,
+   "pan_vs_fixed_overlap_mm3": -0.0,
+   "tilt_vs_fixed_overlap_mm3": 0.0,
+   "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+   "min_gap_tilt_to_fixed_mm": 30.0,
+   "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+  }
+ ],
+ "D_payload_min_clearance_to_deck": [
+  {
+   "part": "R_phone",
+   "min_z_mm": 84.24,
+   "clearance_to_deck_top_mm": 21.24,
+   "at_tilt_deg": 9.55
+  },
+  {
+   "part": "R_usb_plug",
+   "min_z_mm": 70.41,
+   "clearance_to_deck_top_mm": 7.41,
+   "at_tilt_deg": 8.55
+  },
+  {
+   "part": "R_clamp_keepout",
+   "min_z_mm": 92.05,
+   "clearance_to_deck_top_mm": 29.05,
+   "at_tilt_deg": 18.6
+  },
+  {
+   "part": "R_clamp_lug",
+   "min_z_mm": 106.59,
+   "clearance_to_deck_top_mm": 43.59,
+   "at_tilt_deg": 24.63
+  },
+  {
+   "part": "03_TILT_CARRIER",
+   "min_z_mm": 123.73,
+   "clearance_to_deck_top_mm": 60.73,
+   "at_tilt_deg": -33.68
+  },
+  {
+   "part": "09_CLAMP_ADAPTER",
+   "min_z_mm": 111.53,
+   "clearance_to_deck_top_mm": 48.53,
+   "at_tilt_deg": 28.15
+  },
+  {
+   "part": "10_CLAMP_BACKING_PLATE",
+   "min_z_mm": 101.61,
+   "clearance_to_deck_top_mm": 38.61,
+   "at_tilt_deg": 23.63
+  },
+  {
+   "part": "12_CLAMP_ANTIROTATION_SHIM",
+   "min_z_mm": 115.52,
+   "clearance_to_deck_top_mm": 52.52,
+   "at_tilt_deg": 29.16
+  },
+  {
+   "part": "H_clamp_m4",
+   "min_z_mm": 101.19,
+   "clearance_to_deck_top_mm": 38.19,
+   "at_tilt_deg": 10.05
+  },
+  {
+   "part": "H_clampkey",
+   "min_z_mm": 102.33,
+   "clearance_to_deck_top_mm": 39.33,
+   "at_tilt_deg": -11.06
+  },
+  {
+   "part": "11_LASER_MOUNT",
+   "min_z_mm": 134.84,
+   "clearance_to_deck_top_mm": 71.84,
+   "at_tilt_deg": -70.39
+  },
+  {
+   "part": "R_laser_module",
+   "min_z_mm": 137.27,
+   "clearance_to_deck_top_mm": 74.27,
+   "at_tilt_deg": -70.39
+  }
+ ],
+ "F_optics": {
+  "camera_keepout_zone": "phone width x 60 mm behind the back x from 10 mm above the phone centre to the phone top; the lens is assumed in the upper half (field-verified)",
+  "camera_zone_intrusions": [],
+  "laser_beam_600mm_obstructions_at_neutral": []
+ },
+ "G_floating_parts": {
+  "components": 162,
+  "connected_to_base": 162,
+  "not_connected": [],
+  "contact_threshold_mm": 0.35
+ },
+ "H_usb_plug_min_clearance_to_deck_over_tilt_range": [
+  {
+   "part": "R_usb_plug",
+   "min_z_mm": 70.41,
+   "clearance_to_deck_top_mm": 7.41,
+   "at_tilt_deg": 8.55
+  }
+ ],
+ "H_serviceability": {
+  "assembly_steps": [
+   "S1 base, pan servo, ear bolts",
+   "S2 pan horn, horn screw, pan horn adapter",
+   "S3 deck onto the pan adapter; stop pin",
+   "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+   "S5 tilt servo into its upright, ear bolts",
+   "S6 tilt horn pressed onto the spline (no screw yet)",
+   "S7 bench: carrier + tilt adapter + trunnion",
+   "S8 carrier lowered in; horn screws; horn centre screw",
+   "S9 bushing cartridge onto the journal; fender washer + DIN 985 nyloc",
+   "S10 laser mount",
+   "S11 clamp adapter onto the carrier (captive nuts in the carrier)",
+   "S12 anti-rotation shim hooked on the hanger",
+   "S13 existing clamp + backing plate + M4 + keying bolt",
+   "S14 phone, USB, cables, ESP32"
+  ],
+  "components_without_step": [],
+  "tool_access": [
+   {
+    "fastener": "panear00",
+    "size": "M3x45",
+    "step": "S1 base, pan servo, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panear01",
+    "size": "M3x45",
+    "step": "S1 base, pan servo, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panear10",
+    "size": "M3x45",
+    "step": "S1 base, pan servo, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panear11",
+    "size": "M3x45",
+    "step": "S1 base, pan servo, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "pan_horn_center",
+    "size": "M3x8",
+    "step": "S2 pan horn, horn screw, pan horn adapter",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panhorn0",
+    "size": "M2x8",
+    "step": "S2 pan horn, horn screw, pan horn adapter",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panhorn1",
+    "size": "M2x8",
+    "step": "S2 pan horn, horn screw, pan horn adapter",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panhorn2",
+    "size": "M2x8",
+    "step": "S2 pan horn, horn screw, pan horn adapter",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panhorn3",
+    "size": "M2x8",
+    "step": "S2 pan horn, horn screw, pan horn adapter",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panadapt00",
+    "size": "M3x16",
+    "step": "S3 deck onto the pan adapter; stop pin",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panadapt01",
+    "size": "M3x16",
+    "step": "S3 deck onto the pan adapter; stop pin",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panadapt10",
+    "size": "M3x16",
+    "step": "S3 deck onto the pan adapter; stop pin",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panadapt11",
+    "size": "M3x16",
+    "step": "S3 deck onto the pan adapter; stop pin",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "panstop",
+    "size": "M3x35",
+    "step": "S3 deck onto the pan adapter; stop pin",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "tiltear00",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       0,
+       50
+      ]
+     ],
+     "longest_free_mm": 50,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "tiltear01",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       0,
+       50
+      ]
+     ],
+     "longest_free_mm": 50,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "tiltear10",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       180,
+       70
+      ]
+     ],
+     "longest_free_mm": 70,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "tiltear11",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       180,
+       70
+      ]
+     ],
+     "longest_free_mm": 70,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "leftfoot00",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "leftfoot01",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "leftfoot10",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "leftfoot11",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "tilt_horn_center",
+    "size": "M3x8",
+    "step": "S8 carrier lowered in; horn screws; horn centre screw",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "tilthorn0",
+    "size": "M2x8",
+    "step": "S8 carrier lowered in; horn screws; horn centre screw",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "tilthorn1",
+    "size": "M2x8",
+    "step": "S8 carrier lowered in; horn screws; horn centre screw",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "tilthorn2",
+    "size": "M2x8",
+    "step": "S8 carrier lowered in; horn screws; horn centre screw",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "tilthorn3",
+    "size": "M2x8",
+    "step": "S8 carrier lowered in; horn screws; horn centre screw",
+    "tool_corridor_mm": [
+     4.4,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "cradle0",
+    "size": "M3x12",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "cradle1",
+    "size": "M3x12",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "cradle2",
+    "size": "M3x12",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "cradle3",
+    "size": "M3x12",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "trfl0",
+    "size": "M3x14",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "trfl1",
+    "size": "M3x14",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "stub_core",
+    "size": "M3x35",
+    "step": "S7 bench: carrier + tilt adapter + trunnion",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [],
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "rightfoot00",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "rightfoot01",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "rightfoot10",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "rightfoot11",
+    "size": "M3x14",
+    "step": "S4 uprights onto the deck (bolts from above, nuts captive in the deck)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "bush0",
+    "size": "M3x10",
+    "step": "S9 bushing cartridge onto the journal; fender washer + DIN 985 nyloc",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "bush1",
+    "size": "M3x10",
+    "step": "S9 bushing cartridge onto the journal; fender washer + DIN 985 nyloc",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "hanger0",
+    "size": "M3x16",
+    "step": "S11 clamp adapter onto the carrier (captive nuts in the carrier)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "hanger1",
+    "size": "M3x16",
+    "step": "S11 clamp adapter onto the carrier (captive nuts in the carrier)",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "clamp_m4",
+    "size": "M4x20",
+    "step": "S13 existing clamp + backing plate + M4 + keying bolt",
+    "tool_corridor_mm": [
+     7.2,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "clampkey",
+    "size": "M3x20",
+    "step": "S13 existing clamp + backing plate + M4 + keying bolt",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "laser0",
+    "size": "M3x25",
+    "step": "S10 laser mount",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   },
+   {
+    "fastener": "laser1",
+    "size": "M3x25",
+    "step": "S10 laser mount",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": null,
+    "open_end_spanner": null
+   }
+  ],
+  "tool_blocked": [],
+  "nut_socket_blocked": [
+   {
+    "fastener": "tiltear00",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       0,
+       50
+      ]
+     ],
+     "longest_free_mm": 50,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "tiltear01",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       0,
+       50
+      ]
+     ],
+     "longest_free_mm": 50,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "tiltear10",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       180,
+       70
+      ]
+     ],
+     "longest_free_mm": 70,
+     "pass": true
+    }
+   },
+   {
+    "fastener": "tiltear11",
+    "size": "M3x14",
+    "step": "S5 tilt servo into its upright, ear bolts",
+    "tool_corridor_mm": [
+     6.0,
+     30.0
+    ],
+    "blocked_by": [],
+    "nut_socket_blocked_by": [
+     "R_tilt_servo"
+    ],
+    "open_end_spanner": {
+     "open_end_spanner_free_direction_deg_and_length_mm": [
+      [
+       180,
+       70
+      ]
+     ],
+     "longest_free_mm": 70,
+     "pass": true
+    }
+   }
+  ],
+  "nut_unreachable": [],
+  "insertion_removal_paths": [
+   {
+    "path": "pan servo lifts out of its seat (+z)",
+    "steps": 60,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "tilt servo withdraws inboard through the upright window (+x)",
+    "steps": 49,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "carrier sub-assembly lowers into the yoke from above (-z), stub into the U-slot",
+    "steps": 120,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "bushing cartridge slides onto the journal from outboard (-x); captive nuts already in 05",
+    "steps": 24,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "laser mount lifts off (+z) after its 2 bolts (captive nuts stay in the beam)",
+    "steps": 30,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "phone leaves toward the screen side (-y) once the clamp jaw is opened",
+    "steps": 80,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "phone inserted from the screen side (+y) into the opened clamp",
+    "steps": 80,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "clamp drops off the adapter (-z) then out (-y) after the M4, keying bolt and backing plate are removed",
+    "steps": 50,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "USB-C plug unplugs (9 mm along the phone, > 6.65 mm USB-C mating depth) then leaves toward the screen side (30 mm), with the tilt at -30 deg",
+    "steps": 39,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "anti-rotation shim slides off the hanger top toward the jaw side (-x) with the clamp removed",
+    "steps": 40,
+    "collisions": [],
+    "pass": true
+   },
+   {
+    "path": "clamp adapter slides over its full +/-4 mm y-slot on the two hanger bolts",
+    "steps": 17,
+    "collisions": [],
+    "pass": true
+   }
+  ]
+ },
+ "I_phone_width_variants": [
+  {
+   "phone_width_mm": 55.0,
+   "fixed_jaw_side_x": 41.83,
+   "collisions": []
+  },
+  {
+   "phone_width_mm": 78.0,
+   "fixed_jaw_side_x": 41.83,
+   "collisions": []
+  }
+ ],
+ "J1_adjustment_configurations": {
+  "grid": "adapter y-slot {-4,0,+4} x hole offset behind phone back {-8,-2,+4} (photo range) x hanger X-shim {0,2.4,4} x lug thickness {3,6,12}; neutral + 25 required poses",
+  "configs": 81,
+  "configs_with_collision": [],
+  "min_thread_protrusion_mm": 1.0,
+  "min_phone_back_to_beam_mm": 2.0,
+  "min_hanger_tip_to_05_mm": 4.8,
+  "all": [
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -4.0,
+    "phone_back_to_beam_mm": 10.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -10.0,
+    "phone_back_to_beam_mm": 16.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": -4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -16.0,
+    "phone_back_to_beam_mm": 22.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 0.0,
+    "phone_back_to_beam_mm": 6.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -6.0,
+    "phone_back_to_beam_mm": 12.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 0.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -12.0,
+    "phone_back_to_beam_mm": 18.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -8.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": 4.0,
+    "phone_back_to_beam_mm": 2.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": -2.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -2.0,
+    "phone_back_to_beam_mm": 8.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 0.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 2.4,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x16"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 1.0,
+     "hanger_tip_to_05_mm": 7.2
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 3.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 5.4,
+     "clampkey": 5.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 6.0,
+    "bolts": {
+     "M4": "M4x20",
+     "key": "M3x20",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 2.4,
+     "clampkey": 2.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   },
+   {
+    "adapter_dy": 4.0,
+    "hole_offset_behind_back": 4.0,
+    "x_shim": 4.0,
+    "lug_t": 12.0,
+    "bolts": {
+     "M4": "M4x25",
+     "key": "M3x25",
+     "hanger": "M3x20"
+    },
+    "protrusion_mm": {
+     "clamp_m4": 1.4,
+     "clampkey": 1.7,
+     "hanger": 3.4,
+     "hanger_tip_to_05_mm": 4.8
+    },
+    "phone_back_y": -8.0,
+    "phone_back_to_beam_mm": 14.0,
+    "collisions": [],
+    "n_collisions": 0
+   }
+  ]
+ },
+ "J2_laser_adjustment": {
+  "configs": [
+   {
+    "yaw_deg": -6.0,
+    "pitch_deg": -3.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": -6.0,
+    "pitch_deg": 0.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": -6.0,
+    "pitch_deg": 3.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": 0.0,
+    "pitch_deg": -3.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": 0.0,
+    "pitch_deg": 3.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": 6.0,
+    "pitch_deg": -3.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": 6.0,
+    "pitch_deg": 0.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   },
+   {
+    "yaw_deg": 6.0,
+    "pitch_deg": 3.0,
+    "collisions": [],
+    "beam_600mm_obstructions": []
+   }
+  ],
+  "bolt_hole_tilt_capacity_deg": 7.6,
+  "yaw_slot_capacity_deg": 6.48,
+  "any_collision": false,
+  "any_obstruction": false
+ },
+ "J3_cable_service_loops": {
+  "segments": [
+   {
+    "cable": "R_usb_cable",
+    "from": [
+     6,
+     "tilt"
+    ],
+    "to": [
+     11,
+     "pan"
+    ],
+    "cable_length_between_anchors_mm": 106.7,
+    "max_anchor_distance_mm": 75.4,
+    "min_anchor_distance_mm": 37.9,
+    "slack_mm": 31.4,
+    "length_ratio": 1.42,
+    "pass_ratio_1.15_and_10mm": true
+   },
+   {
+    "cable": "R_usb_cable",
+    "from": [
+     11,
+     "pan"
+    ],
+    "to": [
+     19,
+     "fixed"
+    ],
+    "cable_length_between_anchors_mm": 242.0,
+    "max_anchor_distance_mm": 194.3,
+    "min_anchor_distance_mm": 101.6,
+    "slack_mm": 47.7,
+    "length_ratio": 1.25,
+    "pass_ratio_1.15_and_10mm": true
+   },
+   {
+    "cable": "R_tilt_wire",
+    "from": [
+     5,
+     "pan"
+    ],
+    "to": [
+     11,
+     "fixed"
+    ],
+    "cable_length_between_anchors_mm": 182.6,
+    "max_anchor_distance_mm": 146.7,
+    "min_anchor_distance_mm": 53.4,
+    "slack_mm": 35.9,
+    "length_ratio": 1.24,
+    "pass_ratio_1.15_and_10mm": true
+   }
+  ],
+  "all_pass": true,
+  "limit": "Kinematic: the neutral route length between tie points on different stages versus their maximum separation over pan -100..100 x tilt -70..70 (5 deg). Bend radius, snagging and connector strain are NOT VERIFIED (flexible cables are not rigid-swept)."
+ },
+ "J4_passive_pivot": {
+  "min_gap_over_tilt_range": {
+   "03_TILT_CARRIER / 05_PASSIVE_UPRIGHT": {
+    "gap_mm": 0.5,
+    "at_tilt_deg": -70.0
+   },
+   "07_TRUNNION / H_bush0": {
+    "gap_mm": 1.5,
+    "at_tilt_deg": -70.0
+   },
+   "07_TRUNNION / H_bush1": {
+    "gap_mm": 1.5,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl0 / 06_BUSHING_CARTRIDGE": {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl0 / 05_PASSIVE_UPRIGHT": {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl1 / 06_BUSHING_CARTRIDGE": {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl1 / 05_PASSIVE_UPRIGHT": {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl0 / H_bush0": {
+    "gap_mm": 2.694,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl0 / H_bush1": {
+    "gap_mm": 2.694,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl1 / H_bush0": {
+    "gap_mm": 2.694,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl1 / H_bush1": {
+    "gap_mm": 2.694,
+    "at_tilt_deg": -70.0
+   },
+   "H_stub_core / 06_BUSHING_CARTRIDGE": {
+    "gap_mm": 2.699,
+    "at_tilt_deg": 70.0
+   },
+   "07_TRUNNION / N_bush0": {
+    "gap_mm": 2.7,
+    "at_tilt_deg": 70.0
+   },
+   "07_TRUNNION / N_bush1": {
+    "gap_mm": 2.7,
+    "at_tilt_deg": 70.0
+   },
+   "W_stub_core / 06_BUSHING_CARTRIDGE": {
+    "gap_mm": 3.0,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl0 / N_bush0": {
+    "gap_mm": 3.019,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl0 / N_bush1": {
+    "gap_mm": 3.019,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl1 / N_bush0": {
+    "gap_mm": 3.019,
+    "at_tilt_deg": 70.0
+   },
+   "H_trfl1 / N_bush1": {
+    "gap_mm": 3.019,
+    "at_tilt_deg": -70.0
+   },
+   "N_stub_core / 06_BUSHING_CARTRIDGE": {
+    "gap_mm": 4.129,
+    "at_tilt_deg": 67.5
+   },
+   "W_stub_core / W_bush0": {
+    "gap_mm": 5.149,
+    "at_tilt_deg": 70.0
+   },
+   "W_stub_core / W_bush1": {
+    "gap_mm": 5.149,
+    "at_tilt_deg": 70.0
+   },
+   "W_stub_core / H_bush0": {
+    "gap_mm": 5.251,
+    "at_tilt_deg": 70.0
+   },
+   "W_stub_core / H_bush1": {
+    "gap_mm": 5.251,
+    "at_tilt_deg": 70.0
+   },
+   "W_stub_core / 05_PASSIVE_UPRIGHT": {
+    "gap_mm": 6.324,
+    "at_tilt_deg": 65.0
+   },
+   "H_stub_core / 05_PASSIVE_UPRIGHT": {
+    "gap_mm": 6.498,
+    "at_tilt_deg": 70.0
+   },
+   "07_TRUNNION / W_bush0": {
+    "gap_mm": 6.501,
+    "at_tilt_deg": -70.0
+   },
+   "07_TRUNNION / W_bush1": {
+    "gap_mm": 6.501,
+    "at_tilt_deg": -70.0
+   },
+   "03_TILT_CARRIER / H_bush0": {
+    "gap_mm": 7.5,
+    "at_tilt_deg": -70.0
+   },
+   "03_TILT_CARRIER / H_bush1": {
+    "gap_mm": 7.5,
+    "at_tilt_deg": -70.0
+   },
+   "03_TILT_CARRIER / 06_BUSHING_CARTRIDGE": {
+    "gap_mm": 8.0,
+    "at_tilt_deg": -70.0
+   },
+   "N_stub_core / H_bush0": {
+    "gap_mm": 8.091,
+    "at_tilt_deg": 60.0
+   },
+   "N_stub_core / H_bush1": {
+    "gap_mm": 8.091,
+    "at_tilt_deg": 60.0
+   },
+   "N_stub_core / W_bush0": {
+    "gap_mm": 8.119,
+    "at_tilt_deg": 60.0
+   },
+   "N_stub_core / W_bush1": {
+    "gap_mm": 8.119,
+    "at_tilt_deg": 60.0
+   },
+   "N_stub_core / 05_PASSIVE_UPRIGHT": {
+    "gap_mm": 8.5,
+    "at_tilt_deg": -70.0
+   },
+   "03_TILT_CARRIER / N_bush0": {
+    "gap_mm": 8.7,
+    "at_tilt_deg": 70.0
+   },
+   "03_TILT_CARRIER / N_bush1": {
+    "gap_mm": 8.7,
+    "at_tilt_deg": 70.0
+   },
+   "H_stub_core / W_bush0": {
+    "gap_mm": 9.001,
+    "at_tilt_deg": -70.0
+   },
+   "H_stub_core / W_bush1": {
+    "gap_mm": 9.001,
+    "at_tilt_deg": -70.0
+   },
+   "H_stub_core / N_bush0": {
+    "gap_mm": 9.325,
+    "at_tilt_deg": 70.0
+   },
+   "H_stub_core / N_bush1": {
+    "gap_mm": 9.325,
+    "at_tilt_deg": 70.0
+   },
+   "H_stub_core / H_bush0": {
+    "gap_mm": 9.751,
+    "at_tilt_deg": 70.0
+   },
+   "H_stub_core / H_bush1": {
+    "gap_mm": 9.751,
+    "at_tilt_deg": 70.0
+   },
+   "W_stub_core / N_bush0": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "W_stub_core / N_bush1": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "N_stub_core / N_bush0": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "N_stub_core / N_bush1": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl0 / W_bush0": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl0 / W_bush1": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl1 / W_bush0": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "H_trfl1 / W_bush1": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "03_TILT_CARRIER / W_bush0": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   },
+   "03_TILT_CARRIER / W_bush1": {
+    "gap_mm": 10.0,
+    "at_tilt_deg": -70.0
+   }
+  },
+  "journal_running_clearance_diametral_mm": 0.4,
+  "axial_float_inboard_mm": 2.0,
+  "axial_float_outboard_to_fender_washer_mm": 3.0,
+  "fender_washer_radial_overlap_on_bushing_mm": 1.8,
+  "core_stack": {
+   "bolt": "M3x35",
+   "nut": "DIN 985 nylon-insert lock",
+   "nut_height_mm": 4.0,
+   "protrusion_past_nut_mm": 3.5
+  },
+  "rotating_interface": "\u00d88 printed journal (tilt) in \u00d88.4 printed bore (pan); the M3 core, washers and nyloc all turn with the journal (tilt stage)"
+ },
+ "J5_thread_engagement": {
+  "requirement_mm": 1.0,
+  "joints": [
+   {
+    "fastener": "panear00",
+    "size": "M3x45",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 4.3,
+    "pass": true
+   },
+   {
+    "fastener": "panear01",
+    "size": "M3x45",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 4.3,
+    "pass": true
+   },
+   {
+    "fastener": "panear10",
+    "size": "M3x45",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 4.3,
+    "pass": true
+   },
+   {
+    "fastener": "panear11",
+    "size": "M3x45",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 4.3,
+    "pass": true
+   },
+   {
+    "fastener": "panadapt00",
+    "size": "M3x16",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.6,
+    "pass": true
+   },
+   {
+    "fastener": "panadapt01",
+    "size": "M3x16",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.6,
+    "pass": true
+   },
+   {
+    "fastener": "panadapt10",
+    "size": "M3x16",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.6,
+    "pass": true
+   },
+   {
+    "fastener": "panadapt11",
+    "size": "M3x16",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.6,
+    "pass": true
+   },
+   {
+    "fastener": "panstop",
+    "size": "M3x35",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 25.6,
+    "pass": true
+   },
+   {
+    "fastener": "tiltear00",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.3,
+    "pass": true
+   },
+   {
+    "fastener": "tiltear01",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.3,
+    "pass": true
+   },
+   {
+    "fastener": "tiltear10",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.3,
+    "pass": true
+   },
+   {
+    "fastener": "tiltear11",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.3,
+    "pass": true
+   },
+   {
+    "fastener": "leftfoot00",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "leftfoot01",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "leftfoot10",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "leftfoot11",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "cradle0",
+    "size": "M3x12",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 2.7,
+    "pass": true
+   },
+   {
+    "fastener": "cradle1",
+    "size": "M3x12",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 2.7,
+    "pass": true
+   },
+   {
+    "fastener": "cradle2",
+    "size": "M3x12",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 2.7,
+    "pass": true
+   },
+   {
+    "fastener": "cradle3",
+    "size": "M3x12",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 2.7,
+    "pass": true
+   },
+   {
+    "fastener": "trfl0",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.3,
+    "pass": true
+   },
+   {
+    "fastener": "trfl1",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": false,
+    "protrusion_mm": 2.3,
+    "pass": true
+   },
+   {
+    "fastener": "stub_core",
+    "size": "M3x35",
+    "nut": "DIN 985 nylon-insert lock",
+    "nut_t": 4.0,
+    "captive": false,
+    "protrusion_mm": 3.5,
+    "pass": true
+   },
+   {
+    "fastener": "rightfoot00",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "rightfoot01",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "rightfoot10",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "rightfoot11",
+    "size": "M3x14",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "bush0",
+    "size": "M3x10",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.2,
+    "pass": true
+   },
+   {
+    "fastener": "bush1",
+    "size": "M3x10",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.2,
+    "pass": true
+   },
+   {
+    "fastener": "hanger0",
+    "size": "M3x16",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 3.4,
+    "pass": true
+   },
+   {
+    "fastener": "hanger1",
+    "size": "M3x16",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 3.4,
+    "pass": true
+   },
+   {
+    "fastener": "clamp_m4",
+    "size": "M4x20",
+    "nut": "ISO 4032 plain",
+    "nut_t": 3.2,
+    "captive": true,
+    "protrusion_mm": 2.4,
+    "pass": true
+   },
+   {
+    "fastener": "clampkey",
+    "size": "M3x20",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 2.7,
+    "pass": true
+   },
+   {
+    "fastener": "laser0",
+    "size": "M3x25",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   },
+   {
+    "fastener": "laser1",
+    "size": "M3x25",
+    "nut": "ISO 4032 plain",
+    "nut_t": 2.4,
+    "captive": true,
+    "protrusion_mm": 1.5,
+    "pass": true
+   }
+  ],
+  "all_pass": true,
+  "min_mm": 1.2
+ },
+ "J6_horn_installation_paths": [
+  {
+   "path": "pan horn pressed onto the spline from above (-z)",
+   "steps": 15,
+   "collisions": [],
+   "pass": true
+  },
+  {
+   "path": "08A lowered onto the pan horn (-z)",
+   "steps": 20,
+   "collisions": [],
+   "pass": true
+  },
+  {
+   "path": "tilt horn pressed onto the spline from inboard (-x)",
+   "steps": 15,
+   "collisions": [],
+   "pass": true
+  }
+ ],
+ "K_step_stl_consistency": {
+  "parts": [
+   {
+    "id": "01_BASE",
+    "volume_rel_err": 0.00011557556174138394,
+    "bbox_err_mm": 0.0034065246586294506
+   },
+   {
+    "id": "08A_HORN_ADAPTER_PAN",
+    "volume_rel_err": 2.7396283950117085e-05,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "id": "02_PAN_DECK",
+    "volume_rel_err": 0.00015273709034652923,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "id": "04_TILT_SERVO_UPRIGHT",
+    "volume_rel_err": 2.7738698443218457e-05,
+    "bbox_err_mm": 3.051757815342e-06
+   },
+   {
+    "id": "08B_HORN_ADAPTER_TILT",
+    "volume_rel_err": 2.7374168153913922e-05,
+    "bbox_err_mm": 4.9498630835783536e-14
+   },
+   {
+    "id": "03_TILT_CARRIER",
+    "volume_rel_err": 1.126301441989178e-05,
+    "bbox_err_mm": 5.018208071306e-14
+   },
+   {
+    "id": "07_TRUNNION",
+    "volume_rel_err": 0.0003570922268010558,
+    "bbox_err_mm": 0.004286766052246094
+   },
+   {
+    "id": "05_PASSIVE_UPRIGHT",
+    "volume_rel_err": 8.38166267234331e-06,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "id": "06_BUSHING_CARTRIDGE",
+    "volume_rel_err": 4.836062095291407e-05,
+    "bbox_err_mm": 5.54445378497825e-14
+   },
+   {
+    "id": "09_CLAMP_ADAPTER",
+    "volume_rel_err": 1.9038814016789402e-05,
+    "bbox_err_mm": 3.9079850466810004e-14
+   },
+   {
+    "id": "10_CLAMP_BACKING_PLATE",
+    "volume_rel_err": 1.408602262878843e-05,
+    "bbox_err_mm": 0.0
+   },
+   {
+    "id": "12_CLAMP_ANTIROTATION_SHIM",
+    "volume_rel_err": 2.058527102778275e-14,
+    "bbox_err_mm": 4.263256414561e-14
+   },
+   {
+    "id": "11_LASER_MOUNT",
+    "volume_rel_err": 5.5762149209474944e-06,
+    "bbox_err_mm": 1.7763568394002505e-15
+   }
+  ],
+  "max_volume_rel_err": 0.0003570922268010558,
+  "max_bbox_err_mm": 0.004286766052246094,
+  "assembly_step_solids": 179,
+  "assembly_components": 162
+ },
+ "L_render_consistency": {
+  "components": 162,
+  "all_match": true
+ },
+ "runtime_s": 279.3
+}

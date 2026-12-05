@@ -1,0 +1,129 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>OptiTrack annotation — annotation_v1</title>
+<style>
+ :root{color-scheme:dark}
+ body{margin:0;background:#0b0f14;color:#dbe4ee;font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace}
+ header{padding:10px 14px;border-bottom:1px solid #1d2734;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+ main{display:grid;grid-template-columns:1fr 320px;gap:14px;padding:14px}
+ #stage{position:relative;background:#000;border:1px solid #1d2734;border-radius:6px;overflow:hidden}
+ canvas{display:block;width:100%;cursor:crosshair}
+ aside{border:1px solid #1d2734;border-radius:6px;padding:12px;height:fit-content}
+ button{background:#16202c;color:#dbe4ee;border:1px solid #2b3a4d;border-radius:4px;padding:5px 10px;cursor:pointer;font:inherit}
+ button:hover{background:#1d2b3a}
+ .k{display:inline-block;background:#16202c;border:1px solid #2b3a4d;border-radius:3px;padding:0 5px}
+ .row{display:flex;justify-content:space-between;gap:8px;padding:2px 0;border-bottom:1px solid #131c26}
+ .state{font-weight:700} .vis{color:#39d98a} .abs{color:#ff7a7a} .amb{color:#ffc857} .occ{color:#8ab4ff}
+ #list{max-height:300px;overflow:auto;margin-top:8px}
+ input[type=number]{width:64px;background:#0f1620;color:#dbe4ee;border:1px solid #2b3a4d;border-radius:4px;padding:3px}
+ small{color:#7d8ea3}
+</style>
+<header>
+  <input type="file" id="file" accept="video/mp4,video/*">
+  <label>recording_id <input id="rid" value="real_0002" style="width:120px;background:#0f1620;color:#dbe4ee;border:1px solid #2b3a4d;border-radius:4px;padding:3px"></label>
+  <label>annotator <input id="who" value="" placeholder="your initials" style="width:90px;background:#0f1620;color:#dbe4ee;border:1px solid #2b3a4d;border-radius:4px;padding:3px"></label>
+  <label>stride <input type="number" id="stride" value="10" min="1" max="60"></label>
+  <button id="save">Export JSON</button>
+  <span id="hash"><small>sha256 pending…</small></span>
+</header>
+<main>
+  <div id="stage"><canvas id="c"></canvas></div>
+  <aside>
+    <div><b>Keys</b></div>
+    <div><span class="k">←</span>/<span class="k">→</span> step by stride &nbsp; <span class="k">Shift</span>+ step 1 frame</div>
+    <div><span class="k">click</span> set centre (marks visible)</div>
+    <div><span class="k">A</span> absent &nbsp; <span class="k">U</span> ambiguous &nbsp; <span class="k">O</span> occluded</div>
+    <div><span class="k">B</span> mark boundary &nbsp; <span class="k">D</span> delete this annotation</div>
+    <hr style="border-color:#1d2734">
+    <div class="row"><span>time</span><span id="t">—</span></div>
+    <div class="row"><span>annotations</span><span id="n">0</span></div>
+    <div class="row"><span>visible / absent</span><span id="va">0 / 0</span></div>
+    <div class="row"><span>boundaries</span><span id="nb">0</span></div>
+    <div class="row"><span>this frame</span><span id="cur" class="state">—</span></div>
+    <div id="list"></div>
+    <p><small>Annotate every <b>stride</b> frames, and add extra marks at every disappearance, reappearance, abrupt move, FOV crossing and reflection event. Boundaries must be exact: mark the last visible frame and the first visible frame after a gap.</small></p>
+  </aside>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const video=document.createElement('video'); video.muted=true; video.playsInline=true;
+const canvas=$('c'), ctx=canvas.getContext('2d');
+const marks=new Map();           // key: mediaTime rounded to 1e-6 -> annotation
+let fps=30, dur=0, ready=false;
+const key=t=>t.toFixed(6);
+
+$('file').onchange=async e=>{
+  const f=e.target.files[0]; if(!f) return;
+  video.src=URL.createObjectURL(f);
+  await video.play().catch(()=>{}); video.pause(); video.currentTime=0;
+  try{
+    const digest=await crypto.subtle.digest('SHA-256', await f.arrayBuffer());
+    $('hash').innerHTML='<small>sha256 '+[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,16)+'…</small>';
+    $('hash').dataset.full=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');
+  }catch{ $('hash').innerHTML='<small>sha256 unavailable (insecure context) — importer will compute it</small>'; }
+};
+video.onloadedmetadata=()=>{ dur=video.duration; canvas.width=video.videoWidth; canvas.height=video.videoHeight; ready=true; draw(); };
+video.onseeked=draw;
+
+function draw(){
+  if(!ready) return;
+  ctx.drawImage(video,0,0,canvas.width,canvas.height);
+  const m=marks.get(key(video.currentTime));
+  // Every existing mark, faint; the current one, bright.
+  for(const a of marks.values()) if(a.visible&&a.x!=null){
+    ctx.strokeStyle='rgba(57,217,138,.35)'; ctx.beginPath(); ctx.arc(a.x,a.y,6,0,7); ctx.stroke();
+  }
+  if(m&&m.visible&&m.x!=null){
+    ctx.strokeStyle='#39d98a'; ctx.lineWidth=2;
+    ctx.beginPath(); ctx.arc(m.x,m.y,Math.max(10,canvas.width/90),0,7); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(m.x-16,m.y); ctx.lineTo(m.x+16,m.y); ctx.moveTo(m.x,m.y-16); ctx.lineTo(m.x,m.y+16); ctx.stroke();
+  }
+  $('t').textContent=video.currentTime.toFixed(6)+' s';
+  $('cur').textContent=m?(m.visible?'VISIBLE':(m.occluded?'OCCLUDED':m.ambiguous?'AMBIGUOUS':'ABSENT'))+(m.boundary?' · BOUNDARY':''):'—';
+  $('cur').className='state '+(m?(m.visible?'vis':m.occluded?'occ':m.ambiguous?'amb':'abs'):'');
+  stats();
+}
+function stats(){
+  const all=[...marks.values()];
+  $('n').textContent=all.length;
+  $('va').textContent=all.filter(a=>a.visible).length+' / '+all.filter(a=>!a.visible).length;
+  $('nb').textContent=all.filter(a=>a.boundary).length;
+  $('list').innerHTML=all.sort((a,b)=>a.t-b.t).slice(-14).map(a=>
+    `<div class="row"><span>${a.t.toFixed(3)}s</span><span class="${a.visible?'vis':a.occluded?'occ':a.ambiguous?'amb':'abs'}">${a.visible?`${a.x|0},${a.y|0}`:a.occluded?'occluded':a.ambiguous?'ambiguous':'absent'}${a.boundary?' ·B':''}</span></div>`).join('');
+}
+function upsert(patch){
+  const k=key(video.currentTime);
+  const base=marks.get(k)||{t:video.currentTime,visible:false,x:null,y:null,ambiguous:false,occluded:false,boundary:false};
+  marks.set(k,{...base,...patch});
+  draw();
+}
+canvas.onclick=e=>{
+  const r=canvas.getBoundingClientRect();
+  upsert({visible:true,ambiguous:false,occluded:false,
+    x:(e.clientX-r.left)*canvas.width/r.width, y:(e.clientY-r.top)*canvas.height/r.height});
+};
+function step(frames){ video.pause(); video.currentTime=Math.max(0,Math.min(dur-1e-4, video.currentTime+frames/fps)); }
+addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT') return;
+  const stride=Math.max(1,Number($('stride').value)||10);
+  if(e.key==='ArrowRight'){ step(e.shiftKey?1:stride); e.preventDefault(); }
+  else if(e.key==='ArrowLeft'){ step(e.shiftKey?-1:-stride); e.preventDefault(); }
+  else if(e.key==='a'||e.key==='A') upsert({visible:false,x:null,y:null,ambiguous:false,occluded:false});
+  else if(e.key==='u'||e.key==='U') upsert({visible:false,ambiguous:true,occluded:false});
+  else if(e.key==='o'||e.key==='O') upsert({visible:false,ambiguous:false,occluded:true});
+  else if(e.key==='b'||e.key==='B'){ const m=marks.get(key(video.currentTime)); upsert({boundary:!(m&&m.boundary)}); }
+  else if(e.key==='d'||e.key==='D'){ marks.delete(key(video.currentTime)); draw(); }
+});
+$('save').onclick=()=>{
+  const payload={
+    schema:'annotation_v1', recording_id:$('rid').value.trim(), annotator_id:$('who').value.trim()||'unknown',
+    media_sha256:$('hash').dataset.full||null, created_utc:new Date().toISOString(),
+    video:{width:canvas.width,height:canvas.height,duration_s:dur},
+    stride_hint:Number($('stride').value)||10,
+    annotations:[...marks.values()].sort((a,b)=>a.t-b.t),
+  };
+  const blob=new Blob([JSON.stringify(payload,null,1)],{type:'application/json'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download=`${payload.recording_id}.annotations.json`; a.click();
+};
+</script>

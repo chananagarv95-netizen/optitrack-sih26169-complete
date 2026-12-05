@@ -1,0 +1,17 @@
+深圳飞特模型有限公司                                   
+SHENZHEN FEETECH RC MODEL CO.,LTD.
+版本EDITION：    
+A/0
+型号/MODEL:
+STS3215
+产品规格书
+PRODUCT SPECIFICATION
+日期/Date：
+2020-04-10
+页    码 Page：8/8
+11 接口定义 Interface Definition
+控制信号参数（Control signal parameter）
+最大位置更新率 Max Position Update Rate 1ms
+信号高电平电压 Signal high Voltage 2V-5V
+信号低电平电压 Signal Low Voltage 0.0V-0.45V
+12 包装出货简图 The Packaging Detail/产品清单

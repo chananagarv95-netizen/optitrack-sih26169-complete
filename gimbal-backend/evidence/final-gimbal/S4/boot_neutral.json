@@ -1,0 +1,72 @@
+{
+ "stage": "S4 controlled boot: first command = PAN neutral, TILT neutral",
+ "label": "MEASURED (real ESP32 + powered servos; Codex default CAL)",
+ "log": [
+  {
+   "step": "HELLO",
+   "utc": "2026-10-04T10:40:42Z",
+   "rtt_ms": 38.8,
+   "reply": {
+    "state": "DISABLED",
+    "reason": "BOOT",
+    "pwm": false,
+    "commanded_cd": [
+     0,
+     0
+    ],
+    "target_cd": [
+     0,
+     0
+    ],
+    "pulse_us": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "step": "ENABLE (PWM at commanded 0 = neutral 1500 us both axes)",
+   "utc": "2026-10-04T10:40:42Z",
+   "rtt_ms": 25.8,
+   "reply": {
+    "state": null,
+    "reason": null,
+    "pwm": null,
+    "commanded_cd": null,
+    "target_cd": null,
+    "pulse_us": null
+   }
+  },
+  {
+   "step": "STOP (hold at neutral, PWM stays on)",
+   "utc": "2026-10-04T10:40:43Z",
+   "rtt_ms": 23.9,
+   "reply": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "step": "STATUS",
+   "utc": "2026-10-04T10:40:43Z",
+   "rtt_ms": 37.5,
+   "reply": {
+    "state": "STOPPED",
+    "reason": "STOP",
+    "pwm": true,
+    "commanded_cd": [
+     0,
+     0
+    ],
+    "target_cd": [
+     0,
+     0
+    ],
+    "pulse_us": [
+     1500,
+     1500
+    ]
+   }
+  }
+ ]
+}

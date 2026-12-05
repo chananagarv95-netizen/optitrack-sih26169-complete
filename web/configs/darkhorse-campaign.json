@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "description": "Dark-Horse Tier 1 paired PS acceptance campaign. Cells = motions x cases per stratum; every cell runs every seed of its set in every arm. Declared before running; the runner writes the expanded plan (with hashes) before the first run.",
+  "base": { "profile": "PS26169_COMPLIANCE", "duration_s": 15, "realtime": false, "detector_smear_tolerance_px": 24 },
+  "base_note": "detector_smear_tolerance_px 24 = Step-1 perception hardening applied to BOTH arms (the synthetic camera's documented exposure-smear cap). Its own effect is measured in the 'hardening' stratum against the pristine strict detector.",
+  "seed_sets": {
+    "dev": { "start": 1000, "count": { "default": 4, "jitter": 8, "occlusion": 8 } },
+    "confirm": { "start": 50000, "count": { "default": 10, "jitter": 20, "occlusion": 20 } }
+  },
+  "arms": {
+    "default": [["baseline", {}], ["cgt", { "tracker_policy": "cgt" }]],
+    "occlusion": [["baseline", {}], ["cgt", { "tracker_policy": "cgt" }], ["cgt_covariance_search", { "tracker_policy": "cgt", "cgt": { "warm_search": "covariance" } }]],
+    "hardening": [["baseline_pristine_detector", { "detector_smear_tolerance_px": 0 }], ["baseline", {}]]
+  },
+  "strata": [
+    { "name": "hardening", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "size10", "patch": { "target": { "size_px": 10 } } } ] },
+    { "name": "nominal", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "size5", "patch": { "target": { "size_px": 5 } } },
+      { "id": "size10", "patch": { "target": { "size_px": 10 } } },
+      { "id": "size20", "patch": { "target": { "size_px": 20 } } } ] },
+    { "name": "rectangle", "motions": ["linear"], "cases": [
+      { "id": "5x20", "patch": { "target": { "size_px": 5, "height_px": 20 } } },
+      { "id": "20x5", "patch": { "target": { "size_px": 20, "height_px": 5 } } } ] },
+    { "name": "noise", "motions": ["linear", "figure8"], "cases": [
+      { "id": "gauss5", "patch": { "noise": { "type": "gaussian", "sigma": 5 } } },
+      { "id": "gauss10", "patch": { "noise": { "type": "gaussian", "sigma": 10 } } },
+      { "id": "gauss20", "patch": { "noise": { "type": "gaussian", "sigma": 20 } } },
+      { "id": "sp05-roi", "patch": { "noise": { "type": "salt_pepper", "probability": 0.05 }, "preprocess": "median3_roi" } },
+      { "id": "sp10-raw", "patch": { "noise": { "type": "salt_pepper", "probability": 0.1 } } },
+      { "id": "sp10-median3", "patch": { "noise": { "type": "salt_pepper", "probability": 0.1 }, "preprocess": "median3" } },
+      { "id": "sp10-roi", "patch": { "noise": { "type": "salt_pepper", "probability": 0.1 }, "preprocess": "median3_roi" } },
+      { "id": "poisson1", "patch": { "noise": { "type": "poisson", "photons_per_dn": 1 } } } ] },
+    { "name": "jitter", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "J0", "patch": { "jitter_px_per_frame": 0 } },
+      { "id": "J5", "patch": { "jitter_px_per_frame": 5 } },
+      { "id": "J10", "patch": { "jitter_px_per_frame": 10 } },
+      { "id": "J15", "patch": { "jitter_px_per_frame": 15 } },
+      { "id": "J20", "patch": { "jitter_px_per_frame": 20 } } ] },
+    { "name": "jitter", "motions": ["linear", "figure8"], "cases": [
+      { "id": "J20-bounded-step", "patch": { "jitter_px_per_frame": 20, "jitter_semantics": "bounded_step" } } ] },
+    { "name": "atmosphere", "motions": ["linear", "figure8"], "cases": [
+      { "id": "haze", "patch": { "atmosphere": "haze" } },
+      { "id": "fog", "patch": { "atmosphere": "fog" } },
+      { "id": "rain", "patch": { "atmosphere": "rain" } },
+      { "id": "low_light", "patch": { "atmosphere": "low_light" } },
+      { "id": "contrast0.2-veil40", "patch": { "atmosphere": "clear", "atmosphere_contrast": 0.2, "atmosphere_veil_dn": 40 } } ] },
+    { "name": "platform", "motions": ["figure8"], "cases": [
+      { "id": "linear20", "patch": { "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 20 } } },
+      { "id": "linear10", "patch": { "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 10 } } },
+      { "id": "circular20", "patch": { "platform_motion": { "pattern": "circular", "amplitude_px_per_frame": 20 } } },
+      { "id": "random20", "patch": { "platform_motion": { "pattern": "random", "amplitude_px_per_frame": 20 } } },
+      { "id": "figure8-20", "patch": { "platform_motion": { "pattern": "figure8", "amplitude_px_per_frame": 20 } } } ] },
+    { "name": "occlusion", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "occ0.25", "patch": { "occlusion": { "start_s": 8, "duration_s": 0.25 } } },
+      { "id": "occ0.5", "patch": { "occlusion": { "start_s": 8, "duration_s": 0.5 } } },
+      { "id": "occ1", "patch": { "occlusion": { "start_s": 8, "duration_s": 1 } } },
+      { "id": "occ2", "patch": { "occlusion": { "start_s": 8, "duration_s": 2 } } },
+      { "id": "occ3", "patch": { "occlusion": { "start_s": 8, "duration_s": 3 } } },
+      { "id": "occ5", "patch": { "occlusion": { "start_s": 6, "duration_s": 5 } } } ] },
+    { "name": "combined", "motions": ["linear", "figure8"], "cases": [
+      { "id": "moderate", "patch": { "noise": { "type": "gaussian", "sigma": 5 }, "jitter_px_per_frame": 5, "atmosphere": "haze", "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 5 }, "occlusion": { "start_s": 8, "duration_s": 0.5 } } },
+      { "id": "max", "patch": { "noise": [{ "type": "gaussian", "sigma": 20 }, { "type": "salt_pepper", "probability": 0.1 }], "preprocess": "median3_roi", "jitter_px_per_frame": 20, "atmosphere": "fog", "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 20 }, "occlusion": { "start_s": 8, "duration_s": 1 } } } ] }
+  ]
+}

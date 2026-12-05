@@ -1,0 +1,37 @@
+{
+ "stage": "S2-S3 firmware + bench safety (servos unplugged)",
+ "utc": "2026-10-03T23:42:22Z",
+ "B1_disabled_after_reset": "PASS 3/3 (DISABLED BOOT, pwm False)",
+ "B2_test_stop": "PASS",
+ "B2_test_timeout": "PASS",
+ "serial_rtt_ms": {
+  "10.0": {
+   "p50": 25.53,
+   "p95": 25.75,
+   "max": 25.83
+  },
+  "20.0": {
+   "p50": 25.77,
+   "p95": 26.26,
+   "max": 26.41
+  },
+  "30.0": {
+   "p50": 25.58,
+   "p95": 25.96,
+   "max": 26.21
+  },
+  "50.0": {
+   "p50": 25.18,
+   "p95": 26.02,
+   "max": 29.5
+  },
+  "back-to-back": {
+   "p50": 25.77,
+   "p95": 26.07,
+   "max": 26.21
+  }
+ },
+ "safe_command_rate_hz": 30.0,
+ "finding": "MOVE round trip ~25.5 ms is synchronous: at 30 Hz it uses ~25 of every 33 ms of the tracking loop (candidate cause F, serial latency, for later loop-rate limits). Not changed.",
+ "label": "MEASURED (real ESP32, Codex firmware, servos unplugged)"
+}

@@ -1,0 +1,30 @@
+深圳飞特模型有限公司                                   
+SHENZHEN FEETECH RC MODEL CO.,LTD.
+版本EDITION：    
+A/0
+型号/MODEL:
+STS3215
+产品规格书
+PRODUCT SPECIFICATION
+日期/Date：
+2020-04-10
+页    码 Page：2/8
+本规格书包含以下内容 CONTENT OF PRODUCT
+内容  Content 页    码 Page  备 注 Remark
+1. 使用环境条件  页    码 Page：3/8
+2. 测试环境  页    码 Page：3/8
+3. 安全特性与认证  页    码 Page：3/8
+4. 外观检查  页    码 Page：3/8
+5. 电气特性  页    码 Page：3/8
+6. 机械特性  页    码 Page：4/8
+7-1. 控制特性  页    码 Page：4/8
+7-2. 控制特性  页    码 Page：5/8
+8. 可靠性测试  页    码 Page：6/8
+9. 外观尺寸  页    码 Page：6/8
+10.配件  页    码 Page：7/8
+11.接口定义  页    码 Page：8/8
+12.包装出货简图  页    码 Page：8/8
+Revise Record变更记录表
+序号
+No. 变更内容Content Of Change 版本Edition 更变日期Date 备注Remark
+1 初次发行 A/0 20200410

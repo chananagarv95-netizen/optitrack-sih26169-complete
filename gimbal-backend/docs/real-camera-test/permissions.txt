@@ -1,0 +1,10 @@
+=== 2026-09-30 02:42:46 camera_diagnostic.py --permissions
+CAMERA PERMISSION (macOS):
+  PHONE_UVC and MAC_WEBCAM go through AVFoundation, which needs Camera access for the app that runs
+  Python (Terminal, iTerm, VS Code...): System Settings > Privacy & Security > Camera > enable it,
+  then quit and reopen that app. A denied camera shows as "no frame within N s".
+  PHONE_SCRCPY (scrcpy protocol over adb) does NOT use AVFoundation: it needs neither Camera nor
+  Screen Recording permission on the Mac. On the phone, USB debugging must be authorised and the
+  phone camera app must be closed (it takes priority over the stream).
+  LIVE CHECK: GRANTED (frames received from "FaceTime HD Camera")
+rc=0

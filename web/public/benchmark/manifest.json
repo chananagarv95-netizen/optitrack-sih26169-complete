@@ -1,0 +1,279 @@
+{
+ "schema": "optitrack-benchmark-manifest/1",
+ "note": "Browser-playable H.264 copies of real phone recordings. Content is unchanged apart from scaling 3840x2160 -> 1920x1080 (exact 2x area), HEVC -> H.264 re-encode and dropping the audio track. Frame count and every frame timestamp are preserved.",
+ "entries": [
+  {
+   "id": "rv_20260920_064558",
+   "original": {
+    "filename": "20260920_064558.mp4",
+    "bytes": 204060881,
+    "sha256": "8a9481801b6f4c37dacefbf1cb08013ecfa3a134126dd32574d022b08aec56da",
+    "ffprobe": {
+     "programs": [],
+     "stream_groups": [],
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "hevc",
+       "profile": "Main",
+       "codec_type": "video",
+       "width": 3840,
+       "height": 2160,
+       "pix_fmt": "yuv420p",
+       "color_range": "tv",
+       "color_space": "bt709",
+       "color_transfer": "bt709",
+       "color_primaries": "bt709",
+       "r_frame_rate": "30/1",
+       "avg_frame_rate": "74430000/2481007",
+       "time_base": "1/90000",
+       "duration": "27.566744",
+       "bit_rate": "58914227",
+       "nb_frames": "827"
+      },
+      {
+       "index": 1,
+       "codec_name": "aac",
+       "profile": "LC",
+       "codec_type": "audio",
+       "r_frame_rate": "0/0",
+       "avg_frame_rate": "0/0",
+       "time_base": "1/48000",
+       "duration": "27.519562",
+       "bit_rate": "256004",
+       "nb_frames": "1290"
+      }
+     ],
+     "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "27.566744",
+      "size": "204060881",
+      "bit_rate": "59219436"
+     }
+    },
+    "note": "Untouched phone original (HEVC 4K, VFR). Not redistributed."
+   },
+   "copy": {
+    "path": "public/benchmark/20260920_064558_h264_1080p.mp4",
+    "url": "/benchmark/20260920_064558_h264_1080p.mp4",
+    "bytes": 6370734,
+    "sha256": "112b24f12501fcecea9ddf15a6d71954c583629e22bd8a205658f5e4d33d3e0f",
+    "ffprobe": {
+     "programs": [],
+     "stream_groups": [],
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1920,
+       "height": 1080,
+       "pix_fmt": "yuv420p",
+       "color_range": "tv",
+       "color_space": "bt709",
+       "color_transfer": "bt709",
+       "color_primaries": "bt709",
+       "r_frame_rate": "30/1",
+       "avg_frame_rate": "74430000/2481007",
+       "time_base": "1/90000",
+       "duration": "27.566744",
+       "bit_rate": "1846168",
+       "nb_frames": "827"
+      }
+     ],
+     "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "27.566744",
+      "size": "6370734",
+      "bit_rate": "1848817"
+     }
+    },
+    "transcode_command": "ffmpeg -nostdin -v error -y -i <original 20260920_064558.mp4> -map 0:v:0 -an -sn -dn -vf scale=1920:1080:flags=area -fps_mode passthrough -enc_time_base:v demux -c:v libx264 -preset medium -crf 24 -g 15 -keyint_min 15 -sc_threshold 0 -bf 0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart public/benchmark/20260920_064558_h264_1080p.mp4",
+    "rationale": "-g 15 / -bf 0: short GOP and no B-frames so the page can seek frame-exactly; bt709 tags so browser and ffmpeg apply the same YUV->RGB matrix."
+   }
+  },
+  {
+   "id": "rv_20260920_065047",
+   "original": {
+    "filename": "20260920_065047.mp4",
+    "bytes": 164408019,
+    "sha256": "f74ed38386ae3d3a85d96337cfae472f62d3a20bedc3d83380db14360f2f0433",
+    "ffprobe": {
+     "programs": [],
+     "stream_groups": [],
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "hevc",
+       "profile": "Main",
+       "codec_type": "video",
+       "width": 3840,
+       "height": 2160,
+       "pix_fmt": "yuv420p",
+       "color_range": "tv",
+       "color_space": "bt709",
+       "color_transfer": "bt709",
+       "color_primaries": "bt709",
+       "r_frame_rate": "30/1",
+       "avg_frame_rate": "60120000/2004113",
+       "time_base": "1/90000",
+       "duration": "22.267911",
+       "bit_rate": "58712840",
+       "nb_frames": "668"
+      },
+      {
+       "index": 1,
+       "codec_name": "aac",
+       "profile": "LC",
+       "codec_type": "audio",
+       "r_frame_rate": "0/0",
+       "avg_frame_rate": "0/0",
+       "time_base": "1/48000",
+       "duration": "22.186312",
+       "bit_rate": "256030",
+       "nb_frames": "1040"
+      }
+     ],
+     "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "22.267911",
+      "size": "164408019",
+      "bit_rate": "59065448"
+     }
+    },
+    "note": "Untouched phone original (HEVC 4K, VFR). Not redistributed."
+   },
+   "copy": {
+    "path": "public/benchmark/20260920_065047_h264_1080p.mp4",
+    "url": "/benchmark/20260920_065047_h264_1080p.mp4",
+    "bytes": 11382244,
+    "sha256": "ed6ca1ba0d710d9bbe5f497020d9e3aab26071d621a7c058c4406c6ddd9a2503",
+    "ffprobe": {
+     "programs": [],
+     "stream_groups": [],
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1920,
+       "height": 1080,
+       "pix_fmt": "yuv420p",
+       "color_range": "tv",
+       "color_space": "bt709",
+       "color_transfer": "bt709",
+       "color_primaries": "bt709",
+       "r_frame_rate": "30/1",
+       "avg_frame_rate": "60120000/2004113",
+       "time_base": "1/90000",
+       "duration": "22.267922",
+       "bit_rate": "4086748",
+       "nb_frames": "668"
+      }
+     ],
+     "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "22.267922",
+      "size": "11382244",
+      "bit_rate": "4089198"
+     }
+    },
+    "transcode_command": "ffmpeg -nostdin -v error -y -i <original 20260920_065047.mp4> -map 0:v:0 -an -sn -dn -vf scale=1920:1080:flags=area -fps_mode passthrough -enc_time_base:v demux -c:v libx264 -preset medium -crf 24 -g 15 -keyint_min 15 -sc_threshold 0 -bf 0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart public/benchmark/20260920_065047_h264_1080p.mp4",
+    "rationale": "-g 15 / -bf 0: short GOP and no B-frames so the page can seek frame-exactly; bt709 tags so browser and ffmpeg apply the same YUV->RGB matrix."
+   }
+  },
+  {
+   "id": "rv_20260920_063934",
+   "original": {
+    "filename": "20260920_063934.mp4",
+    "bytes": 272466808,
+    "sha256": "12d7975365ce087a592bfa211e72974f89482e0c8c4c479639e59be5a6b3df18",
+    "ffprobe": {
+     "programs": [],
+     "stream_groups": [],
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "hevc",
+       "profile": "Main",
+       "codec_type": "video",
+       "width": 3840,
+       "height": 2160,
+       "pix_fmt": "yuv420p",
+       "color_range": "tv",
+       "color_space": "bt709",
+       "color_transfer": "bt709",
+       "color_primaries": "bt709",
+       "r_frame_rate": "24/1",
+       "avg_frame_rate": "16164000/673321",
+       "time_base": "1/90000",
+       "duration": "37.406722",
+       "bit_rate": "57962037",
+       "nb_frames": "898"
+      },
+      {
+       "index": 1,
+       "codec_name": "aac",
+       "profile": "LC",
+       "codec_type": "audio",
+       "r_frame_rate": "0/0",
+       "avg_frame_rate": "0/0",
+       "time_base": "1/48000",
+       "duration": "37.375417",
+       "bit_rate": "256004",
+       "nb_frames": "1752"
+      }
+     ],
+     "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "37.406722",
+      "size": "272466808",
+      "bit_rate": "58271196"
+     }
+    },
+    "note": "Untouched phone original (HEVC 4K, VFR). Not redistributed."
+   },
+   "copy": {
+    "path": "public/benchmark/20260920_063934_h264_1080p.mp4",
+    "url": "/benchmark/20260920_063934_h264_1080p.mp4",
+    "bytes": 17284130,
+    "sha256": "75bfc6b888a7e3ec932a0133e281d219e0cd6689ea7a6e708a8ad80c1c53404f",
+    "ffprobe": {
+     "programs": [],
+     "stream_groups": [],
+     "streams": [
+      {
+       "index": 0,
+       "codec_name": "h264",
+       "profile": "High",
+       "codec_type": "video",
+       "width": 1920,
+       "height": 1080,
+       "pix_fmt": "yuv420p",
+       "color_range": "tv",
+       "color_space": "bt709",
+       "color_transfer": "bt709",
+       "color_primaries": "bt709",
+       "r_frame_rate": "24/1",
+       "avg_frame_rate": "16164000/673321",
+       "time_base": "1/90000",
+       "duration": "37.406722",
+       "bit_rate": "3694622",
+       "nb_frames": "898"
+      }
+     ],
+     "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "37.406722",
+      "size": "17284130",
+      "bit_rate": "3696475"
+     }
+    },
+    "transcode_command": "ffmpeg -nostdin -v error -y -i <original 20260920_063934.mp4> -map 0:v:0 -an -sn -dn -vf scale=1920:1080:flags=area -fps_mode passthrough -enc_time_base:v demux -c:v libx264 -preset medium -crf 24 -g 15 -keyint_min 15 -sc_threshold 0 -bf 0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart public/benchmark/20260920_063934_h264_1080p.mp4",
+    "rationale": "-g 15 / -bf 0: short GOP and no B-frames so the page can seek frame-exactly; bt709 tags so browser and ffmpeg apply the same YUV->RGB matrix."
+   }
+  }
+ ]
+}

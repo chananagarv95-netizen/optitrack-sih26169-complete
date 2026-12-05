@@ -1,0 +1,65 @@
+{
+ "stage": "S2 firmware identity",
+ "utc": "2026-10-03T23:27:09Z",
+ "esp32_chip": "ESP32-D0WD-V3 rev v3.1, 40 MHz, MAC MAC-REDACTED, flash 4 MB (MEASURED, esptool flash-id; S1/esptool_flash_id.txt)",
+ "running_firmware": "CARDBOARD test firmware (MEASURED: no reply to the Codex STATUS frame; text STATUS answered: PAN 90, TILT 90, ENABLED YES, ESTOP NO, limits 70..110, servos ATTACHED) - S2/firmware_identity.json",
+ "intended_firmware": "Codex OpticalTracker release (SOFTWARE-CODEX/ESP32-Control/firmware/releases), SHA-256 of all 6 artifacts match qualification/results/release-verification.json",
+ "differences": [
+  [
+   "protocol",
+   "text BOTH/STOP/STATUS",
+   "CRC-framed @1,sid,seq,CMD*CRC16"
+  ],
+  [
+   "boot",
+   "ENABLED, servos ATTACHED, homes to 90/90 when the port opens",
+   "DISABLED, PWM off, no automatic motion"
+  ],
+  [
+   "units",
+   "whole servo degrees 70..110",
+   "centidegrees from a calibrated neutral (CAL record)"
+  ],
+  [
+   "limits",
+   "70..110 servo deg fixed in firmware",
+   "per-axis CAL min/max in NVS (default +/-10 deg); outside -> rejected"
+  ],
+  [
+   "slew",
+   "firmware sweep ~20-30 deg/s (MEASURED on cardboard)",
+   "per-axis rate_cd_s (default 10 deg/s)"
+  ],
+  [
+   "timeout",
+   "holds on its 500 ms timeout",
+   "500 ms watchdog -> hold last setpoint + session invalidated"
+  ],
+  [
+   "E-STOP",
+   "latched",
+   "serial ESTOP latched, PWM off; needs CLEAR + HELLO"
+  ],
+  [
+   "calibration storage",
+   "host profile only",
+   "firmware NVS + host profile"
+  ],
+  [
+   "GPIO",
+   "PAN 18 / TILT 19 (operator)",
+   "PAN 18 / TILT 19 (BoardConfig.h, compile-time)"
+  ]
+ ],
+ "flash_plan": {
+  "permitted_by_brief": "only when necessary to reach the existing final-gimbal firmware; STOP and report first (done here)",
+  "command": "SOFTWARE-CODEX/ESP32-Control: .tools/arduino-cli upload --config-file .tools/arduino-cli.yaml --fqbn esp32:esp32:esp32 --port /dev/cu.usbserial-5A770550981 firmware/OpticalTracker --input-dir firmware/releases (uploads the existing binaries; no rebuild, no logic change)",
+  "preconditions": [
+   "servos unplugged (operator: yes)",
+   "full flash backup of the cardboard firmware saved with SHA-256 (S1/flash_backup_cardboard_firmware.bin)",
+   "explicit operator go-ahead"
+  ],
+  "after": "firmware_identify.py must report CODEX, state DISABLED, pwm False, config_source DEFAULT before any servo is reconnected",
+  "rollback": "esptool write-flash 0 S1/flash_backup_cardboard_firmware.bin restores the cardboard firmware byte for byte"
+ }
+}

@@ -1,0 +1,7 @@
+Servo supply OFF (ESP32 on USB only)? Type OFF to continue: {"rate_hz": 10.0, "sent": 50, "replies": 50, "failures": 0, "late": 0, "achieved_hz": 10.0, "rtt_ms": {"p50": 25.53, "p95": 25.75, "max": 25.83}, "firmware_state_after": "ENABLED (COMMAND)"}
+{"rate_hz": 20.0, "sent": 100, "replies": 100, "failures": 0, "late": 0, "achieved_hz": 20.0, "rtt_ms": {"p50": 25.77, "p95": 26.26, "max": 26.41}, "firmware_state_after": "ENABLED (COMMAND)"}
+{"rate_hz": 30.0, "sent": 150, "replies": 150, "failures": 0, "late": 0, "achieved_hz": 30.0, "rtt_ms": {"p50": 25.58, "p95": 25.96, "max": 26.21}, "firmware_state_after": "ENABLED (COMMAND)"}
+{"rate_hz": 50.0, "sent": 197, "replies": 197, "failures": 0, "late": 197, "achieved_hz": 39.4, "rtt_ms": {"p50": 25.18, "p95": 26.02, "max": 29.5}, "firmware_state_after": "ENABLED (COMMAND)"}
+{"rate_hz": "back-to-back", "sent": 196, "replies": 196, "failures": 0, "late": 0, "achieved_hz": 39.2, "rtt_ms": {"p50": 25.77, "p95": 26.07, "max": 26.21}, "firmware_state_after": "ENABLED (COMMAND)"}
+wrote config/command_rate.json
+Servos are HOLDING (STOP). Support the payload before switching off the servo supply.

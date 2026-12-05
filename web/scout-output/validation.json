@@ -1,0 +1,87 @@
+{
+  "output": "/var/folders/9l/0gcpzfks0c33nk2rtrs1x__40000gn/T/fsoc-scout-check-bDZCRc",
+  "fixtures": [
+    "/var/folders/9l/0gcpzfks0c33nk2rtrs1x__40000gn/T/fsoc-scout-check-bDZCRc/beacon-640x480-30fps.mp4",
+    "/var/folders/9l/0gcpzfks0c33nk2rtrs1x__40000gn/T/fsoc-scout-check-bDZCRc/beacon-2000x2000-30fps.mp4"
+  ],
+  "simulation": {
+    "frames": 900,
+    "durationSec": 15.000000000000325,
+    "acquisitionTimeSec": 1.9666666666666646,
+    "reacquisitionTimesSec": [],
+    "meanReacquisitionSec": null,
+    "maxReacquisitionSec": null,
+    "pendingLoss": false,
+    "lockRetentionPercent": 86.99999999999963,
+    "postAcquisitionLossPercent": 0,
+    "detectionRatePercent": 94.22222222222223,
+    "centroidErrorPx": {
+      "samples": 847,
+      "mean": 0.04647422255103624,
+      "max": 0.33072626233633934,
+      "rmse": 0.05366810386195622
+    },
+    "boresightOffsetPx": {
+      "samples": 848,
+      "mean": 5.064826118177901,
+      "max": 203.87095060808628,
+      "rmse": 23.498807734619504
+    },
+    "truthPointingErrorPx": {
+      "samples": 900,
+      "mean": 20.161124900302063,
+      "max": 286.1876617419382,
+      "rmse": 68.21383459793945
+    },
+    "processingMs": {
+      "samples": 900,
+      "mean": 0.4895516699999987,
+      "max": 3.647166999999854,
+      "rmse": 0.5355614132377168
+    },
+    "processingFps": 2042.6853002053954,
+    "wallThroughputFps": 1884.222716707862,
+    "wallDurationSec": 0.477650541
+  },
+  "video": {
+    "frames": 90,
+    "durationSec": 3.0000003333333334,
+    "acquisitionTimeSec": 0.233333,
+    "reacquisitionTimesSec": [
+      0.3333339999999998
+    ],
+    "meanReacquisitionSec": 0.3333339999999998,
+    "maxReacquisitionSec": 0.3333339999999998,
+    "pendingLoss": false,
+    "lockRetentionPercent": 81.11110209876645,
+    "postAcquisitionLossPercent": 12.048213964285786,
+    "detectionRatePercent": 90,
+    "centroidErrorPx": {
+      "samples": 0,
+      "mean": null,
+      "max": null,
+      "rmse": null
+    },
+    "boresightOffsetPx": {
+      "samples": 81,
+      "mean": 91.23314403739799,
+      "max": 106.65087370674854,
+      "rmse": 91.70684848949047
+    },
+    "truthPointingErrorPx": {
+      "samples": 0,
+      "mean": null,
+      "max": null,
+      "rmse": null
+    },
+    "processingMs": {
+      "samples": 90,
+      "mean": 0.34136251111109334,
+      "max": 1.9224169999997684,
+      "rmse": 0.39202324705764935
+    },
+    "processingFps": 2929.4370865304513,
+    "wallThroughputFps": 667.1048112236446,
+    "wallDurationSec": 0.1349113339999999
+  }
+}

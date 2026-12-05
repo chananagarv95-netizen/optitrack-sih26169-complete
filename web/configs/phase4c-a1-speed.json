@@ -1,0 +1,109 @@
+{
+ "version": "phase4c-a1-speed",
+ "campaign_prefix": "phase4c-a1-speed",
+ "description": "Phase 4C A1: slew-observability prediction (optimum 5.5 +/- 1.5 deg/s at sigma 20 DN, 10 deg/s actuator).",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "protocol": "docs/PHASE4C_RESEARCH_EXPERIMENT_PLAN.md",
+  "log": "docs/phase4c/PREREGISTRATION_LOG.md (entry 2)",
+  "written": "2026-10-02, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 100000,
+   "count": {
+    "default": 25
+   }
+  }
+ },
+ "arms": {
+  "a1_s20_v10": [
+   [
+    "cgt_v4",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 4
+     }
+    }
+   ],
+   [
+    "cgt_v5_5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 5.5
+     }
+    }
+   ],
+   [
+    "cgt_v7",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 7
+     }
+    }
+   ],
+   [
+    "cgt_v8_5",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 8.5
+     }
+    }
+   ],
+   [
+    "cgt_v10",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "search_speed_deg_s": 10
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "a1_s20_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

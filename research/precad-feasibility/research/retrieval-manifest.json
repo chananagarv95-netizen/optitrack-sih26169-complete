@@ -1,0 +1,245 @@
+[
+  {
+    "file": "hs-product.html",
+    "url": "https://www.waveshare.com/st3215-hs-servo-motor.htm",
+    "retrieved_utc": "2026-09-27T09:11:48.119749+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.waveshare.com\n"
+  },
+  {
+    "file": "hs-wiki.html",
+    "url": "https://www.waveshare.com/wiki/ST3215-HS_Servo_Motor",
+    "retrieved_utc": "2026-09-27T09:11:48.118458+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.waveshare.com\n"
+  },
+  {
+    "file": "esp32-driver.html",
+    "url": "https://www.waveshare.com/wiki/Servo_Driver_with_ESP32",
+    "retrieved_utc": "2026-09-27T09:11:48.123254+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.waveshare.com\n"
+  },
+  {
+    "file": "esp32-driver-product.html",
+    "url": "https://www.waveshare.com/servo-driver-with-esp32.htm",
+    "retrieved_utc": "2026-09-27T09:11:48.119076+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.waveshare.com\n"
+  },
+  {
+    "file": "hub-hs.html",
+    "url": "https://www.hubtronics.in/st3215-hs-servo",
+    "retrieved_utc": "2026-09-27T09:11:48.120142+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.hubtronics.in\n"
+  },
+  {
+    "file": "hub-driver.html",
+    "url": "https://hubtronics.in/esp32-servo-driver-board",
+    "retrieved_utc": "2026-09-27T09:11:48.122705+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: hubtronics.in\n"
+  },
+  {
+    "file": "evelta-c046.html",
+    "url": "https://evelta.com/sts3215-c046-7-4v-1-147-magnetic-encoding-metal-gear-dual-axis-ttl-serial-bus-servo-motor/",
+    "retrieved_utc": "2026-09-27T09:11:48.152079+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: evelta.com\n"
+  },
+  {
+    "file": "C046.pdf",
+    "url": "https://evelta.com/content/datasheets/501-STS3215-C046.pdf",
+    "retrieved_utc": "2026-09-27T09:11:48.149134+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: evelta.com\n"
+  },
+  {
+    "file": "Hitec.pdf",
+    "url": "https://www.hiteccs.com/public/uploads/data_sheet/HRC_D954SW_Specsheetv2.2_102-1729877827.pdf",
+    "retrieved_utc": "2026-09-27T09:11:48.192912+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.hiteccs.com\n"
+  },
+  {
+    "file": "xm430.html",
+    "url": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w210/",
+    "retrieved_utc": "2026-09-27T09:11:48.196539+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: emanual.robotis.com\n"
+  },
+  {
+    "file": "xc430bb.html",
+    "url": "https://emanual.robotis.com/docs/en/dxl/x/xc430-t150bb/",
+    "retrieved_utc": "2026-09-27T09:11:48.189157+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: emanual.robotis.com\n"
+  },
+  {
+    "file": "xc430-shop.html",
+    "url": "https://robotis.us/products/dynamixel-xc430-t150bb-t",
+    "retrieved_utc": "2026-09-27T09:11:48.161926+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: robotis.us\n"
+  },
+  {
+    "file": "xm430-shop.html",
+    "url": "https://robotis.us/products/dynamixel-xm430-w210-t",
+    "retrieved_utc": "2026-09-27T09:11:48.208727+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: robotis.us\n"
+  },
+  {
+    "file": "xm430-curve.jpg",
+    "url": "https://emanual.robotis.com/assets/images/dxl/x/xm430_w210_performance_graph.jpg",
+    "retrieved_utc": "2026-09-27T09:11:48.217466+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: emanual.robotis.com\n"
+  },
+  {
+    "file": "688-retail.html",
+    "url": "https://robu.in/product/radial-ball-bearing-688zz-for-3d-printer-robot-4pcs/",
+    "retrieved_utc": "2026-09-27T09:11:48.219443+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: robu.in\n"
+  },
+  {
+    "file": "scrcpy-camera.md",
+    "url": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/camera.md",
+    "retrieved_utc": "2026-09-27T09:11:48.221043+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: raw.githubusercontent.com\n"
+  },
+  {
+    "file": "scrcpy-v4l2.md",
+    "url": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/doc/v4l2.md",
+    "retrieved_utc": "2026-09-27T09:11:48.241300+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: raw.githubusercontent.com\n"
+  },
+  {
+    "file": "apple-camera.html",
+    "url": "https://support.apple.com/en-in/102546",
+    "retrieved_utc": "2026-09-27T09:11:48.241187+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: support.apple.com\n"
+  },
+  {
+    "file": "camo.html",
+    "url": "https://camo.com/support/camo/camo-getting-started",
+    "retrieved_utc": "2026-09-27T09:11:48.239322+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: camo.com\n"
+  },
+  {
+    "file": "opencv-threshold.html",
+    "url": "https://docs.opencv.org/4.x/da/d97/tutorial_threshold_inRange.html",
+    "retrieved_utc": "2026-09-27T09:11:48.237430+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: docs.opencv.org\n"
+  },
+  {
+    "file": "opencv-kalman.html",
+    "url": "https://docs.opencv.org/4.x/dd/d6a/classcv_1_1KalmanFilter.html",
+    "retrieved_utc": "2026-09-27T09:11:48.247770+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: docs.opencv.org\n"
+  },
+  {
+    "file": "opencv-calibration.html",
+    "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+    "retrieved_utc": "2026-09-27T09:11:48.244013+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: docs.opencv.org\n"
+  },
+  {
+    "file": "kalman.pdf",
+    "url": "https://www.cs.unc.edu/~welch/media/pdf/kalman_intro.pdf",
+    "retrieved_utc": "2026-09-27T09:11:48.256654+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: www.cs.unc.edu\n"
+  },
+  {
+    "file": "prusa-petg.html",
+    "url": "https://help.prusa3d.com/article/petg_2059",
+    "retrieved_utc": "2026-09-27T09:11:48.257041+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: help.prusa3d.com\n"
+  },
+  {
+    "file": "prusa-materials.html",
+    "url": "https://help.prusa3d.com/materials",
+    "retrieved_utc": "2026-09-27T09:11:48.258008+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: help.prusa3d.com\n"
+  },
+  {
+    "file": "android-capture.html",
+    "url": "https://developer.android.com/reference/android/hardware/camera2/CaptureResult",
+    "retrieved_utc": "2026-09-27T09:11:48.260699+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: developer.android.com\n"
+  },
+  {
+    "file": "esp32-uart.html",
+    "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/uart.html",
+    "retrieved_utc": "2026-09-27T09:11:48.265942+00:00",
+    "ok": false,
+    "bytes": 0,
+    "sha256": null,
+    "error": "curl: (6) Could not resolve host: docs.espressif.com\n"
+  }
+]

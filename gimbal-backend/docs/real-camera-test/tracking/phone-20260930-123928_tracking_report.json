@@ -1,0 +1,65 @@
+{
+ "run": "runs/phone-20260930-123928",
+ "closed_loop_frames": 9466,
+ "closed_loop_s": 482.3070000000298,
+ "window_deg": {
+  "pan": 20.0,
+  "tilt": 17.514
+ },
+ "margin_deg": 2.0,
+ "detection_pct": 47.475174308049866,
+ "frames_at_end_stop_pct": 75.95605324318613,
+ "pointing_error_reachable": {
+  "n": 237,
+  "median_deg": 4.583627859777668,
+  "p75_deg": 10.487598557979325,
+  "p90_deg": 18.813283584205934,
+  "rms_deg": 10.43656598494195,
+  "within_1deg_pct": 5.485232067510549,
+  "within_2deg_pct": 23.628691983122362,
+  "within_5deg_pct": 53.16455696202531
+ },
+ "per_axis_median_deg": {
+  "pan": 3.79574,
+  "tilt": 1.539674
+ },
+ "held_target": {
+  "n": 3,
+  "median_deg": 1.0524370778649903,
+  "p75_deg": 1.4513801258244823,
+  "p90_deg": 1.6907459546001777,
+  "rms_deg": 1.2574115795815095,
+  "within_1deg_pct": 33.33333333333333,
+  "within_2deg_pct": 100.0,
+  "within_5deg_pct": 100.0
+ },
+ "moving_target": {
+  "n": 218,
+  "median_deg": 4.782168853970688,
+  "p75_deg": 10.429475608765857,
+  "p90_deg": 17.430734477488546,
+  "rms_deg": 10.093354926091534,
+  "within_1deg_pct": 3.211009174311927,
+  "within_2deg_pct": 20.642201834862387,
+  "within_5deg_pct": 51.8348623853211
+ },
+ "target_speed_deg_s": {
+  "median": 27.89178266798312,
+  "p90": 101.10858836534631
+ },
+ "lock": {
+  "track_frames": 21,
+  "locks": 1,
+  "longest_lock_frames": 21,
+  "first_lock_after_track_s": 27.922160000074655
+ },
+ "loop_fps_median": 30.012005,
+ "serial_rtt_ms_median": 21.2135,
+ "states_pct": {
+  "ACQUIRE": 3.200929642932601,
+  "DEGRADED": 16.870906401859287,
+  "LOST": 36.63638284386224,
+  "REACQUIRE": 43.069934502429746,
+  "TRACK": 0.22184660891612085
+ }
+}

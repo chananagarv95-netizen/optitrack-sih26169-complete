@@ -1,0 +1,17 @@
+{
+ "note": "log_sha256 of simulate.py qualification scenarios produced by the ORIGINAL baseline commit 5f927ab (tracker.mode baseline). Baseline mode must reproduce them exactly.",
+ "scenarios": {
+  "stationary": "96e3d8b37214fe0fd1e815dab4379bd19156fca0d1ecc42b7b6f26046a349cf9",
+  "slow_horizontal": "7ccc807f8aa7e1f1241a92ae61b0f6a97690f01def4fdbe76d44f955532979b2",
+  "slow_vertical": "76b4ea00ce4091e3cbf649fa3abbd1ad65fa5bdc86fbb8cecdbccb6cda93f77a",
+  "diagonal": "f78a9a3c7dcd1ceb248e311969a7f65273b633366106cc892fa26d9f2d463c49",
+  "moderate": "3d2438695c914db4e9f41c8dec5d31a7b776ef791b05383ae042bb155cb73389",
+  "temporary_disappearance": "59023f59af7d35a82a9301943f8d0aebfaba7f4601e162e61565974befdca2a7",
+  "false_candidates": "68916544ee8701d277ff18ff76f2ea919bcbf7f6edeae49a18552b7bc685149c",
+  "complete_loss": "842587217bb7ce3d6ee41222a9e60502e75753372c88ad28ab356e60922bc097",
+  "reacquisition": "a12a234a242fdc0989be5cd9fb26d5609b1570c539497853748676d81302d198",
+  "command_saturation": "781e0bbb026f8eeeb15c680db67e4d6b51969a9b9af6dcac9bd522b3a2927e32",
+  "serial_timeout": "3700b53d5fd65621b1bfd1a09d113859134452004d8c92254a79d7ac0f6969c3",
+  "noisy_frames": "af55d6f9ddfcfcb010b872666ff10093e27a6060c7aa8ffad90dadf6b66f1af4"
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "description": "DEV-SEED TUNING ONLY (seeds 1000-1003). Sweeps the two CGT knobs implicated by the dev-v1 nominal regression (Q floor, manoeuvre threshold). Never used for confirmation.",
+  "base": { "profile": "PS26169_COMPLIANCE", "duration_s": 15, "realtime": false, "detector_smear_tolerance_px": 24 },
+  "seed_sets": { "dev": { "start": 1000, "count": { "default": 4 } } },
+  "arms": {
+    "default": [
+      ["baseline", {}],
+      ["cgt_qmin64_nis138", { "tracker_policy": "cgt" }],
+      ["cgt_qmin16_nis138", { "tracker_policy": "cgt", "cgt": { "q_scale_min": 0.0625 } }],
+      ["cgt_qmin4_nis138", { "tracker_policy": "cgt", "cgt": { "q_scale_min": 0.25 } }],
+      ["cgt_qmin1_nis138", { "tracker_policy": "cgt", "cgt": { "q_scale_min": 1 } }],
+      ["cgt_qmin64_nis92", { "tracker_policy": "cgt", "cgt": { "nis_accept": 9.2103 } }],
+      ["cgt_qmin16_nis92", { "tracker_policy": "cgt", "cgt": { "q_scale_min": 0.0625, "nis_accept": 9.2103 } }],
+      ["cgt_qmin4_nis92", { "tracker_policy": "cgt", "cgt": { "q_scale_min": 0.25, "nis_accept": 9.2103 } }]
+    ]
+  },
+  "strata": [
+    { "name": "nominal", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "size10", "patch": { "target": { "size_px": 10 } } },
+      { "id": "size20", "patch": { "target": { "size_px": 20 } } } ] },
+    { "name": "occlusion", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "occ1", "patch": { "occlusion": { "start_s": 8, "duration_s": 1 } } },
+      { "id": "occ2", "patch": { "occlusion": { "start_s": 8, "duration_s": 2 } } } ] },
+    { "name": "jitter", "motions": ["linear", "figure8"], "cases": [
+      { "id": "J10", "patch": { "jitter_px_per_frame": 10 } } ] },
+    { "name": "platform", "motions": ["figure8"], "cases": [
+      { "id": "linear20", "patch": { "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 20 } } },
+      { "id": "random20", "patch": { "platform_motion": { "pattern": "random", "amplitude_px_per_frame": 20 } } } ] }
+  ]
+}

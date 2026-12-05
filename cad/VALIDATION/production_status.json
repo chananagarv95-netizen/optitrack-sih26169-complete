@@ -1,0 +1,85 @@
+{
+ "validation_pass": true,
+ "checks": [
+  {
+   "id": "1",
+   "check": "All production STLs exist",
+   "result": "PASS"
+  },
+  {
+   "id": "2",
+   "check": "All STLs valid",
+   "result": "PASS"
+  },
+  {
+   "id": "3",
+   "check": "All production parts appear in the final assembly",
+   "result": "PASS"
+  },
+  {
+   "id": "4",
+   "check": "STEP / STL geometry consistent",
+   "result": "PASS"
+  },
+  {
+   "id": "5",
+   "check": "Screw access",
+   "result": "PASS"
+  },
+  {
+   "id": "6",
+   "check": "Servo installation",
+   "result": "PASS"
+  },
+  {
+   "id": "7",
+   "check": "Horn installation",
+   "result": "PASS"
+  },
+  {
+   "id": "8",
+   "check": "Clamp installation",
+   "result": "PASS"
+  },
+  {
+   "id": "9",
+   "check": "Passive pivot installation",
+   "result": "PASS"
+  },
+  {
+   "id": "10",
+   "check": "Phone clearance",
+   "result": "PASS"
+  },
+  {
+   "id": "11",
+   "check": "Laser clearance",
+   "result": "PASS"
+  },
+  {
+   "id": "12",
+   "check": "Pan motion",
+   "result": "PASS"
+  },
+  {
+   "id": "13",
+   "check": "Tilt motion",
+   "result": "PASS"
+  },
+  {
+   "id": "14",
+   "check": "Combined motion",
+   "result": "PASS"
+  },
+  {
+   "id": "15",
+   "check": "220 \u00d7 220 mm bed",
+   "result": "PASS"
+  }
+ ],
+ "parts": 13,
+ "petg_g_single": 393.6,
+ "time_single": "33h 54m",
+ "petg_g_plates": 393.5,
+ "time_plates": "33h 54m"
+}

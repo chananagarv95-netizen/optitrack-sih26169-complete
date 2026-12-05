@@ -1,0 +1,32 @@
+01_BASE                        STRUCTURAL       ok=True 10h 56m 37s 119.84 g support=True inside=True
+02_PAN_DECK                    STRUCTURAL       ok=True 5h 33m 1s 66.74 g support=True inside=True
+03_TILT_CARRIER                STRUCTURAL       ok=True 5h 6m 9s 58.59 g support=True inside=True
+04_TILT_SERVO_UPRIGHT          STRUCTURAL       ok=True 3h 24m 11s 43.59 g support=True inside=True
+05_PASSIVE_UPRIGHT             STRUCTURAL_BRIM  ok=True 4h 24m 58s 52.35 g support=True inside=True
+06_BUSHING_CARTRIDGE           INTERFACE_SOLID  ok=True 21m 36s 4.09 g support=False inside=True
+07_TRUNNION                    INTERFACE_SOLID  ok=True 34m 9s 6.29 g support=False inside=True
+08A_HORN_ADAPTER_PAN           INTERFACE_SOLID  ok=True 43m 56s 8.94 g support=False inside=True
+08B_HORN_ADAPTER_TILT          INTERFACE_SOLID  ok=True 43m 58s 8.94 g support=False inside=True
+09_CLAMP_ADAPTER               INTERFACE_SOLID  ok=True 1h 8m 58s 12.9 g support=True inside=True
+10_CLAMP_BACKING_PLATE         INTERFACE_SOLID  ok=True 22m 11s 4.74 g support=False inside=True
+11_LASER_MOUNT                 STRUCTURAL       ok=True 24m 59s 4.71 g support=False inside=True
+12_CLAMP_ANTIROTATION_SHIM     INTERFACE_SOLID  ok=True 9m 42s 1.87 g support=False inside=True
+PROD_PLATE_1_INTERFACE_PARTS_100pct True True 4h 3m 7s 47.72 True 
+PROD_PLATE_2_CARRIER_UPRIGHT_LASER True True 8h 57m 4s 106.87 True 
+PROD_PLATE_3_PASSIVE_UPRIGHT True True 4h 24m 55s 52.35 True 
+PROD_PLATE_4_PAN_DECK True True 5h 33m 0s 66.74 True 
+PROD_PLATE_5_BASE True True 10h 56m 27s 119.83 True 
+PART_01_BASE True True 10h 56m 31s 119.82 True 
+PART_02_PAN_DECK True True 5h 33m 5s 66.74 True 
+PART_03_TILT_CARRIER True True 5h 6m 9s 58.59 True 
+PART_04_TILT_SERVO_UPRIGHT True True 3h 24m 10s 43.59 True 
+PART_05_PASSIVE_UPRIGHT True True 4h 24m 59s 52.35 True 
+PART_06_BUSHING_CARTRIDGE True True 21m 36s 4.09 True 
+PART_07_TRUNNION True True 34m 13s 6.29 True 
+PART_08A_HORN_ADAPTER_PAN True True 43m 55s 8.94 True 
+PART_08B_HORN_ADAPTER_TILT True True 43m 59s 8.94 True 
+PART_09_CLAMP_ADAPTER True True 1h 8m 57s 12.9 True 
+PART_10_CLAMP_BACKING_PLATE True True 22m 11s 4.74 True 
+PART_11_LASER_MOUNT True True 24m 59s 4.71 True 
+PART_12_CLAMP_ANTIROTATION_SHIM True True 9m 42s 1.87 True 
+EXIT 0

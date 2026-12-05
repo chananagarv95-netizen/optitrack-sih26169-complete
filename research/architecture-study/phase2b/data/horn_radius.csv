@@ -1,0 +1,5 @@
+bolt_radius_mm,each_bolt_tangential_force_N_at_0p15Nm,each_bolt_bending_couple_force_N_at_0p30Nm
+8,9.375,18.75
+12,6.25,12.5
+16,4.6875,9.375
+20,3.75,7.5

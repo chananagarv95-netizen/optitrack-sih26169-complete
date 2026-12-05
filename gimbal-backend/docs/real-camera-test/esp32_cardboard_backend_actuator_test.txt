@@ -1,0 +1,8 @@
+opened in 1.27 s, boot banner seen: True
+status {"state": "ENABLED", "servo_deg": [90, 90], "commanded_deg": [0, 0], "limits_servo_deg": [[70, 110], [70, 110]], "pan_servo": "ATTACHED", "tilt_servo": "ATTACHED", "firmware": "SIH OPTITRACK - CARDBOARD GIMBAL TEST"}
+arm -> {'limits_deg': ((-20, 20), (-20, 20)), 'rate_deg_s': (60.0, 60.0), 'commanded_deg': (0, 0), 'watchdog_ms': 500, 'firmware': 'SIH OPTITRACK - CARDBOARD GIMBAL TEST'}
+goto (2.0, 0.0) -> firmware reports (2, 0) (last reply rtt 21.9 ms)
+goto (0.0, 0.0) -> firmware reports (0, 0) (last reply rtt 24.5 ms)
+final status {"state": "ENABLED", "servo_deg": [90, 90], "commanded_deg": [0, 0], "limits_servo_deg": [[70, 110], [70, 110]], "pan_servo": "ATTACHED", "tilt_servo": "ATTACHED", "firmware": "SIH OPTITRACK - CARDBOARD GIMBAL TEST"}
+MOVE round trip at 15 Hz (no motion, 20 commands): median 23.6 ms, max 27.3 ms
+wire summary {'frames_written': 31, 'replies_read': 82, 'moves': 22, 'by_command': {'STATUS': 5, 'BOTH': 22, 'STOP': 4}, 'last_move_centideg': None, 'last_move_servo_deg': (90, 90)}

@@ -1,0 +1,1493 @@
+{
+  "poisson": {
+    "mean": 30.01327,
+    "variance": 29.88457390710016
+  },
+  "health": {
+    "pid": 71039,
+    "api_revision": "real-laser-p0-v1",
+    "startup_id": null,
+    "status": "ok",
+    "service": "optitrack-fsoc",
+    "engine_version": "fsoc-8f510d8a7bce4929",
+    "uptime_s": 655.636268041,
+    "workers": 0,
+    "decoder": {
+      "ffmpeg": true,
+      "ffprobe": true
+    },
+    "ml": {
+      "available": true,
+      "shadow_available": true,
+      "active_available": false,
+      "promoted": false,
+      "artifact": "/Users/garvchanana/.gemini/antigravity/scratch/optitrack-research/OptiTrack-WORK-20260920-0657/datasets/models/verifier_20260920-075924.json",
+      "model_version": "verifier-20260920-075924",
+      "feature_version": "feature_schema_v1",
+      "model_type": "hist_gradient_boosting",
+      "evidence_class": "includes_real_recordings",
+      "calibration": "isotonic",
+      "threshold": 0.99,
+      "warnings": [
+        "Artifact trained against engine 8c9e65de10e726e0; runtime is fsoc-8f510d8a7bce4929"
+      ],
+      "note": "SHADOW is observation only: the verifier never affects candidate selection, Kalman, state or control. ACTIVE requires promotion on held-out real recordings and is refused."
+    },
+    "timestamp": "2026-09-20T03:22:44.557Z"
+  },
+  "simulation": {
+    "run_id": "99ea6aac-ec7c-4bd6-9d10-a7af29c09654",
+    "mode": "simulation",
+    "configuration": {
+      "mode": "simulation",
+      "seed": 42,
+      "realtime": false,
+      "ml_mode": "off",
+      "fov_deg": {
+        "x": 4,
+        "y": 3
+      },
+      "gimbal_rate_deg_s": 5,
+      "preprocess": "none",
+      "motion": "figure8",
+      "duration_s": 10,
+      "fps": 30,
+      "resolution": {
+        "width": 640,
+        "height": 480
+      },
+      "pan_rate_deg_s": null,
+      "tilt_rate_deg_s": null,
+      "target": {
+        "shape": "gaussian",
+        "size_px": 10,
+        "initial_deg": null
+      },
+      "platform_motion": {
+        "pattern": "none",
+        "amplitude_px_per_frame": 0
+      },
+      "noise": {
+        "type": "none"
+      },
+      "jitter_px_per_frame": 0,
+      "atmosphere": "clear",
+      "vibration": 0,
+      "turbulence": 0,
+      "gust": 0,
+      "glint": false
+    },
+    "status": "COMPLETED",
+    "created_at": "2026-09-20T03:22:44.569Z",
+    "queued_at": "2026-09-20T03:22:44.571Z",
+    "started_at": "2026-09-20T03:22:44.592Z",
+    "ended_at": "2026-09-20T03:22:45.289Z",
+    "config_hash": "3bc5ec9097ddef4161f9a986fb1eae55f77795c2219a126fac3b5b89074006ab",
+    "engine_version": "fsoc-8f510d8a7bce4929",
+    "error": null,
+    "metrics": {
+      "frames": 300,
+      "durationSec": 9.999999999999975,
+      "acquisitionTimeSec": 0.4333333333333333,
+      "reacquisitionTimesSec": [],
+      "meanReacquisitionSec": null,
+      "maxReacquisitionSec": null,
+      "pendingLoss": false,
+      "lockRetentionPercent": 96,
+      "postAcquisitionLossPercent": 0,
+      "recoveryEvents": [],
+      "acceptedTargetRatePercent": 100,
+      "falseTargetRatePercent": null,
+      "falseAssociationCount": null,
+      "detectionRatePercent": 100,
+      "centroidErrorPx": {
+        "samples": 300,
+        "mean": 0.03172307438464822,
+        "max": 0.08187278451216384,
+        "rmse": 0.03583435090788622
+      },
+      "boresightOffsetPx": {
+        "samples": 300,
+        "mean": 1.126945349744851,
+        "max": 18.308320102944965,
+        "rmse": 2.654101394866612
+      },
+      "truthPointingErrorPx": {
+        "samples": 300,
+        "mean": 1.1245382080339845,
+        "max": 18.389417589877887,
+        "rmse": 2.65525089376208
+      },
+      "processingMs": {
+        "samples": 300,
+        "mean": 2.1269330100008905,
+        "max": 9.881249999976717,
+        "rmse": 2.2224923959384144
+      },
+      "processingFps": 470.1605529172643,
+      "wallThroughputFps": 430.0774677038242,
+      "wallDurationSec": 0.6975487500000745
+    },
+    "latest": {
+      "seq": 300,
+      "t": 9.999999999999975,
+      "dt": 0.03333333333333333,
+      "state": "TRACKING",
+      "detected": true,
+      "accepted": true,
+      "u": 319.47958982302777,
+      "v": 240.1242851610572,
+      "centroidErrorPx": 0.015254504472722226,
+      "boresightOffsetPx": 0.6246187138088758,
+      "truthPointingErrorPx": 0.637839605771914,
+      "processingMs": 2.0282090000109747,
+      "snrDb": 33.39752478286736,
+      "azCmdDegS": -0.27481171587407255,
+      "elCmdDegS": -0.09755139573100498,
+      "estimated_x": 319.4934387606296,
+      "estimated_y": 240.1188884512237,
+      "azimuth_error_deg": -0.00012761544213605534,
+      "elevation_error_deg": -0.0039026739081583846,
+      "pan_deg": -0.689309135517334,
+      "tilt_deg": 0.49585954238672,
+      "pan_rate_deg_s": -0.24807436365623636,
+      "tilt_rate_deg_s": -0.08418423977690277,
+      "frame": 300,
+      "timestamp": 9.999999999999975,
+      "target_detected": true,
+      "centroid_x": 319.47958982302777,
+      "centroid_y": 240.1242851610572,
+      "pixel_error": 0.6246187138088758,
+      "tracking_state": "TRACKING",
+      "lock_state": true,
+      "acquisition_time_s": 0.4333333333333333,
+      "fps": 470.1605529172643
+    },
+    "progress": 1,
+    "source": {
+      "width": 640,
+      "height": 480,
+      "fps": 30,
+      "expected_frames": 300,
+      "truth_available": true,
+      "target_shape": "gaussian",
+      "target_size_px": 10,
+      "platform_motion": {
+        "pattern": "none",
+        "amplitude_px_per_frame": 0
+      },
+      "pan_rate_deg_s": 5,
+      "tilt_rate_deg_s": 5,
+      "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+      "lock_definition": "Existing engine pointing lock",
+      "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+    },
+    "report_ready": true,
+    "stop_requested": false
+  },
+  "health_under_load_ms": {
+    "max": 1.9690409999998337,
+    "mean": 1.3620832500000006
+  },
+  "benchmarks": [
+    {
+      "scenario": "figure8-clear",
+      "run_id": "22ed4ae9-f1bb-4d72-9631-c04b40a98c26",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "none",
+        "motion": "figure8",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "none"
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "clear",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.827Z",
+      "queued_at": "2026-09-20T03:22:46.827Z",
+      "started_at": "2026-09-20T03:22:46.852Z",
+      "ended_at": "2026-09-20T03:22:47.425Z",
+      "config_hash": "708f024d00b593555cbab44b7c6fc8324b3a57951b7f336ebbd3f4554cdf7f5d",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.4333333333333333,
+        "reacquisitionTimesSec": [],
+        "meanReacquisitionSec": null,
+        "maxReacquisitionSec": null,
+        "pendingLoss": false,
+        "lockRetentionPercent": 95.00000000000001,
+        "postAcquisitionLossPercent": 0,
+        "recoveryEvents": [],
+        "acceptedTargetRatePercent": 100,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 100,
+        "centroidErrorPx": {
+          "samples": 240,
+          "mean": 0.031880410258571794,
+          "max": 0.08187278451216384,
+          "rmse": 0.03613906391111493
+        },
+        "boresightOffsetPx": {
+          "samples": 240,
+          "mean": 1.3189322728201092,
+          "max": 18.308320102944965,
+          "rmse": 2.960925416918048
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 1.3185230907074608,
+          "max": 18.389417589877887,
+          "rmse": 2.9624471606376304
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 2.1826878666712823,
+          "max": 10.652750000008382,
+          "rmse": 2.331105580790132
+        },
+        "processingFps": 458.15071191331367,
+        "wallThroughputFps": 418.6429557763038,
+        "wallDurationSec": 0.5732808749999385
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.23020443872844,
+        "v": 238.96015855579134,
+        "centroidErrorPx": 0.016785974380300786,
+        "boresightOffsetPx": 0.6035051199179111,
+        "truthPointingErrorPx": 0.6167717132424629,
+        "processingMs": 2.064583000028506,
+        "snrDb": 33.83417248767377,
+        "azCmdDegS": -0.36664343822392076,
+        "elCmdDegS": 0.4164780175466277,
+        "estimated_x": 319.2300169737732,
+        "estimated_y": 238.96321247346717,
+        "azimuth_error_deg": -0.001686907461653209,
+        "elevation_error_deg": 0.003374780070232173,
+        "pan_deg": -0.06293653301401037,
+        "tilt_deg": 0.06850263109123479,
+        "pan_rate_deg_s": -0.3654508866886265,
+        "tilt_rate_deg_s": 0.40942351630448115,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.23020443872844,
+        "centroid_y": 238.96015855579134,
+        "pixel_error": 0.6035051199179111,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.4333333333333333,
+        "fps": 458.15071191331367
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "figure8-clear",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    },
+    {
+      "scenario": "circular-clear",
+      "run_id": "587a7882-7cda-4bc9-88ec-5a244bb75794",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "none",
+        "motion": "circular",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "none"
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "clear",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.828Z",
+      "queued_at": "2026-09-20T03:22:46.828Z",
+      "started_at": "2026-09-20T03:22:46.853Z",
+      "ended_at": "2026-09-20T03:22:47.430Z",
+      "config_hash": "16cf7ea420d226f86dde14813df2f4efd1e95d874961a00a565e488b27e6dbf3",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.8999999999999999,
+        "reacquisitionTimesSec": [],
+        "meanReacquisitionSec": null,
+        "maxReacquisitionSec": null,
+        "pendingLoss": false,
+        "lockRetentionPercent": 89.16666666666669,
+        "postAcquisitionLossPercent": 0,
+        "recoveryEvents": [],
+        "acceptedTargetRatePercent": 100,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 100,
+        "centroidErrorPx": {
+          "samples": 240,
+          "mean": 0.033782025489052195,
+          "max": 0.08713546320693882,
+          "rmse": 0.037955577225026835
+        },
+        "boresightOffsetPx": {
+          "samples": 240,
+          "mean": 5.72380818927609,
+          "max": 127.94016157717746,
+          "rmse": 19.873448161060352
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 5.723316388823687,
+          "max": 127.95632562375161,
+          "rmse": 19.874618990171534
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 2.192801024999062,
+          "max": 10.481541000073776,
+          "rmse": 2.327257206160586
+        },
+        "processingFps": 456.0377291872288,
+        "wallThroughputFps": 415.06115678839916,
+        "wallDurationSec": 0.5782280419999734
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.4981161309594,
+        "v": 239.94112909248176,
+        "centroidErrorPx": 0.03083669419259865,
+        "boresightOffsetPx": 0.4411331150529767,
+        "truthPointingErrorPx": 0.4353673773898135,
+        "processingMs": 2.1219160000327975,
+        "snrDb": 33.40170503649574,
+        "azCmdDegS": -0.08790201398695206,
+        "elCmdDegS": -0.33457790818605904,
+        "estimated_x": 319.49711352834316,
+        "estimated_y": 239.92088960118085,
+        "azimuth_error_deg": -0.000011778965996879938,
+        "elevation_error_deg": -0.002757686884269055,
+        "pan_deg": -0.7565864917997942,
+        "tilt_deg": 0.26096423686391584,
+        "pan_rate_deg_s": -0.09024810156431075,
+        "tilt_rate_deg_s": -0.2922186388583196,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.4981161309594,
+        "centroid_y": 239.94112909248176,
+        "pixel_error": 0.4411331150529767,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.8999999999999999,
+        "fps": 456.0377291872288
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "circular-clear",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    },
+    {
+      "scenario": "gaussian",
+      "run_id": "5498aa01-e614-4435-9195-3d77ea84703c",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "none",
+        "motion": "figure8",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "gaussian",
+          "sigma": 2
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "clear",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.829Z",
+      "queued_at": "2026-09-20T03:22:46.829Z",
+      "started_at": "2026-09-20T03:22:47.446Z",
+      "ended_at": "2026-09-20T03:22:48.493Z",
+      "config_hash": "3727dc3311483dc46f04fa2cf74c5bc110c1a043a3fe9c0ff6884675da8c9dc7",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.4333333333333333,
+        "reacquisitionTimesSec": [],
+        "meanReacquisitionSec": null,
+        "maxReacquisitionSec": null,
+        "pendingLoss": false,
+        "lockRetentionPercent": 95.00000000000001,
+        "postAcquisitionLossPercent": 0,
+        "recoveryEvents": [],
+        "acceptedTargetRatePercent": 100,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 100,
+        "centroidErrorPx": {
+          "samples": 240,
+          "mean": 0.03786740390217007,
+          "max": 0.09488582349005968,
+          "rmse": 0.042183206028631244
+        },
+        "boresightOffsetPx": {
+          "samples": 240,
+          "mean": 1.316320317831777,
+          "max": 18.360048056477947,
+          "rmse": 2.956152787601575
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 1.315490042384529,
+          "max": 18.389417589877887,
+          "rmse": 2.9584341019033764
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 4.157690091668822,
+          "max": 13.696125000016764,
+          "rmse": 4.235545063561351
+        },
+        "processingFps": 240.51816704756317,
+        "wallThroughputFps": 228.99563404175802,
+        "wallDurationSec": 1.0480549159999937
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.22102972756335,
+        "v": 238.93699786197428,
+        "centroidErrorPx": 0.015339672201403476,
+        "boresightOffsetPx": 0.6283277968743031,
+        "truthPointingErrorPx": 0.6436638183205861,
+        "processingMs": 4.079499999992549,
+        "snrDb": 32.902889779833814,
+        "azCmdDegS": -0.3760072080678264,
+        "elCmdDegS": 0.38203664746085536,
+        "estimated_x": 319.2248441340247,
+        "estimated_y": 238.9389591410113,
+        "azimuth_error_deg": -0.0017442727075473602,
+        "elevation_error_deg": 0.003519567486153089,
+        "pan_deg": -0.06299858447897577,
+        "tilt_deg": 0.06734939495753575,
+        "pan_rate_deg_s": -0.36740414446004693,
+        "tilt_rate_deg_s": 0.3804361217519565,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.22102972756335,
+        "centroid_y": 238.93699786197428,
+        "pixel_error": 0.6283277968743031,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.4333333333333333,
+        "fps": 240.51816704756317
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "gaussian",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    },
+    {
+      "scenario": "salt-pepper",
+      "run_id": "0e363fe4-b875-4d51-8693-f56d0daf173a",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "median3",
+        "motion": "figure8",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "salt_pepper",
+          "probability": 0.1
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "clear",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.830Z",
+      "queued_at": "2026-09-20T03:22:46.830Z",
+      "started_at": "2026-09-20T03:22:47.451Z",
+      "ended_at": "2026-09-20T03:22:55.100Z",
+      "config_hash": "6b8cd89c3240634465beaf10342b8a5dc3de2511c29a2993964dcb00e7a9fcf7",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.39999999999999997,
+        "reacquisitionTimesSec": [],
+        "meanReacquisitionSec": null,
+        "maxReacquisitionSec": null,
+        "pendingLoss": false,
+        "lockRetentionPercent": 95.41666666666667,
+        "postAcquisitionLossPercent": 0,
+        "recoveryEvents": [],
+        "acceptedTargetRatePercent": 100,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 100,
+        "centroidErrorPx": {
+          "samples": 240,
+          "mean": 0.138392464966829,
+          "max": 0.549161564542698,
+          "rmse": 0.16418903931489298
+        },
+        "boresightOffsetPx": {
+          "samples": 240,
+          "mean": 1.3228146990935443,
+          "max": 18.40618936298067,
+          "rmse": 2.928420963237288
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 1.318335192814025,
+          "max": 18.389417589877887,
+          "rmse": 2.933138743015899
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 31.6329277958362,
+          "max": 101.57583300000988,
+          "rmse": 32.303714597501774
+        },
+        "processingFps": 31.612628665109803,
+        "wallThroughputFps": 31.378443929951406,
+        "wallDurationSec": 7.648562832999975
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.4177659664643,
+        "v": 239.19553605230394,
+        "centroidErrorPx": 0.42328198618562585,
+        "boresightOffsetPx": 0.31537395535811813,
+        "truthPointingErrorPx": 0.7361767768907637,
+        "processingMs": 29.055749999941327,
+        "snrDb": 31.968956497023292,
+        "azCmdDegS": -0.3114483398718238,
+        "elCmdDegS": 0.35472921929110457,
+        "estimated_x": 319.40848443731005,
+        "estimated_y": 239.2023006178316,
+        "azimuth_error_deg": -0.0005141715607024461,
+        "elevation_error_deg": 0.0019033345339118113,
+        "pan_deg": -0.06208026643696485,
+        "tilt_deg": 0.06560457104909125,
+        "pan_rate_deg_s": -0.33479293820863454,
+        "tilt_rate_deg_s": 0.3491728959095563,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.4177659664643,
+        "centroid_y": 239.19553605230394,
+        "pixel_error": 0.31537395535811813,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.39999999999999997,
+        "fps": 31.612628665109803
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "salt-pepper",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    },
+    {
+      "scenario": "poisson",
+      "run_id": "5dc38d31-2f45-4680-ad18-bb0279176193",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "none",
+        "motion": "figure8",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "poisson",
+          "photons_per_dn": 2
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "clear",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.830Z",
+      "queued_at": "2026-09-20T03:22:46.831Z",
+      "started_at": "2026-09-20T03:22:48.513Z",
+      "ended_at": "2026-09-20T03:22:52.365Z",
+      "config_hash": "19fad14c779acc76c34b99f17266d1560251d00dbec8ad6a0067f04ea842018b",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.4333333333333333,
+        "reacquisitionTimesSec": [],
+        "meanReacquisitionSec": null,
+        "maxReacquisitionSec": null,
+        "pendingLoss": false,
+        "lockRetentionPercent": 95.00000000000001,
+        "postAcquisitionLossPercent": 0,
+        "recoveryEvents": [],
+        "acceptedTargetRatePercent": 100,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 100,
+        "centroidErrorPx": {
+          "samples": 240,
+          "mean": 0.05357005599740248,
+          "max": 0.1527203904910913,
+          "rmse": 0.06014395000876881
+        },
+        "boresightOffsetPx": {
+          "samples": 240,
+          "mean": 1.31430235172154,
+          "max": 18.42764971324671,
+          "rmse": 2.951030568950054
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 1.3132309234363264,
+          "max": 18.389417589877887,
+          "rmse": 2.9507372039846262
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 15.791341833339539,
+          "max": 28.207500000018626,
+          "rmse": 15.84776540271363
+        },
+        "processingFps": 63.32584086608433,
+        "wallThroughputFps": 62.31116795274341,
+        "wallDurationSec": 3.8516369999999878
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.2416740003967,
+        "v": 238.99106376408693,
+        "centroidErrorPx": 0.054871296298368705,
+        "boresightOffsetPx": 0.5707437378512422,
+        "truthPointingErrorPx": 0.6103921803650744,
+        "processingMs": 15.403584000072442,
+        "snrDb": 31.158088057592973,
+        "azCmdDegS": -0.37553822848068563,
+        "elCmdDegS": 0.40306309549575886,
+        "estimated_x": 319.2475129923024,
+        "estimated_y": 238.99159291312898,
+        "azimuth_error_deg": -0.0016151935718530252,
+        "elevation_error_deg": 0.003181578377549391,
+        "pan_deg": -0.06276346991413106,
+        "tilt_deg": 0.0683964113566315,
+        "pan_rate_deg_s": -0.36507513519726553,
+        "tilt_rate_deg_s": 0.40219325805548795,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.2416740003967,
+        "centroid_y": 238.99106376408693,
+        "pixel_error": 0.5707437378512422,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.4333333333333333,
+        "fps": 63.32584086608433
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "poisson",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    },
+    {
+      "scenario": "reacquisition",
+      "run_id": "1673b19d-2932-48b5-9fe8-1be2c737ec83",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "none",
+        "motion": "figure8",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "none"
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "clear",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false,
+        "occlusion": {
+          "start_s": 4,
+          "duration_s": 1
+        }
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.831Z",
+      "queued_at": "2026-09-20T03:22:46.831Z",
+      "started_at": "2026-09-20T03:22:52.386Z",
+      "ended_at": "2026-09-20T03:22:52.953Z",
+      "config_hash": "a3a94d2f0c485fe6e204a158547acf0ff35c7a51accca7884f22a05a557b9127",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.4333333333333333,
+        "reacquisitionTimesSec": [
+          1.0333333333333297
+        ],
+        "meanReacquisitionSec": 1.0333333333333297,
+        "maxReacquisitionSec": 1.0333333333333297,
+        "pendingLoss": false,
+        "lockRetentionPercent": 82.08333333333334,
+        "postAcquisitionLossPercent": 13.596491228070203,
+        "recoveryEvents": [
+          {
+            "loss_at_s": 4.066666666666662,
+            "missing_at_s": 4.066666666666662,
+            "detected_return_at_s": 5.066666666666658,
+            "locked_at_s": 5.099999999999992,
+            "observed_outage_s": 0.9999999999999964,
+            "recovery_after_detection_s": 0.033333333333333215,
+            "total_reacquisition_s": 1.0333333333333297
+          }
+        ],
+        "acceptedTargetRatePercent": 87.5,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 87.5,
+        "centroidErrorPx": {
+          "samples": 210,
+          "mean": 0.03030814229125872,
+          "max": 0.08187278451216384,
+          "rmse": 0.03448912125505472
+        },
+        "boresightOffsetPx": {
+          "samples": 210,
+          "mean": 2.106556492073878,
+          "max": 18.547964325424264,
+          "rmse": 4.304512087864624
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 2.636076659958951,
+          "max": 18.567784241519966,
+          "rmse": 4.963732690797996
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 2.1662498249982796,
+          "max": 12.493999999947846,
+          "rmse": 2.2813698584313853
+        },
+        "processingFps": 461.62727329974246,
+        "wallThroughputFps": 423.00827229158756,
+        "wallDurationSec": 0.5673647910000291
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.4743964216463,
+        "v": 239.21042981977087,
+        "centroidErrorPx": 0.03264083290316925,
+        "boresightOffsetPx": 0.29069990110498334,
+        "truthPointingErrorPx": 0.28577961010318603,
+        "processingMs": 2.0608329999959096,
+        "snrDb": 33.3561843837846,
+        "azCmdDegS": -0.37380380487324855,
+        "elCmdDegS": 0.46420365426503296,
+        "estimated_x": 319.474969062025,
+        "estimated_y": 239.22699308695786,
+        "azimuth_error_deg": -0.00016008739053629387,
+        "elevation_error_deg": 0.0018102272147857757,
+        "pan_deg": -0.06492786076569246,
+        "tilt_deg": 0.07075648211018927,
+        "pan_rate_deg_s": -0.3704571512050337,
+        "tilt_rate_deg_s": 0.42803710754014473,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.4743964216463,
+        "centroid_y": 239.21042981977087,
+        "pixel_error": 0.29069990110498334,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.4333333333333333,
+        "fps": 461.62727329974246
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "reacquisition",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    },
+    {
+      "scenario": "haze",
+      "run_id": "a220d4c0-f185-478e-8f4b-a9a19507543d",
+      "mode": "simulation",
+      "configuration": {
+        "mode": "simulation",
+        "seed": 42,
+        "realtime": false,
+        "ml_mode": "off",
+        "fov_deg": {
+          "x": 4,
+          "y": 3
+        },
+        "gimbal_rate_deg_s": 5,
+        "preprocess": "none",
+        "motion": "figure8",
+        "duration_s": 8,
+        "fps": 30,
+        "resolution": {
+          "width": 640,
+          "height": 480
+        },
+        "pan_rate_deg_s": null,
+        "tilt_rate_deg_s": null,
+        "target": {
+          "shape": "gaussian",
+          "size_px": 10,
+          "initial_deg": null
+        },
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "noise": {
+          "type": "none"
+        },
+        "jitter_px_per_frame": 0,
+        "atmosphere": "haze",
+        "vibration": 0,
+        "turbulence": 0,
+        "gust": 0,
+        "glint": false
+      },
+      "status": "COMPLETED",
+      "created_at": "2026-09-20T03:22:46.832Z",
+      "queued_at": "2026-09-20T03:22:46.832Z",
+      "started_at": "2026-09-20T03:22:52.974Z",
+      "ended_at": "2026-09-20T03:22:53.531Z",
+      "config_hash": "13ebf0906adaf7fcb1c647c5709742557b1e55e066c43a09391006f06ffd7c3e",
+      "engine_version": "fsoc-8f510d8a7bce4929",
+      "error": null,
+      "metrics": {
+        "frames": 240,
+        "durationSec": 7.999999999999981,
+        "acquisitionTimeSec": 0.4333333333333333,
+        "reacquisitionTimesSec": [],
+        "meanReacquisitionSec": null,
+        "maxReacquisitionSec": null,
+        "pendingLoss": false,
+        "lockRetentionPercent": 95.00000000000001,
+        "postAcquisitionLossPercent": 0,
+        "recoveryEvents": [],
+        "acceptedTargetRatePercent": 100,
+        "falseTargetRatePercent": null,
+        "falseAssociationCount": null,
+        "detectionRatePercent": 100,
+        "centroidErrorPx": {
+          "samples": 240,
+          "mean": 0.032681921627984646,
+          "max": 0.10809569180197395,
+          "rmse": 0.03698322324980134
+        },
+        "boresightOffsetPx": {
+          "samples": 240,
+          "mean": 1.3166715693932232,
+          "max": 18.31080126029482,
+          "rmse": 2.9606844497949245
+        },
+        "truthPointingErrorPx": {
+          "samples": 240,
+          "mean": 1.3159639043330122,
+          "max": 18.389417589877887,
+          "rmse": 2.9620954926889342
+        },
+        "processingMs": {
+          "samples": 240,
+          "mean": 2.1172420416672444,
+          "max": 10.993249999941327,
+          "rmse": 2.243416025157152
+        },
+        "processingFps": 472.3125558250013,
+        "wallThroughputFps": 430.0454862695128,
+        "wallDurationSec": 0.5580804999999236
+      },
+      "latest": {
+        "seq": 240,
+        "t": 7.999999999999981,
+        "dt": 0.03333333333333333,
+        "state": "TRACKING",
+        "detected": true,
+        "accepted": true,
+        "u": 319.22291544852476,
+        "v": 238.96036349763844,
+        "centroidErrorPx": 0.019348825504779916,
+        "boresightOffsetPx": 0.606616355983956,
+        "truthPointingErrorPx": 0.6219441639841574,
+        "processingMs": 1.9672499999869615,
+        "snrDb": 33.8127623089503,
+        "azCmdDegS": -0.3685770294940536,
+        "elCmdDegS": 0.41503405666704035,
+        "estimated_x": 319.2233114212447,
+        "estimated_y": 238.9629855044257,
+        "azimuth_error_deg": -0.00173248216235307,
+        "elevation_error_deg": 0.0033734988909767147,
+        "pan_deg": -0.06290192780278403,
+        "tilt_deg": 0.06847878697065055,
+        "pan_rate_deg_s": -0.36622891607900254,
+        "tilt_rate_deg_s": 0.40884434853693413,
+        "frame": 240,
+        "timestamp": 7.999999999999981,
+        "target_detected": true,
+        "centroid_x": 319.22291544852476,
+        "centroid_y": 238.96036349763844,
+        "pixel_error": 0.606616355983956,
+        "tracking_state": "TRACKING",
+        "lock_state": true,
+        "acquisition_time_s": 0.4333333333333333,
+        "fps": 472.3125558250013
+      },
+      "progress": 1,
+      "source": {
+        "suite_id": "fc68ebc0-eeb1-4faf-be3d-f53212e51aa5",
+        "scenario_id": "haze",
+        "width": 640,
+        "height": 480,
+        "fps": 30,
+        "expected_frames": 240,
+        "truth_available": true,
+        "target_shape": "gaussian",
+        "target_size_px": 10,
+        "platform_motion": {
+          "pattern": "none",
+          "amplitude_px_per_frame": 0
+        },
+        "pan_rate_deg_s": 5,
+        "tilt_rate_deg_s": 5,
+        "seed_scope": "target, image, atmosphere/noise and disturbance independent deterministic streams",
+        "lock_definition": "Existing engine pointing lock",
+        "noise_note": "Selected image noise is additional to intrinsic camera read noise (3.2 DN baseline)"
+      },
+      "report_ready": true,
+      "stop_requested": false
+    }
+  ],
+  "video": {
+    "run_id": "120b43bb-0725-46ce-bc5d-29c373924b8f",
+    "mode": "video",
+    "configuration": {
+      "mode": "video",
+      "realtime": false,
+      "ml_mode": "off",
+      "fov_deg": {
+        "x": 4,
+        "y": 3
+      },
+      "gimbal_rate_deg_s": 5,
+      "preprocess": "none",
+      "target_profile": "legacy",
+      "green": {
+        "hue_min": 75,
+        "hue_max": 165,
+        "saturation_min": 0.18,
+        "dominance_min": 18,
+        "contrast_min": 10,
+        "core_min_area": 3,
+        "core_max_area_fraction": 0.025,
+        "component_max_area_fraction": 0.4,
+        "core_max_aspect": 32,
+        "core_min_compactness": 0.12,
+        "core_fraction": 0.8,
+        "acquire_snr_db": 10,
+        "track_snr_db": 8,
+        "evidence_min": 0.68,
+        "recovery_frames": 4,
+        "association_radius_fraction": 0.12
+      }
+    },
+    "status": "COMPLETED",
+    "created_at": "2026-09-20T03:22:55.189Z",
+    "queued_at": "2026-09-20T03:22:55.190Z",
+    "started_at": "2026-09-20T03:22:55.215Z",
+    "ended_at": "2026-09-20T03:22:55.479Z",
+    "config_hash": "4017915d78701aaab75a1e816c06029655d4f32639bf031579e0a0c57d17fd20",
+    "engine_version": "fsoc-8f510d8a7bce4929",
+    "error": null,
+    "metrics": {
+      "frames": 90,
+      "durationSec": 3.0000003333333334,
+      "acquisitionTimeSec": 0.233333,
+      "reacquisitionTimesSec": [
+        0.3333339999999998
+      ],
+      "meanReacquisitionSec": 0.3333339999999998,
+      "maxReacquisitionSec": 0.3333339999999998,
+      "pendingLoss": false,
+      "lockRetentionPercent": 81.11110209876645,
+      "postAcquisitionLossPercent": 12.048213964285786,
+      "recoveryEvents": [
+        {
+          "loss_at_s": 1.333333,
+          "missing_at_s": 1.333333,
+          "detected_return_at_s": 1.633333,
+          "locked_at_s": 1.666667,
+          "observed_outage_s": 0.2999999999999998,
+          "recovery_after_detection_s": 0.033333999999999975,
+          "total_reacquisition_s": 0.3333339999999998
+        }
+      ],
+      "acceptedTargetRatePercent": 90,
+      "falseTargetRatePercent": null,
+      "falseAssociationCount": null,
+      "detectionRatePercent": 90,
+      "centroidErrorPx": {
+        "samples": 0,
+        "mean": null,
+        "max": null,
+        "rmse": null
+      },
+      "boresightOffsetPx": {
+        "samples": 81,
+        "mean": 91.23314403739799,
+        "max": 106.65087370674854,
+        "rmse": 91.70684848949047
+      },
+      "truthPointingErrorPx": {
+        "samples": 0,
+        "mean": null,
+        "max": null,
+        "rmse": null
+      },
+      "processingMs": {
+        "samples": 90,
+        "mean": 0.39954956667239055,
+        "max": 4.0112499999813735,
+        "rmse": 0.5843333716862754
+      },
+      "processingFps": 2502.8183820305503,
+      "wallThroughputFps": 338.8905101243421,
+      "wallDurationSec": 0.2655725000000093
+    },
+    "latest": {
+      "seq": 90,
+      "t": 2.966667,
+      "dt": 0.03333333333333333,
+      "state": "TRACKING",
+      "detected": true,
+      "accepted": true,
+      "u": 259.5850597984766,
+      "v": 192.00258877647545,
+      "centroidErrorPx": null,
+      "boresightOffsetPx": 76.45785853847019,
+      "truthPointingErrorPx": null,
+      "processingMs": 0.3193749999627471,
+      "snrDb": 51.08572840464228,
+      "azCmdDegS": 0.07842425426405936,
+      "elCmdDegS": -0.00026665174201375894,
+      "estimated_x": 259.58406981888146,
+      "estimated_y": 192.00250388186498,
+      "azimuth_error_deg": -0.3746213946059527,
+      "elevation_error_deg": 0.29691818592244,
+      "pan_deg": -0.3757679019004456,
+      "tilt_deg": 0.2990653850122172,
+      "pan_rate_deg_s": 0.07661832070798613,
+      "tilt_rate_deg_s": -0.00012995741948754552,
+      "video": {
+        "recovery_reset": false,
+        "candidates": [
+          {
+            "id": 0,
+            "box": [
+              254,
+              187,
+              12,
+              11
+            ],
+            "x": 260,
+            "y": 192.5,
+            "area": null,
+            "halo": null,
+            "contrast": null,
+            "gradient": null,
+            "compactness": null,
+            "quality": null
+          }
+        ],
+        "selected_id": null,
+        "confidence": null,
+        "confidence_kind": "unavailable",
+        "predicted_x": 259.5645042146835,
+        "predicted_y": 192.0008260549014,
+        "velocity_x_px_s": 12.405612289057899,
+        "velocity_y_px_s": -0.031753190938843545,
+        "innovation_x_px": 0.02055558379311151,
+        "innovation_y_px": 0.0017627215740390056,
+        "nis_x": 0.00019887117890795924,
+        "nis_y": 0.0000014607540683620893,
+        "boresight_x_px": -59.91494020152339,
+        "boresight_y_px": -47.49741122352455,
+        "display_state": "TRACKING",
+        "last_reacquisition_s": 0.3333339999999998,
+        "calibration_status": "UNCALIBRATED",
+        "virtual_target_x": -0.18723728181599544,
+        "virtual_target_y": 0.19790623382556258,
+        "virtual_gimbal_x": -0.18781032718619936,
+        "virtual_gimbal_y": 0.19933746825901413,
+        "source_timestamp_s": 2.966667,
+        "processing_fps": 3131.1154602478064,
+        "preview_ms": 0.11516700009815395
+      },
+      "frame": 90,
+      "timestamp": 2.966667,
+      "target_detected": true,
+      "centroid_x": 259.5850597984766,
+      "centroid_y": 192.00258877647545,
+      "pixel_error": 76.45785853847019,
+      "tracking_state": "TRACKING",
+      "lock_state": true,
+      "acquisition_time_s": 0.233333,
+      "fps": 2502.8183820305503
+    },
+    "progress": 1,
+    "source": {
+      "filename": "real-beacon.mp4",
+      "media_sha256": "63a735d307b13ab4903f7286d984829a7221757235f58159ca4fb46955ac19c0",
+      "media_retained": true,
+      "media_url": "/api/runs/120b43bb-0725-46ce-bc5d-29c373924b8f/media",
+      "width": 640,
+      "height": 480,
+      "source_width": 640,
+      "source_height": 480,
+      "analysis_width": 640,
+      "analysis_height": 480,
+      "scale_x": 1,
+      "scale_y": 1,
+      "coordinate_mapping": "source=(analysis+0.5)/scale-0.5",
+      "green_policy": null,
+      "fps": 30,
+      "duration_s": 3,
+      "start_time_s": 0,
+      "rotation_deg": 0,
+      "display_matrix": null,
+      "target_profile": "legacy",
+      "pixel_format": "gray",
+      "expected_frames": 90,
+      "truth_available": false,
+      "ptz_bypassed": true,
+      "angular_calibration": "User-supplied FOV assumption; advisory commands only",
+      "lock_definition": "Persistent Kalman-accepted image measurements, independent of boresight",
+      "randomness": "None injected into video processing"
+    },
+    "report_ready": true,
+    "stop_requested": false
+  }
+}

@@ -1,0 +1,401 @@
+A. 0.0
+C. 1.8
+E. 2.2
+D. 2.3
+F. 144.5
+G. 144.8
+H. 146.3
+I. 148.3
+J. 148.9
+ J1 adapter dy -4.0 done 180.3
+ J1 adapter dy 0.0 done 212.5
+ J1 adapter dy 4.0 done 246.6
+K. 277.6
+L. 279.2
+{
+ "A_printable_ok": true,
+ "A_ref_fail": [],
+ "B": {
+  "components": 162,
+  "mismatches": [],
+  "source_and_parameter_hashes_match": true
+ },
+ "C_unresolved": [],
+ "E": {
+  "pan_positive_deg": 100.001,
+  "pan_negative_deg": -100.001,
+  "tilt_positive_deg": 70.385,
+  "tilt_negative_deg": -70.385,
+  "pan_overlap_2deg_past_stop_mm3": 43.05,
+  "tilt_overlap_2deg_past_stop_mm3": 3.76
+ },
+ "D_poses": 1333,
+ "D_tests": 139458,
+ "D_unplanned": [],
+ "D_req": true,
+ "clear": [
+  [
+   "R_phone",
+   21.24
+  ],
+  [
+   "R_usb_plug",
+   7.41
+  ],
+  [
+   "R_clamp_keepout",
+   29.05
+  ],
+  [
+   "R_clamp_lug",
+   43.59
+  ],
+  [
+   "03_TILT_CARRIER",
+   60.73
+  ],
+  [
+   "09_CLAMP_ADAPTER",
+   48.53
+  ],
+  [
+   "10_CLAMP_BACKING_PLATE",
+   38.61
+  ],
+  [
+   "12_CLAMP_ANTIROTATION_SHIM",
+   52.52
+  ],
+  [
+   "H_clamp_m4",
+   38.19
+  ],
+  [
+   "H_clampkey",
+   39.33
+  ],
+  [
+   "11_LASER_MOUNT",
+   71.84
+  ],
+  [
+   "R_laser_module",
+   74.27
+  ]
+ ],
+ "F": {
+  "camera_zone_intrusions": [],
+  "laser_beam_600mm_obstructions_at_neutral": []
+ },
+ "G": {
+  "components": 162,
+  "connected_to_base": 162,
+  "not_connected": [],
+  "contact_threshold_mm": 0.35
+ },
+ "H_blocked": [],
+ "H_paths": [
+  [
+   "pan servo lifts out of its seat (+z)",
+   true,
+   []
+  ],
+  [
+   "tilt servo withdraws inboard through the",
+   true,
+   []
+  ],
+  [
+   "carrier sub-assembly lowers into the yok",
+   true,
+   []
+  ],
+  [
+   "bushing cartridge slides onto the journa",
+   true,
+   []
+  ],
+  [
+   "laser mount lifts off (+z) after its 2 b",
+   true,
+   []
+  ],
+  [
+   "phone leaves toward the screen side (-y)",
+   true,
+   []
+  ],
+  [
+   "phone inserted from the screen side (+y)",
+   true,
+   []
+  ],
+  [
+   "clamp drops off the adapter (-z) then ou",
+   true,
+   []
+  ],
+  [
+   "USB-C plug unplugs (9 mm along the phone",
+   true,
+   []
+  ],
+  [
+   "anti-rotation shim slides off the hanger",
+   true,
+   []
+  ],
+  [
+   "clamp adapter slides over its full +/-4 ",
+   true,
+   []
+  ]
+ ],
+ "H_unassigned": [],
+ "H_nut_socket": [
+  [
+   "tiltear00",
+   [
+    "R_tilt_servo"
+   ],
+   {
+    "open_end_spanner_free_direction_deg_and_length_mm": [
+     [
+      0,
+      50
+     ]
+    ],
+    "longest_free_mm": 50,
+    "pass": true
+   }
+  ],
+  [
+   "tiltear01",
+   [
+    "R_tilt_servo"
+   ],
+   {
+    "open_end_spanner_free_direction_deg_and_length_mm": [
+     [
+      0,
+      50
+     ]
+    ],
+    "longest_free_mm": 50,
+    "pass": true
+   }
+  ],
+  [
+   "tiltear10",
+   [
+    "R_tilt_servo"
+   ],
+   {
+    "open_end_spanner_free_direction_deg_and_length_mm": [
+     [
+      180,
+      70
+     ]
+    ],
+    "longest_free_mm": 70,
+    "pass": true
+   }
+  ],
+  [
+   "tiltear11",
+   [
+    "R_tilt_servo"
+   ],
+   {
+    "open_end_spanner_free_direction_deg_and_length_mm": [
+     [
+      180,
+      70
+     ]
+    ],
+    "longest_free_mm": 70,
+    "pass": true
+   }
+  ]
+ ],
+ "H_nut_unreachable": [],
+ "D_pose_table_min": {
+  "tilt_vs_pan_overlap_mm3": -0.0,
+  "pan_vs_fixed_overlap_mm3": -0.0,
+  "tilt_vs_fixed_overlap_mm3": 0.0,
+  "min_gap_tilt_to_pan_excl_designed_contacts_mm": 2.677,
+  "min_gap_tilt_to_fixed_mm": 20.741,
+  "min_gap_pan_to_fixed_excl_designed_contacts_mm": 8.428
+ },
+ "J1": {
+  "grid": "adapter y-slot {-4,0,+4} x hole offset behind phone back {-8,-2,+4} (photo range) x hanger X-shim {0,2.4,4} x lug thickness {3,6,12}; neutral + 25 required poses",
+  "configs": 81,
+  "configs_with_collision": [],
+  "min_thread_protrusion_mm": 1.0,
+  "min_phone_back_to_beam_mm": 2.0,
+  "min_hanger_tip_to_05_mm": 4.8
+ },
+ "J2": {
+  "bolt_hole_tilt_capacity_deg": 7.6,
+  "yaw_slot_capacity_deg": 6.48,
+  "any_collision": false,
+  "any_obstruction": false
+ },
+ "J2_hits": [],
+ "J3": [
+  {
+   "cable": "R_usb_cable",
+   "from": [
+    6,
+    "tilt"
+   ],
+   "to": [
+    11,
+    "pan"
+   ],
+   "cable_length_between_anchors_mm": 106.7,
+   "max_anchor_distance_mm": 75.4,
+   "min_anchor_distance_mm": 37.9,
+   "slack_mm": 31.4,
+   "length_ratio": 1.42,
+   "pass_ratio_1.15_and_10mm": true
+  },
+  {
+   "cable": "R_usb_cable",
+   "from": [
+    11,
+    "pan"
+   ],
+   "to": [
+    19,
+    "fixed"
+   ],
+   "cable_length_between_anchors_mm": 242.0,
+   "max_anchor_distance_mm": 194.3,
+   "min_anchor_distance_mm": 101.6,
+   "slack_mm": 47.7,
+   "length_ratio": 1.25,
+   "pass_ratio_1.15_and_10mm": true
+  },
+  {
+   "cable": "R_tilt_wire",
+   "from": [
+    5,
+    "pan"
+   ],
+   "to": [
+    11,
+    "fixed"
+   ],
+   "cable_length_between_anchors_mm": 182.6,
+   "max_anchor_distance_mm": 146.7,
+   "min_anchor_distance_mm": 53.4,
+   "slack_mm": 35.9,
+   "length_ratio": 1.24,
+   "pass_ratio_1.15_and_10mm": true
+  }
+ ],
+ "J4": {
+  "journal_running_clearance_diametral_mm": 0.4,
+  "axial_float_inboard_mm": 2.0,
+  "axial_float_outboard_to_fender_washer_mm": 3.0,
+  "fender_washer_radial_overlap_on_bushing_mm": 1.8,
+  "core_stack": {
+   "bolt": "M3x35",
+   "nut": "DIN 985 nylon-insert lock",
+   "nut_height_mm": 4.0,
+   "protrusion_past_nut_mm": 3.5
+  },
+  "rotating_interface": "\u00d88 printed journal (tilt) in \u00d88.4 printed bore (pan); the M3 core, washers and nyloc all turn with the journal (tilt stage)"
+ },
+ "J4_gaps": [
+  [
+   "03_TILT_CARRIER / 05_PASSIVE_UPRIGHT",
+   {
+    "gap_mm": 0.5,
+    "at_tilt_deg": -70.0
+   }
+  ],
+  [
+   "07_TRUNNION / H_bush0",
+   {
+    "gap_mm": 1.5,
+    "at_tilt_deg": -70.0
+   }
+  ],
+  [
+   "07_TRUNNION / H_bush1",
+   {
+    "gap_mm": 1.5,
+    "at_tilt_deg": -70.0
+   }
+  ],
+  [
+   "H_trfl0 / 06_BUSHING_CARTRIDGE",
+   {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   }
+  ],
+  [
+   "H_trfl0 / 05_PASSIVE_UPRIGHT",
+   {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   }
+  ],
+  [
+   "H_trfl1 / 06_BUSHING_CARTRIDGE",
+   {
+    "gap_mm": 2.2,
+    "at_tilt_deg": 70.0
+   }
+  ]
+ ],
+ "J5": {
+  "requirement_mm": 1.0,
+  "all_pass": true,
+  "min_mm": 1.2
+ },
+ "J6": [
+  [
+   "pan horn pressed onto the spline from ab",
+   true,
+   []
+  ],
+  [
+   "08A lowered onto the pan horn (-z)",
+   true,
+   []
+  ],
+  [
+   "tilt horn pressed onto the spline from i",
+   true,
+   []
+  ]
+ ],
+ "I": [
+  {
+   "phone_width_mm": 55.0,
+   "fixed_jaw_side_x": 41.83,
+   "collisions": []
+  },
+  {
+   "phone_width_mm": 78.0,
+   "fixed_jaw_side_x": 41.83,
+   "collisions": []
+  }
+ ],
+ "K": {
+  "max_volume_rel_err": 0.0003570922268010558,
+  "max_bbox_err_mm": 0.004286766052246094,
+  "assembly_step_solids": 179,
+  "assembly_components": 162
+ },
+ "L": {
+  "components": 162,
+  "all_match": true
+ },
+ "runtime": 279.3
+}
+EXIT 0

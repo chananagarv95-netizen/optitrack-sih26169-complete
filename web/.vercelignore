@@ -1,0 +1,16 @@
+.git
+.next
+/.backend
+node_modules
+# root-anchored: a bare "runs" also matched public/evidence/*/runs (the bundled replay files) and kept them off Vercel
+/runs
+/datasets
+/scout-output
+.agent*
+.codex
+*.log
+/docs
+/dist
+/benchmarks
+/research
+.env*.local

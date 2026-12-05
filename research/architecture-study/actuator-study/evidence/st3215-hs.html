@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<title>ST3215-HS Servo Motor - Waveshare Wiki</title>
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":!1,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"832844c4e885d49994494e2b","wgCSPNonce":!1,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":!1,"wgNamespaceNumber":0,"wgPageName":"ST3215-HS_Servo_Motor","wgTitle":"ST3215-HS Servo Motor","wgCurRevisionId":111165,"wgRevisionId":111165,"wgArticleId":16760,"wgIsArticle":!0,"wgIsRedirect":!1,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"ST3215-HS_Servo_Motor","wgRelevantArticleId":16760,"wgIsProbablyEditable":!1,"wgRelevantPageIsProbablyEditable":!1,"wgRestrictionEdit":[],"wgRestrictionMove":[]};RLSTATE={"ext.gadget.tabber":"ready","site.styles"
+:"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"loading","mediawiki.toc.styles":"ready","skins.tweeki.styles":"ready","skins.tweeki.bootstraptheme.styles":"ready","skins.tweeki.externallinks.styles":"ready","skins.tweeki.awesome.styles":"ready"};RLPAGEMODULES=["site","mediawiki.page.startup","mediawiki.page.ready","mediawiki.toc","ext.FancyBoxThumbs","ext.HighlightjsIntegration","skins.tweeki.messages","skins.tweeki.scripts"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@1hzgi",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+});});</script>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=mediawiki.toc.styles%7Cskins.tweeki.awesome.styles%7Cskins.tweeki.bootstraptheme.styles%7Cskins.tweeki.externallinks.styles%7Cskins.tweeki.styles&amp;only=styles&amp;skin=tweeki"/>
+<script async="" src="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=tweeki"></script>
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=ext.gadget.tabber&amp;only=styles&amp;skin=tweeki"/>
+<link rel="stylesheet" href="/w/Uy8Yw0y/aAdkk0o.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=tweeki"/>
+<meta name="generator" content="MediaWiki 1.35.5"/>
+<meta property="og:image" content="https://www.waveshare.com/w/upload/b/ba/ST3215-HS_Servo_Motor.jpg"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="shortcut icon" href="/w/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/w/opensearch_desc.php" title="Waveshare Wiki (en)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://www.waveshare.com/w/api.php?action=rsd"/>
+<link rel="alternate" type="application/atom+xml" title="Waveshare Wiki Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom"/>
+<!--[if lt IE 9]><script src="/w/resources/lib/html5shiv/html5shiv.js"></script><![endif]-->
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-ST3215-HS_Servo_Motor rootpage-ST3215-HS_Servo_Motor skin-tweeki action-view tweeki-animateLayout tweeki-non-advanced tweeki-user-anon"><a href="https://www.waveshare.com/cdn-cgi/content?id=PfvPIwCrytEXDx0YJbuxvaNdSbkl1dyBRTywgTXtuVI-1790492060.3594122-1.2.1.1-O6Mpykp3_4H7sYU6WJOn0oUMW4Amd6RzQqAA78.Elm6wMmTuuFZIHApG7m_LxSPV" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>			<!-- navbar -->
+			<div id="mw-navigation" class="navbar navbar-default navbar-fixed-top navbar-expand-lg fixed-top navbar-light bg-light" role="navigation">
+				<h2>Navigation menu</h2>
+				<div id="mw-head" class="navbar-inner">
+					<div class="container">
+
+						<div class="navbar-header">
+							<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+
+							<a href="/wiki/Main_Page" class="navbar-brand"><img src="https://www.waveshare.com/w/upload/a/a7/Ws-watermark-en.svg" alt="Waveshare Wiki" /></a>
+						</div>
+
+						<div id="navbar" class="navbar-collapse collapse">
+													<ul class="nav navbar-nav">
+							<li class="nav"><a href="#" id="n-raspberry-pi" class="dropdown-toggle" data-toggle="dropdown">Raspberry Pi <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523rpi-boards"><a href="/wiki/Main_Page#RPi-Boards" tabindex="-1">Boards/Kits</a></li><li id="n-main_page.2523rpi-displays"><a href="/wiki/Main_Page#RPi-Displays" tabindex="-1">Displays</a></li><li id="n-main_page.2523rpi-cameras"><a href="/wiki/Main_Page#RPi-Cameras" tabindex="-1">Cameras</a></li><li id="n-main_page.2523rpi-expansions"><a href="/wiki/Main_Page#RPi-Expansions" tabindex="-1">Expansions</a></li><li id="n-main_page.2523rpi-laptops"><a href="/wiki/Main_Page#RPi-Laptops" tabindex="-1">All-in-one</a></li><li id="n-main_page.2523rpi-robots"><a href="/wiki/Main_Page#RPi-Robots" tabindex="-1">Robots</a></li><li id="n-main_page.2523rpi-games"><a href="/wiki/Main_Page#RPi-Games" tabindex="-1">Portable Gaming</a></li><li id="n-main_page.2523rpi-acces"><a href="/wiki/Main_Page#RPi-Acces" tabindex="-1">Accessories</a></li><li id="n-main_page.2523android-linux-boards"><a href="/wiki/Main_Page#Android-Linux-Boards" tabindex="-1">Other Android/Linux Boards</a></li></ul></li><li class="nav"><a href="#" id="n-ai" class="dropdown-toggle" data-toggle="dropdown">AI <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523jetson-ai-boards"><a href="/wiki/Main_Page#Jetson-AI-Boards" tabindex="-1">Boards/Kits</a></li><li id="n-main_page.2523jetson-ai-displays"><a href="/wiki/Main_Page#Jetson-AI-Displays" tabindex="-1">Displays</a></li><li id="n-main_page.2523jetson-ai-cameras"><a href="/wiki/Main_Page#Jetson-AI-Cameras" tabindex="-1">Cameras</a></li><li id="n-main_page.2523jetson-ai-hat"><a href="/wiki/Main_Page#Jetson-AI-HAT" tabindex="-1">Expansions</a></li><li id="n-main_page.2523jetson-ai-robots"><a href="/wiki/Main_Page#Jetson-AI-Robots" tabindex="-1">Robots</a></li></ul></li><li class="nav"><a href="#" id="n-displays" class="dropdown-toggle" data-toggle="dropdown">Displays <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523display-lcd-oleds"><a href="/wiki/Main_Page#Display-LCD-OLEDs" tabindex="-1">LCD/OLED</a></li><li id="n-main_page.2523display-e-paper"><a href="/wiki/Main_Page#Display-e-Paper" tabindex="-1">e-Paper</a></li></ul></li><li class="nav"><a href="#" id="n-iot" class="dropdown-toggle" data-toggle="dropdown">IoT <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523long-range-wireless-comm"><a href="/wiki/Main_Page#Long-range-wireless-comm" tabindex="-1">Long Range Wireless</a></li><li id="n-main_page.2523short-range-wireless-comm"><a href="/wiki/Main_Page#Short-range-wireless-comm" tabindex="-1">Short Range Wireless</a></li><li id="n-main_page.2523wired-communication"><a href="/wiki/Main_Page#Wired-communication" tabindex="-1">Wired Comm / Converter</a></li><li id="n-main_page.2523misc-cameras-av"><a href="/wiki/Main_Page#Misc-cameras-av" tabindex="-1">Cameras / Audio / Video</a></li><li id="n-main_page.2523misc-sensor-modules"><a href="/wiki/Main_Page#Misc-sensor-modules" tabindex="-1">Sensors</a></li><li id="n-main_page.2523misc-servos-motors"><a href="/wiki/Main_Page#Misc-servos-motors" tabindex="-1">Motors / Servos</a></li><li id="n-main_page.2523misc-other-modules"><a href="/wiki/Main_Page#Misc-other-modules" tabindex="-1">others</a></li></ul></li><li class="nav"><a href="#" id="n-robotics" class="dropdown-toggle" data-toggle="dropdown">Robotics <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523robotics-cars"><a href="/wiki/Main_Page#Robotics-cars" tabindex="-1">Mobile Robots</a></li><li id="n-main_page.2523dog-like-robots"><a href="/wiki/Main_Page#Dog-like-Robots" tabindex="-1">Dog-like Robots</a></li><li id="n-main_page.2523robotics-drivers-sensors"><a href="/wiki/Main_Page#Robotics-drivers-sensors" tabindex="-1">Drivers / Sensors</a></li><li id="n-main_page.2523robotics-robot-arms"><a href="/wiki/Main_Page#Robotics-robot-arms" tabindex="-1">Robot Arm / Control</a></li></ul></li><li class="nav"><a href="#" id="n-mcu.252Ffpga" class="dropdown-toggle" data-toggle="dropdown">MCU/FPGA <b class="caret"></b></a><ul class="dropdown-menu " role="menu"><li id="n-main_page.2523arduino-main-boards"><a href="/wiki/Main_Page#Arduino-main-boards" tabindex="-1">Arduino</a></li><li id="n-main_page.2523micro.253Abit"><a href="/wiki/Main_Page#micro:bit" tabindex="-1">micro:bit</a></li><li id="n-main_page.2523mcu.2farm" class="LPC"><a href="/wiki/Main_Page#MCU.2FARM" tabindex="-1">STM32</a></li><li id="n-main_page.2523fpga"><a href="/wiki/Main_Page#FPGA" tabindex="-1">FPGA</a></li></ul></li><li class="nav"><a href="https://service.waveshare.com" id="n-https.253A.252F.252Fservice.waveshare.com" rel="nofollow" target="_blank">Support</a></li>							</ul>
+						
+													<ul class="nav navbar-nav navbar-right">
+							</ul>
+				<form class="navbar-form navbar-right" action="/w/index.php" id="searchform">
+					<div class="form-group"><input type="search" name="search" placeholder="Product name search" title="Search Waveshare Wiki [f]" accesskey="f" id="searchInput" class="search-query form-control"/><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="mw-searchButton" class="searchButton btn hidden"/>
+					</div>
+				</form><ul class="nav navbar-nav navbar-right">							</ul>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+			<!-- /navbar -->
+					<div id="mw-page-base"></div>
+			<div id="mw-head-base"></div>
+			<a id="top"></a>
+
+			<!-- content -->
+			<div id="contentwrapper" class="user-loggedout not-editable container with-navbar with-navbar-fixed">
+
+				
+				<div class="row">
+					<div class="col-md-offset-2 col-md-10" role="main">
+								<div class="mw-body" id="content">
+			<div id="mw-js-message" style="display:none;"></div>
+									<h1 id="firstHeading" class="firstHeading page-header" lang="en"><span dir="auto">ST3215-HS Servo Motor</span></h1>
+									<!-- bodyContent -->
+			<div id="bodyContent">
+								<div id="siteSub">From Waveshare Wiki</div>
+								<div id="contentSub"></div>
+												<div id="jump-to-nav" class="mw-jump">
+					Jump to:					<a href="#mw-navigation">navigation</a>, 					<a href="#p-search">search</a>
+				</div>
+				<div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr"><div class="mw-parser-output"><div class="wiki-pages jet-green-color">
+<table id="infotable" class="a-r at-c roundy bgd-green bl-white" style="margin-left: 5px; margin-bottom: 5px; width: 30%;">
+
+<tbody><tr>
+<td>
+<table class="at-c roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>ST3215-HS Servo Motor</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><a href="https://www.waveshare.com/st3215-hs-servo-motor.htm" target="_blank" rel="nofollow noreferrer noopener"><img alt="ST3215-HS Servo Motor.jpg" src="/w/upload/thumb/b/ba/ST3215-HS_Servo_Motor.jpg/300px-ST3215-HS_Servo_Motor.jpg" decoding="async" loading="lazy" width="300" height="225" srcset="/w/upload/b/ba/ST3215-HS_Servo_Motor.jpg 1.5x" /></a><br /><br /><small>TTL Serial Bus Servo Interface</small>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name2}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name3}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name4}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name5}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="roundy" style="background: transparent;width:100%;">
+
+<tbody><tr>
+<td class="at-c textwhite"><b>{{{name6}}}</b>
+</td></tr>
+<tr>
+<td class="at-c bgwhite" style="margin:5px;"><br />
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="roundy" style="display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Primary Attribute
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundytl roundytr bgwhite b-green" style="border-width: 0 0 1px 0;"><b>Category:</b>
+</td></tr>
+<tr style="display:none;">
+<th colspan="3" width="90px" class="at-r bgwhite b-green" style="border-width: 0 0 1px 0;">{{{userDefinedInfo}}}:
+</th>
+<td colspan="3" class="at-l b-green bgwhite" style="border-width: 0 0 1px 0;">{{{userdefinedvalue}}}
+</td></tr>
+<tr style="display:none;">
+<td colspan="6" width="90px" class="at-c roundybl roundybr bgwhite"><b>Brand:</b> Waveshare
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td>
+<table class="a-r roundy" style="display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Website
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundytl roundytr bgwhite b-green" style="border-width: 0 0 1px 0;"><b>International:</b> <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/st3215-hs-servo-motor.htm">Website</a>
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-c roundybl roundybr bgwhite"><b>Chinese:</b> <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/st3215-hs-servo-motor.htm">官网</a>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="a-r roundy" style="background: transparent; border-collapse:collapse;width:100%;display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Onboard Interfaces
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-l roundy bgwhite b-green" style="border-width: 0 0 1px 0;">
+<table class="roundy bgwhite fulltable" style="text-align:center;">
+
+<tbody><tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr>
+<tr>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td>
+<td class="roundy bl-gray bw-1" style="width:25%;display:none;"><small></small>
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td></tr>
+<tr style="display:none;">
+<td>
+<table class="a-r roundy" style="background: transparent; border-collapse:collapse;width:100%;;display:none;">
+<tbody><tr>
+<td style="width:2%;">
+</td>
+<td style="width:3%;">
+</td>
+<th colspan="2" width="90%" class="at-c roundytop bgl-white">Related Products
+</th>
+<td style="width:3%;">
+</td>
+<td style="width:2%;">
+</td></tr>
+<tr>
+<td colspan="6" width="90px" class="at-l roundy bgwhite b-green" style="border-width: 0 0 1px 0;">
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Overview"><span class="tocnumber">1</span> <span class="toctext">Overview</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Introduction"><span class="tocnumber">1.1</span> <span class="toctext">Introduction</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Specification"><span class="tocnumber">1.2</span> <span class="toctext">Specification</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Features"><span class="tocnumber">1.3</span> <span class="toctext">Features</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Hardware_Usage"><span class="tocnumber">1.4</span> <span class="toctext">Hardware Usage</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Software_Usage"><span class="tocnumber">1.5</span> <span class="toctext">Software Usage</span></a>
+<ul>
+<li class="toclevel-3"><a href="#ST_Servo"><span class="tocnumber">1.5.1</span> <span class="toctext">ST Servo</span></a></li>
+<li class="toclevel-3 tocsection-7"><a href="#Compile_Arduino_IDE"><span class="tocnumber">1.5.2</span> <span class="toctext">Compile Arduino IDE</span></a>
+<ul>
+<li class="toclevel-4"><a href="#Install_Arduino_IDE"><span class="tocnumber">1.5.2.1</span> <span class="toctext">Install Arduino IDE</span></a></li>
+<li class="toclevel-4"><a href="#Download_the_Program_.26_Install_Dependency_Libraries"><span class="tocnumber">1.5.2.2</span> <span class="toctext">Download the Program &amp; Install Dependency Libraries</span></a></li>
+<li class="toclevel-4"><a href="#Upload_Demo"><span class="tocnumber">1.5.2.3</span> <span class="toctext">Upload Demo</span></a></li>
+</ul>
+</li>
+<li class="toclevel-3"><a href="#Product_Usage_Tutorial"><span class="tocnumber">1.5.3</span> <span class="toctext">Product Usage Tutorial</span></a>
+<ul>
+<li class="toclevel-4"><a href="#Secondary_Development_Tutorial"><span class="tocnumber">1.5.3.1</span> <span class="toctext">Secondary Development Tutorial</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-8"><a href="#Resource"><span class="tocnumber">2</span> <span class="toctext">Resource</span></a>
+<ul>
+<li class="toclevel-2 tocsection-9"><a href="#3D_Model"><span class="tocnumber">2.1</span> <span class="toctext">3D Model</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#2D_Drawing"><span class="tocnumber">2.2</span> <span class="toctext">2D Drawing</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Document"><span class="tocnumber">2.3</span> <span class="toctext">Document</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Demo"><span class="tocnumber">2.4</span> <span class="toctext">Demo</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Software"><span class="tocnumber">2.5</span> <span class="toctext">Software</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Open-source_Structure"><span class="tocnumber">2.6</span> <span class="toctext">Open-source Structure</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-15"><a href="#FAQ"><span class="tocnumber">3</span> <span class="toctext">FAQ</span></a></li>
+<li class="toclevel-1 tocsection-16"><a href="#Support"><span class="tocnumber">4</span> <span class="toctext">Support</span></a></li>
+</ul>
+</div>
+
+<h1><span class="mw-headline" id="Overview">Overview</span></h1>
+<h2><span class="mw-headline" id="Introduction">Introduction</span></h2>
+<p>This product is a high-torque programmable serial bus servo motor with a 360° high-precision magnetic encoder, enabling angle control within a 360° range, with a maximum speed of up to 106 RPM. It can be controlled programmatically to set any angle as the servo motor's middle position. It can also be switched to operate as a continuous rotation motor (speed closed-loop control) or stepper motor mode. The motor has a built-in acceleration and deceleration function, ensuring smoother motion.<br />
+</p><p>Each servo motor has two interfaces, allowing for multiple motors connected in series. Theoretically, it can simultaneously control 253 bus servo motors, and each one can provide information about its current angle, load, voltage, and mode. It is suitable for robotic projects that require closed-loop control, such as robotic arms, hexapod robots, humanoid robots, and wheeled robots.<br />
+</p><p>Additionally, we offer an open-source 12-degree-of-freedom robotic dog model specifically designed for this type of servo motor. You can download the model and engineering files of this open-source structure from the information section at the bottom.<br />
+</p>
+<h2><span class="mw-headline" id="Specification">Specification</span></h2>
+<ul><li>Input Voltage: 6-12.6V</li>
+<li>Mechanical Limited Angle: No Limit</li>
+<li>Rotating Angle: 360° (servo mode angle control)/motor mode continuous rotation</li>
+<li>Baudrate: 1Mbps</li>
+<li>Gear: high-precision metal gear</li>
+<li>Idling Speed: 0.094sec/60° (106RPM)@12V</li>
+<li>Position Sensor Resolution: 360°/4096</li>
+<li>ID Range: 0-253</li>
+<li>Feedback: Position, Load, Speed, Input Voltage</li>
+<li>Load Current: 240mAA</li>
+<li>Locked-rotor Current: 2.4A</li>
+<li>Dimension: 45.22mm x 35mm x 24.72mm</li></ul>
+<h2><span class="mw-headline" id="Features">Features</span></h2>
+<ul><li>High speed, with a maximum speed of up to 106 RPM.</li>
+<li>Support connecting in series, simultaneously controlling up to 253 servo motors (provided that there is sufficient power) and obtaining feedback information from each motor.</li>
+<li>360° magnetic encoder, allowing for a wider angle control range.</li>
+<li>High precision, with an angle control accuracy of 360°/4096.</li>
+<li>Any angle can be set as the motor's midpoint, facilitating assembly.</li>
+<li>Acceleration and deceleration function for smoother motion effects.</li>
+<li>Compact structural design for a more aesthetically pleasing product appearance.</li>
+<li>Wide voltage input range of 6-12.6V, capable of direct power supply from 2s or 3s lithium batteries.</li>
+<li>High torque, up to 20kg.cm@12V.</li>
+<li>Programmable work modes: Servo mode for angle control / Motor mode for continuous rotation.</li></ul>
+<h2><span class="mw-headline" id="Hardware_Usage">Hardware Usage</span></h2>
+<ul><li>You can use our <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/servo-driver-with-esp32.htm">Servo Driver</a> to control the bus servo.</li>
+<li>If you want to use the bus servo in your own project, you can refer to the following schematic diagram <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/d/d3/Bus_servo_control_circuit.pdf">Serial bus servo drive circuit schematic</a>.</li></ul>
+<h2><span class="mw-headline" id="Software_Usage">Software Usage</span></h2>
+<h3><span class="mw-headline" id="ST_Servo">ST Servo</span></h3>
+<p>Generally, we control the ST series servos by compiling and uploading the demo through the Arduino IDE. However, compiling through Arduino requires installing various dependency libraries before use. Therefore, we provide an ESP32 download tool. With this tool, users can download the demo to the driver board without needing to download other dependency libraries or the Arduino IDE software.
+</p>
+<ul><li>Click <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/Servo-Driver-with-ESP32/SERVO_DRIVER_WITH_ESP32_ST_FACTORY.zip">here</a> to download ESP32 Flash Download Tool. Once downloaded, extract the files and double-click on the "flash_download_tool_3.9.5.exe" program. After opening, two windows will appear. The UI interface of the download tool is the one you need to operate, while the other window serves as a terminal to display the working status of the download tool.</li>
+<li>In the "DOWNLOAD TOOL MODE" interface, select Chip Type as ESP32 and WorkMode as Factory. When using Factory to call the binary file, it will use a relative path, eliminating the need for users to manually input the binary file path. After making these selections, click OK.</li></ul>
+<p><a href="/wiki/File:ST3020_SERVO_esp.png" class="image"><img alt="ST3020 SERVO esp.png" src="/w/upload/e/e4/ST3020_SERVO_esp.png" decoding="async" loading="lazy" width="300" height="222" /></a>
+</p>
+<ul><li>In this software interface, keep the "LockSettings" option checked. On the right side, you can simultaneously upload demos to 8 driver boards. Next, connect the servo driver board to the computer using a USB cable. Click on "COM" and select the newly appeared COM port (in my case, it's COM3). BAUD is used to set the download speed, higher values result in faster speeds, with the ESP32 supporting speeds up to 921600.</li></ul>
+<p><a href="/wiki/File:ST3020_SERVO_esp2.png" class="image"><img alt="ST3020 SERVO esp2.png" src="/w/upload/5/57/ST3020_SERVO_esp2.png" decoding="async" loading="lazy" width="1000" height="556" /></a>
+</p>
+<ul><li>After selecting, click START to begin uploading the demo. Once the upload is complete, "IDLE" will change to "FINISH". After completing this process, you can disconnect the USB connection between the servo driver board and the computer. Then, connect the servos to the servo driver board, provide power to the driver board, and start controlling the ST series servos.</li></ul>
+<p><a href="/wiki/File:ST3020_SERVO_esp4.png" class="image"><img alt="ST3020 SERVO esp4.png" src="/w/upload/7/7a/ST3020_SERVO_esp4.png" decoding="async" loading="lazy" width="381" height="150" /></a><a href="/wiki/File:ST3020_SERVO_esp3.png" class="image"><img alt="ST3020 SERVO esp3.png" src="/w/upload/0/0f/ST3020_SERVO_esp3.png" decoding="async" loading="lazy" width="383" height="154" /></a>
+</p>
+<h3><span class="mw-headline" id="Compile_Arduino_IDE">Compile Arduino IDE</span></h3>
+<ul><li>We provide ST3215-HS servo motor demos for the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/servo-driver-with-esp32.htm">serial bus servo driver board</a>, you can control ST series servo motor by downloading this <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/d/d8/ST_Servo.zip">open-source demo (Arduino)</a> on the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/servo-driver-with-esp32.htm">serial bus servo driver board</a>, the following is the specific method:</li></ul>
+<h4><span class="mw-headline" id="Install_Arduino_IDE">Install Arduino IDE</span></h4>
+<ul><li>You can directly click this <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://downloads.arduino.cc/arduino-1.8.19-windows.exe">link</a> to download the Arduino IDE from <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.arduino.cc/">Arduino.cc</a>.</li></ul>
+<ol>
+<li>
+Download the latest Arduino IDE 2.1.0 package from <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.arduino.cc/">Arduino website</a>. The official IDE supports different operating systems, just download it according to your operating system. The one I downloaded here is for Windows. (If you have already installed it, just skip to the second step) The installation process is very simple, just keep clicking next step.
+<br />
+<a href="/wiki/File:Arduino_IDE_2.1.0.png" class="image"><img alt="Arduino IDE 2.1.0.png" src="/w/upload/b/bb/Arduino_IDE_2.1.0.png" decoding="async" loading="lazy" width="600" height="317" /></a><br />
+<font color="#FF0000"><b>Note: It will prompt you to install the driver during installation, you can click to install.</b></font> 
+</li>
+</ol>
+<ol>
+<li>
+Open Arduino IDE, click the File on the left corner and choose "Preferences".<br />
+<a href="/wiki/File:RoArm-M1_Manual01.png" class="image"><img alt="RoArm-M1 Manual01.png" src="/w/upload/a/a8/RoArm-M1_Manual01.png" decoding="async" loading="lazy" width="431" height="346" /></a>
+</li>
+<li>
+Add the following link in the additional development board manager URL, then click OK.<br />
+<pre>https://dl.espressif.com/dl/package_esp32_index.json</pre>
+<p><a href="/wiki/File:RoArm-M1_Manual02.png" class="image"><img alt="RoArm-M1 Manual02.png" src="/w/upload/thumb/f/fd/RoArm-M1_Manual02.png/600px-RoArm-M1_Manual02.png" decoding="async" loading="lazy" width="600" height="405" srcset="/w/upload/f/fd/RoArm-M1_Manual02.png 1.5x" /></a><br />
+<font color="#FF0000"><b> Note: If you need to add more than one development board URL, it is not necessary to delete the URL of the ESP32 development board support, you can directly add the other URL to another line, the default display is comma separated URL. </b></font>For example, if you need to add the URL of the ESP8266 development board, add it directly to another line, it will be displayed as follows:
+</p>
+<pre>https://dl.espressif.com/dl/package_esp32_index.json，http://arduino.esp8266.com/stable/package_esp8266com_index.json
+</pre>
+<p><a href="/wiki/File:RoArm-M1_Manual03.png" class="image"><img alt="RoArm-M1 Manual03.png" src="/w/upload/thumb/e/e3/RoArm-M1_Manual03.png/600px-RoArm-M1_Manual03.png" decoding="async" loading="lazy" width="600" height="401" srcset="/w/upload/e/e3/RoArm-M1_Manual03.png 1.5x" /></a><br /><a href="/wiki/File:RoArm-M1_Manual04.png" class="image"><img alt="RoArm-M1 Manual04.png" src="/w/upload/thumb/3/37/RoArm-M1_Manual04.png/600px-RoArm-M1_Manual04.png" decoding="async" loading="lazy" width="600" height="403" srcset="/w/upload/3/37/RoArm-M1_Manual04.png 1.5x" /></a><br />
+</p>
+</li>
+<li>
+Download the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/7/70/Packages.rar">package</a>, and copy the unzipped packages files to the following path:<br />
+<pre>C:\Users\username\AppData\Local\Arduino15</pre>
+<p>The "username" here would vary according to your computer's username, copy the unzipped packages file to the Arduino15 folder.<br />
+<a href="/wiki/File:L76K_GPS_Module_ESP32204.jpg" class="image"><img alt="L76K GPS Module ESP32204.jpg" src="/w/upload/e/e4/L76K_GPS_Module_ESP32204.jpg" decoding="async" loading="lazy" width="600" height="244" /></a>
+</p>
+</li>
+</ol>
+<h4><span id="Download_the_Program_&amp;_Install_Dependency_Libraries"></span><span class="mw-headline" id="Download_the_Program_.26_Install_Dependency_Libraries">Download the Program &amp; Install Dependency Libraries</span></h4>
+<ul><li>Please install the following libraries through Manage Libraries:
+<ul><li>Adafruit SSD1306</li>
+<li>Adafruit NeoPixel</li></ul></li>
+<li>Click Tools &gt; Manage Libraries to open the library manager.</li></ul>
+<p><a href="/wiki/File:QQ_screenshot_20211130115318.png" class="image"><img alt="QQ screenshot 20211130115318.png" src="/w/upload/thumb/c/c1/QQ_screenshot_20211130115318.png/500px-QQ_screenshot_20211130115318.png" decoding="async" loading="lazy" width="500" height="350" srcset="/w/upload/c/c1/QQ_screenshot_20211130115318.png 1.5x" /></a>
+</p>
+<ul><li>Enter the libraries that need to be installed through the library manager in the search box, and install:
+<ul><li>Adafruit SSD1306</li>
+<li>Adafruit NeoPixel</li></ul></li>
+<li>Click "Update", and if there is no "Update", please click "Install" for the newest version.</li></ul>
+<p><a href="/wiki/File:QQ_screenshot_20211130135130.png" class="image"><img alt="QQ screenshot 20211130135130.png" src="/w/upload/thumb/f/fa/QQ_screenshot_20211130135130.png/500px-QQ_screenshot_20211130135130.png" decoding="async" loading="lazy" width="500" height="279" srcset="/w/upload/thumb/f/fa/QQ_screenshot_20211130135130.png/750px-QQ_screenshot_20211130135130.png 1.5x, /w/upload/f/fa/QQ_screenshot_20211130135130.png 2x" /></a>
+<a href="/wiki/File:QQ_screenshot_20211130135223.png" class="image"><img alt="QQ screenshot 20211130135223.png" src="/w/upload/thumb/1/15/QQ_screenshot_20211130135223.png/500px-QQ_screenshot_20211130135223.png" decoding="async" loading="lazy" width="500" height="289" srcset="/w/upload/thumb/1/15/QQ_screenshot_20211130135223.png/750px-QQ_screenshot_20211130135223.png 1.5x, /w/upload/1/15/QQ_screenshot_20211130135223.png 2x" /></a>
+</p>
+<ul><li>Download the bus servo library and the Arduino program for the servo driver board:</li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/ST3215_Servo/ST_Servo.zip">ServoDriverST Open Source Program (Arduino)</a></li>
+<li>After downloading, unzip it, and you can get two file folders:
+<ul><li>"ServoDriverST": control ST series servo demo</li>
+<li>"SCServo": control servo library</li></ul></li>
+<li>Copy the SCServo folder to \Documents\Arduino\libraries after decompression, and install them for controlling the servo.</li></ul>
+<h4><span class="mw-headline" id="Upload_Demo">Upload Demo</span></h4>
+<p>1. Double-click on ServoDriverST.ino:<br />
+<a href="/wiki/File:Upload_Servo_demo01.png" class="image"><img alt="Upload Servo demo01.png" src="/w/upload/b/bc/Upload_Servo_demo01.png" decoding="async" loading="lazy" width="476" height="255" /></a><br />
+2. Click on "Tools" -&gt; "Port", please remember the COM port on your PC, and do not click on this COM port (COM1 is the port on my PC, different computers show different COMs). <br />
+<a href="/wiki/File:Upload_Servo_demo02.png" class="image"><img alt="Upload Servo demo02.png" src="/w/upload/7/7f/Upload_Servo_demo02.png" decoding="async" loading="lazy" width="600" height="406" /></a><br />
+3. Connect the serial bus servo with the PC with a USB cable, click on "Tools" -&gt; "Port", and then click on the new COM port (here is COM10):<br />
+<a href="/wiki/File:Upload_Servo_demo03.png" class="image"><img alt="Upload Servo demo03.png" src="/w/upload/2/22/Upload_Servo_demo03.png" decoding="async" loading="lazy" width="600" height="430" /></a><br />
+4. In Arduino IDE, click on "Tools" -&gt; "Board:'ESP32 Dev Module" -&gt; "esp32" -&gt; "ESP32 Dev Module".<br />
+<a href="/wiki/File:Upload_Servo_demo04.png" class="image"><img alt="Upload Servo demo04.png" src="/w/upload/5/54/Upload_Servo_demo04.png" decoding="async" loading="lazy" width="800" height="331" /></a><br />
+5. Click on "Tools", and the other settings as shown below: (it is recommended to set "Huge APP" for "Partition Scheme", and "PSARM" must be enabled).<br />
+<a href="/wiki/File:Upload_Servo_demo05.png" class="image"><img alt="Upload Servo demo05.png" src="/w/upload/3/32/Upload_Servo_demo05.png" decoding="async" loading="lazy" width="476" height="205" /></a><br />
+6. After setting, click to upload, and the demo will be uploaded to the device.<br />
+<a href="/wiki/File:Upload_Servo_demo06.png" class="image"><img alt="Upload Servo demo06.png" src="/w/upload/0/09/Upload_Servo_demo06.png" decoding="async" loading="lazy" width="540" height="274" /></a><br />
+After uploading, "Leaving... Hard resetting via RTS pin..." indicates the successful uploading.
+</p>
+<h3><span class="mw-headline" id="Product_Usage_Tutorial">Product Usage Tutorial</span></h3>
+<ul><li>The following tutorial uses <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.waveshare.com/servo-driver-with-esp32.htm">servo driver</a> by default to explain how to use the servo, if you need to use it in your own project, you can refer to the sample program and the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/d/d3/Bus_servo_control_circuit.pdf">bus servo drive circuit schematic</a> for secondary development.</li>
+<li>The factory default ID of the servo is 1. Among the servos connected to the same servo drive board, the same ID can only correspond to one servo, and there cannot be more than one servo with the same ID in the one control circuit. When you set the ID for the servo, try to ensure that only one servo whose ID is to be changed is connected to the driver board. After the ID is changed, it will be permanently saved in the servo and will not be lost even if the power is off.</li>
+<li>First of all, you need to set an independent ID for each servo. When setting an ID for one servo, the driver board should not be connected to other servos.</li>
+<li>If you use the ST3020 servo, after connecting it to the driver board, you need to provide 6-12.6V (12V is recommended) via the DC port (5.5*2.1mm) on the board, and the port will directly power the servo. If you use a large number of servos, you need to provide enough currents for the port.</li>
+<li>After the driver board is powered on, a WiFi hotspot will be created by default. The default hotspot name is ESP32_DEV, and its password is 12345678. Please connect to this hotspot with your phone.</li>
+<li>After connecting to the hotspot issued by the servo driver board, it is recommended to use Google Chrome to access the address 192.168.4.1. Noted that the phone will fail to verify the server with ping after connecting the WiFi, so it may automatically switch to the other known WiFi. In this case, you should connect ESP32_DEV again, and the phone will not connect to other WiFi automatically after the reconnection is successful.</li>
+<li>The driver board will automatically scan the servo ID (0-20) when it is powered on (in order to save the boot time). If your servo ID is more than 20, you must change the MAX_ID value in ServoDriverST.ino and upload it to the driver board again.</li></ul>
+<p><a href="/wiki/File:ST3215-Servo-details-023.jpg" class="image"><img alt="ST3215-Servo-details-023.jpg" src="/w/upload/thumb/a/aa/ST3215-Servo-details-023.jpg/600px-ST3215-Servo-details-023.jpg" decoding="async" loading="lazy" width="600" height="588" srcset="/w/upload/thumb/a/aa/ST3215-Servo-details-023.jpg/900px-ST3215-Servo-details-023.jpg 1.5x, /w/upload/a/aa/ST3215-Servo-details-023.jpg 2x" /></a>
+</p>
+<ul><li>If the servo is connected after the driver board is powered on, you need to click <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Start Searching</span>on the mobile browser page to scan again.</li>
+<li><span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">Active ID</span>is the currently selected servo ID number, <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set</span>is the new ID number to be set, adjust the value of <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set</span>through <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set+</span>and<span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set-</span>, and press the <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Set New ID</span> button to set the servo ID <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">Active ID</span> as  <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set</span>.</li>
+<li>When the IDs of all servos are set, you can connect them all. If you do not restart the device, you need to click<span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Start Searching</span>to scan all servos.</li>
+<li><span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">ID：</span> shows all ID numbers of servos currently connected to the servo driver board.</li>
+<li><span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">Active ID</span> The currently selected servo ID number, and the subsequent operations are all controlling this<span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">Active ID</span> servo.</li>
+<li>You can select the <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">Active ID</span> servo via the <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set+</span> and <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">ID to Set-</span> buttons.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Middle</span>key, you can turn the servo to the middle position, the position range of the servo is 0-4095, and the middle position is 2047.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Stop</span>key, the default program will not let the servo move all the time. If the servo cannot be stopped after the secondary development, you can press the <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Stop</span> key to hault the servo movement.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Release</span>key, press it and the servo will close torque lock (Torque Off), then you can turn the servo by hand.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Torque</span>key, after pressing the servo, the servo will turn on the torque lock (Torque On), at this time, the servo will maintain the specified position with force.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Position+</span>key, after pressing the servo, the servo will start to rotate clockwise. When the servo is in the servo mode, it will not continue to rotate after turning to the 4095 position.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Position-</span>key, after pressing the servo, the servo will start to rotate counterclockwise. When the servo is in the servo mode, it will not continue to rotate after turning to the 0 position.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Speed+</span> and <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Speed-</span> are used to set the speed of the servo. The maximum setting for ST series servos is about 3073. The speed is the number of steps per second, 50 steps/sec≈0.732RPM.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Set Middle Position</span>key, no matter what position the current servo is in, when this key is pressed, the servo will set the current position to the middle position (2047).</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Set Servo Mode</span>key, set the servo to servo mode, 360° absolute angle control can be performed in the servo mode, the setting will be permanently saved and will not be lost even if the power is turned off.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Set Motor Mode</span>key, set the servo to stepper motor mode, the servo can rotate continuously 30,000 steps. If you press it continuously, the motor will keep rotating. This mode can control the relative angle within ±7 circles and the number of circles will not be saved when power is off, but the stepper motor mode settings will be permanently saved even if power is off.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Start Serial Forwarding</span>button, set the servo driver board to serial forwarding mode, you can directly control the servo and get the feedback of the servo with the type C interface on the board. This function is used to debug the servo.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Normal</span>key, set the servo driver board to normal mode, in this mode, it will not send or receive any information via ESP-NOW.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Leader</span>key, set the servo driver board as the host, in this mode, the driver board continuously sends the ID, position, and speed of the current <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">Active ID</span> servo to the driver board of the controlled slave through the ESP-NOW protocol. After the servo driver board is turned on, the <span style="background:black;color:#ffffff;margin: 2p;padding: 1px 5px;">MAC:</span>on the first line of the screen is the MAC address of this development board, which is unique, such as MAC: 08 3A F2 93 5F A8. The premise of ESP-NOW communication is to get the MAC address of the slave, please write down the address, and fill it in the broadcastAddress[] = {0x08, 0x3A, 0xF2, 0x93, 0x5F, 0xA8} of ServoDriverST.ino, then upload it to the driver of the host and the function is enabled.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">Follower</span>key, set the servo drive board as the slave, after changing the MAC address of the slave in the program of the host, it can act under the remote control of the host.</li>
+<li><span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">RainbowON</span>and <span style="background:#4247b7;color:#ffffff;margin: 2p;padding: 1px 5px;">RainbowOFF</span>keys are used to turn on and off the rainbow effect of RGB lights.</li></ul>
+<h4><span class="mw-headline" id="Secondary_Development_Tutorial">Secondary Development Tutorial</span></h4>
+<ul><li>Servo Initialization</li></ul>
+<p>Each demo that controls the servo needs to initialize the servo, and the initialization is done before it can be used.
+</p>
+<pre class="code2highlight lang-cpp">#include &lt;SCServo.h&gt;
+SMS_STS st;
+void setup(){
+	Serial1.begin(1000000);  //Serial port initialization, and if using devices like ESP32, custom serial ports can also be selected.
+	// Serial1.begin(1000000, SERIAL_8N1, RX, TX);  // Custom serial ports
+	st.pSerial = &amp;Serial1;
+	while(!Serial1) {}
+}</pre>
+<ul><li>Change servo ID</li></ul>
+<p>Among the servos connected in series, each ID should only correspond to one servo. Otherwise, the servo feedback information cannot be obtained properly.<br />
+When changing the servo ID, it is advisable to ensure that the driver board is only connected to one servo. The ID will be permanently stored in the servo.
+</p>
+<pre class="code2highlight lang-cpp">#include &lt;SCServo.h&gt;
+SMS_STS st;
+int ID_ChangeFrom = 1;   // The original ID of the servo whose ID is to be changed is factory defaulted to 1.
+int ID_Changeto      = 2;   // New ID
+void setup(){
+  Serial1.begin(1000000);
+  st.pSerial = &amp;Serial1;
+  while(!Serial1) {}
+
+  st.unLockEprom(ID_ChangeFrom); //Unlock EPROM-SAFE
+  st.writeByte(ID_ChangeFrom, SMS_STS_ID, ID_Changeto);//Change ID
+  st.LockEprom(ID_Changeto); // Lock EPROM-SAFE
+}
+
+void loop(){
+}</pre>
+<ul><li>Ping</li></ul>
+<p>Used to test whether a particular servo is properly connected.
+</p>
+<pre class="code2highlight lang-cpp">#include &lt;SCServo.h&gt;
+SMS_STS st;
+int TEST_ID = 3;  // Servo ID to be tested
+void setup()
+{
+  Serial.begin(115200);
+  Serial1.begin(1000000, SERIAL_8N1, RX, TX); // Custom serial ports
+  st.pSerial = &amp;Serial1;
+  while(!Serial1) {}
+}
+
+void loop()
+{
+  int ID = st.Ping(TEST_ID);  //If you ping the servo with that ID and receive no response, it will return -1.
+  if(ID!=-1){
+    Serial.print(&quot;Servo ID:&quot;);
+    Serial.println(ID, DEC);
+    delay(100);
+  }else{
+    Serial.println(&quot;Ping servo ID error!&quot;);
+    delay(2000);
+  }
+}</pre>
+<ul><li>Write position</li></ul>
+<p>Can be used to control individual servo rotation.
+</p>
+<pre class="code2highlight lang-cpp">#include &lt;SCServo.h&gt;
+SMS_STS st;
+void setup()
+{
+  Serial1.begin(1000000); 
+  st.pSerial = &amp;Serial1;
+  while(!Serial1) {}
+}
+
+void loop()
+{
+  st.WritePos(1, 1000, 1500, 50); //To control the servo with ID 1, rotate it to position 1000 at a speed of 1500, with a start-stop acceleration of 50.
+  delay(754);//[(P1-P0)/V]*1000+100
+
+  st.WritePos(1, 20, 1500, 50); // To control the servo with ID 1, rotate it to position 20 at a speed of 1500, with a start-stop acceleration of 50.
+  delay(754);//[(P1-P0)/V]*1000+100
+}</pre>
+<ul><li>Synchronous writing</li></ul>
+<p>Can be used to control multiple servos at the same time (rotating to different positions and at different speeds).
+</p>
+<pre class="code2highlight lang-cpp">#include &lt;SCServo.h&gt;
+SMS_STS st;
+
+// the uart used to control servos.
+// GPIO 18 - S_RXD, GPIO 19 - S_TXD, as default.
+#define S_RXD 18    //Customize the IO of the serial port, if you don't use the custom serial port below Serial1.begin(1000000, SERIAL_8N1, S_RXD, S_TXD); you need to change to Serial1.begin(1000000);.
+#define S_TXD 19
+
+byte ID[2];
+s16 Position[2];
+u16 Speed[2];
+byte ACC[2];
+
+void setup()
+{
+  Serial1.begin(1000000, SERIAL_8N1, S_RXD, S_TXD);
+  st.pSerial = &amp;Serial1;
+  delay(1000);
+  ID[0] = 1;   // Save the servo ID to be controlled to ID[].
+  ID[1] = 2;   //Save the servo ID to be controlled to ID[].
+  Speed[0] = 3400;  // Set the servo speed, Speed[0] corresponds to the servo with ID[0] above.
+  Speed[1] = 3400;  // Set the servo speed, Speed[1] corresponds to the servo with ID[1] above.
+  ACC[0] = 50;   // Set the start/stop acceleration, the lower the value the lower the acceleration, and the maximum can be set to 150.
+  ACC[1] = 50;
+}
+
+void loop()
+{
+  Position[0] = 3000;  // Set the target position of the servo with ID[0] (in this case ID 1) in the range 0-4095
+  Position[1] = 3000;  // Set the target position of the servo with ID[1] (here with ID 2) in the range 0-4095
+  st.SyncWritePosEx(ID, 2, Position, Speed, ACC);//servo(ID1/ID2) speed=3400，acc=50，move to position=3000.
+  delay(2000);
+
+  Position[0] = 100;
+  Position[1] = 100;
+  st.SyncWritePosEx(ID, 2, Position, Speed, ACC);//servo(ID1/ID2) speed=3400，acc=50，move to position=100.
+  delay(2000);
+}</pre>
+<ul><li>Get servo feedback</li></ul>
+<pre class="code2highlight lang-cpp">#define S_RXD 18
+#define S_TXD 19
+#include &lt;SCServo.h&gt;
+
+SMS_STS sms_sts;
+
+void setup()
+{
+  Serial1.begin(1000000, SERIAL_8N1, S_RXD, S_TXD);
+  Serial.begin(115200);
+  sms_sts.pSerial = &amp;Serial1;
+  delay(1000);
+}
+
+void loop()
+{
+  int Pos;
+  int Speed;
+  int Load;
+  int Voltage;
+  int Temper;
+  int Move;
+  int Current;
+  if(sms_sts.FeedBack(1)!=-1){
+    Pos = sms_sts.ReadPos(-1);
+    Speed = sms_sts.ReadSpeed(-1);
+    Load = sms_sts.ReadLoad(-1);
+    Voltage = sms_sts.ReadVoltage(-1);
+    Temper = sms_sts.ReadTemper(-1);
+    Move = sms_sts.ReadMove(-1);
+    Current = sms_sts.ReadCurrent(-1);
+    Serial.print(&quot;Position:&quot;);
+    Serial.println(Pos);
+    Serial.print(&quot;Speed:&quot;);
+    Serial.println(Speed);
+    Serial.print(&quot;Load:&quot;);
+    Serial.println(Load);
+    Serial.print(&quot;Voltage:&quot;);
+    Serial.println(Voltage);
+    Serial.print(&quot;Temper:&quot;);
+    Serial.println(Temper);
+    Serial.print(&quot;Move:&quot;);
+    Serial.println(Move);
+    Serial.print(&quot;Current:&quot;);
+    Serial.println(Current);
+    delay(10);
+  }else{
+    Serial.println(&quot;FeedBack err&quot;);
+    delay(500);
+  }
+  
+  Pos = sms_sts.ReadPos(1);  // Get position feedback
+  if(Pos!=-1){
+    Serial.print(&quot;Servo position:&quot;);
+    Serial.println(Pos, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read position err&quot;);
+    delay(500);
+  }
+  
+  Voltage = sms_sts.ReadVoltage(1);   //Get voltage feedback
+  if(Voltage!=-1){
+	Serial.print(&quot;Servo Voltage:&quot;);
+    Serial.println(Voltage, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read Voltage err&quot;);
+    delay(500);
+  }
+  
+  Temper = sms_sts.ReadTemper(1);   // Get temperature feedback
+  if(Temper!=-1){
+    Serial.print(&quot;Servo temperature:&quot;);
+    Serial.println(Temper, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read temperature err&quot;);
+    delay(500);    
+  }
+
+  Speed = sms_sts.ReadSpeed(1);   // Get speed feedback
+  if(Speed!=-1){
+    Serial.print(&quot;Servo Speed:&quot;);
+    Serial.println(Speed, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read Speed err&quot;);
+    delay(500);    
+  }
+  
+  Load = sms_sts.ReadLoad(1);   // Get load feedback
+  if(Load!=-1){
+    Serial.print(&quot;Servo Load:&quot;);
+    Serial.println(Load, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read Load err&quot;);
+    delay(500);    
+  }
+  
+  Current = sms_sts.ReadCurrent(1);   // Get current feedback
+  if(Current!=-1){
+    Serial.print(&quot;Servo Current:&quot;);
+    Serial.println(Current, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read Current err&quot;);
+    delay(500);    
+  }
+
+  Move = sms_sts.ReadMove(1);   // Getting movement feedback
+  if(Move!=-1){
+    Serial.print(&quot;Servo Move:&quot;);
+    Serial.println(Move, DEC);
+    delay(10);
+  }else{
+    Serial.println(&quot;read Move err&quot;);
+    delay(500);    
+  }
+  Serial.println();
+}</pre>
+<h1><span class="mw-headline" id="Resource">Resource</span></h1>
+<h2><span class="mw-headline" id="3D_Model">3D Model</span></h2>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/5/59/ST3215-3D.zip">ST3215-HS Servo Motor STEP Model</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/6/61/St3020_servo.rar">ST3020 Servo STEP Model</a></li></ul>
+<h2><span class="mw-headline" id="2D_Drawing">2D Drawing</span></h2>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/0/08/ST3215-2D.zip">DXF&amp;PDF Drawing</a></li></ul>
+<h2><span class="mw-headline" id="Document">Document</span></h2>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/d/d4/Servo_Driver_with_ESP32_User_Manual.pdf">Serial Bus Servo Driver User Manual</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/d/d3/Bus_servo_control_circuit.pdf">Serial Bus Servo Driver Circuit Schematic</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/common/Smart%20%20Bus%20Servo%20Communication%20Protocol%20Manua.zip">Bus Servo Communication Protocol</a></li></ul>
+<h2><span class="mw-headline" id="Demo">Demo</span></h2>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/wiki/ST3215_Servo/ST_Servo.zip">ServoDriverST open-source demo (Arduino)</a></li></ul>
+<h2><span class="mw-headline" id="Software">Software</span></h2>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://www.arduino.cc/en/software">Arduino IDE</a></li></ul>
+<h2><span class="mw-headline" id="Open-source_Structure">Open-source Structure</span></h2>
+<p><a href="/wiki/File:ST_Robot_dog.png" class="image"><img alt="ST Robot dog.png" src="/w/upload/0/04/ST_Robot_dog.png" decoding="async" loading="lazy" width="600" height="303" /></a><br />
+</p>
+<ul><li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/b/b5/ROBOTIC_DOG_-STEP.zip">12DOF Robotic Dog STEP Model</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/1/1d/ROBOTIC_DOG_-FUSION360.zip">12DOF Robotic Dog Fusion 360 Project</a></li>
+<li><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/1/1a/ROBOTIC-DOG-Creo5.0.rar">12DOF Robotic Dog Creo5.0 Project</a></li></ul>
+<p><br />
+</p>
+<h1><span class="mw-headline" id="FAQ">FAQ</span></h1>
+<div class="panel-group">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h4 class="panel-title">
+							<a data-toggle="collapse" data-parent="#accordion" href="#accordion1">
+								Question:  Could you please provide a complete registration list for the ST3215 series servers?
+
+							</a>
+						</h4>
+					</div>
+					<div id="accordion1" class="panel-collapse collapse in">
+						<div class="panel-body">
+<div>&#160;<b>Answer:</b></div>
+<div>
+<p>You can check the <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://files.waveshare.com/upload/2/27/ST3215%20memory%20register%20map-EN.xls">ST3215 series servo memory table</a>.
+</p>
+</div>
+<div style="display:none;"></div>
+<div style="display:none;"></div>
+<p><font color="red" style="display:none;"></font>
+</p>
+						</div>
+					</div>
+				</div>
+</div>
+<p><br />
+</p>
+<div class="panel-group">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h4 class="panel-title">
+							<a data-toggle="collapse" data-parent="#accordion" href="#accordion2">
+								Question:  When using the ping.py demo, why does connecting two servos simultaneously result in incorrect status packets?
+							</a>
+						</h4>
+					</div>
+					<div id="accordion2" class="panel-collapse collapse in">
+						<div class="panel-body">
+<div>&#160;<b>Answer:</b></div>
+<div>
+<p>Because servos leave the factory with a default ID of 1. The bus does not allow servos with the same ID, as this causes ID conflicts. You need to assign a different ID to the other servo according to the servo protocol and memory table address. Remember to unlock the EPROM area before modifying parameters in the memory table; otherwise, changes will not be saved after power loss.
+</p>
+</div>
+<div style="display:none;"></div>
+<div style="display:none;"></div>
+<p><font color="red" style="display:none;"></font>
+</p>
+						</div>
+					</div>
+				</div>
+</div>
+<p><br />
+</p>
+<div class="panel-group">
+				<div class="panel panel-default">
+					<div class="panel-heading">
+						<h4 class="panel-title">
+							<a data-toggle="collapse" data-parent="#accordion" href="#accordion3">
+								Question:  Can the screws that are too long for mounting other structures on the servo come into contact with the servo body?
+							</a>
+						</h4>
+					</div>
+					<div id="accordion3" class="panel-collapse collapse in">
+						<div class="panel-body">
+<div>&#160;<b>Answer:</b></div>
+<div>
+<p>No, they cannot. If screws make contact with the servo body during tightening, it creates significant resistance. This leads to a sharp increase in the servo's current, which can ultimately cause the servo to burn out.
+</p>
+</div>
+<div style="display:none;"></div>
+<div style="display:none;"></div>
+<p><font color="red" style="display:none;"></font>
+</p>
+						</div>
+					</div>
+				</div>
+</div>
+<p><br />
+</p>
+<h1><span class="mw-headline" id="Support">Support</span></h1>
+<p><br />
+<br />
+</p>
+<div style="background:linear-gradient(to bottom right,#91C942,#7DB036); border-radius:15px; width:100%;min-width:750px;">
+<div style="display:flex;flex-direction: row;align-items: flex-start;">
+<div style="flex:l; font-size:15px; width:70%; margin-top:20px; margin-bottom:20px; margin-right:40px;padding-left:40px;">
+<p style="font-size:20px; font-weight:bold;">
+Technical Support
+</p>
+<p>
+If you need technical support or have any feedback/review, please click the <b>Submit Now</b> button to submit a ticket, Our support team will check and reply to you within 1 to 2 working days. Please be patient as we make every effort to help you to resolve the issue. 
+<br /> 
+Working Time: 9 AM - 6 PM GMT+8 (Monday to Friday)
+</p>
+</div>
+<div style="margin-top:94px;">
+<div id="service" style="display:flex; flex:r; background-color:#393939; color:white; text-align:center; font-size:20px; border-radius:20px;">
+<p><a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://service.waveshare.com/">Submit Now</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 
+NewPP limit report
+Cached time: 20260927065422
+Cache expiry: 0
+Dynamic content: true
+Complications: []
+CPU time usage: 0.226 seconds
+Real time usage: 0.342 seconds
+Preprocessor visited node count: 629/1000000
+Post‐expand include size: 23955/2097152 bytes
+Template argument size: 2182/2097152 bytes
+Highest expansion depth: 8/40
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 9536/5000000 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  156.538      1 -total
+ 21.71%   33.982      1 Template:Infobox_item
+ 13.01%   20.373      3 Template:FAQ
+ 10.24%   16.022      1 Template:Download_the_program_and_install_the_dependency_library
+ 10.08%   15.781      1 Template:Install_Arduino_IDE
+  9.73%   15.224      1 Template:Servicebox1
+  8.95%   14.007      1 Template:Secondary_development_tutorial_ST3205
+  8.88%   13.895      1 Template:Amazon_nolink
+  8.67%   13.571      1 Template:STSERVO_ESP_DOWNLOAD
+  8.37%   13.108      1 Template:How_to_use_the_ST3020
+-->
+</div></div>								<div class="printfooter">
+				Retrieved from "<a dir="ltr" href="https://www.waveshare.com/w/index.php?title=ST3215-HS_Servo_Motor&amp;oldid=111165">https://www.waveshare.com/w/index.php?title=ST3215-HS_Servo_Motor&amp;oldid=111165</a>"				</div>
+												<div id="catlinks" class="catlinks catlinks-allhidden" data-mw="interface"></div>												<div class="visualClear"></div>
+							</div>
+			<!-- /bodyContent -->
+		</div>
+						</div>
+				</div>
+			</div>
+			<!-- /content -->
+
+			<!-- sidebar-left -->
+			<div class="sidebar-wrapper sidebar-left-wrapper">
+				<div class="sidebar-container container">
+					<div class="row">
+						<div id="sidebar-left" class="col-md-2 col-md-offset-0">
+							<div id="tweekiTOC"></div>						</div>
+					</div>
+				</div>
+			</div>
+			<!-- /sidebar-left -->
+					<!-- footer -->
+			<div id="footer" role="contentinfo" class="footer container footer-sticky bg-light">
+			<ul id="footer-custom"><li class="dropup"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=ST3215-HS+Servo+Motor" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Login / Create Account</a></li></ul><div style="clear:both"></div>			</div>
+			<!-- /footer -->
+		
+<script>
+var fbtFancyBoxOptions = {};
+</script>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.226","walltime":"0.342","ppvisitednodes":{"value":629,"limit":1000000},"postexpandincludesize":{"value":23955,"limit":2097152},"templateargumentsize":{"value":2182,"limit":2097152},"expansiondepth":{"value":8,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":9536,"limit":5000000},"timingprofile":["100.00%  156.538      1 -total"," 21.71%   33.982      1 Template:Infobox_item"," 13.01%   20.373      3 Template:FAQ"," 10.24%   16.022      1 Template:Download_the_program_and_install_the_dependency_library"," 10.08%   15.781      1 Template:Install_Arduino_IDE","  9.73%   15.224      1 Template:Servicebox1","  8.95%   14.007      1 Template:Secondary_development_tutorial_ST3205","  8.88%   13.895      1 Template:Amazon_nolink","  8.67%   13.571      1 Template:STSERVO_ESP_DOWNLOAD","  8.37%   13.108      1 Template:How_to_use_the_ST3020"]},"cachereport":{"timestamp":"20260927065422","ttl":0,"transientcontent":true}}});mw.config.set({"wgBackendResponseTime":782});});</script>	<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a41898b13d37a7b2',t:'MTc5MDQ5MjA2MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

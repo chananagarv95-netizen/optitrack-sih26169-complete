@@ -1,0 +1,55 @@
+{
+ "utc": "2026-10-04T12:42:53Z",
+ "label": "MEASURED: CAL written + SAVED to NVS. Pan -side camera-verified to -20 (save_centre.json); pan +side to +8 by camera (dot left the frame at +12, not a stall) and to +49 by earlier session pulses 1310-1810; tilt camera-verified +/-12. Pan neutral 1800 (firmware max) vs operator centre 1810 (1 deg).",
+ "save_reply": {
+  "v": 1,
+  "sid": 368964073,
+  "seq": 6,
+  "ok": true,
+  "cmd": "SAVE",
+  "error": "",
+  "state": "DISABLED",
+  "reason": "DISABLE",
+  "commanded_cd": [
+   0,
+   0
+  ],
+  "target_cd": [
+   0,
+   0
+  ],
+  "pulse_us": [
+   0,
+   0
+  ],
+  "pwm": false,
+  "feedback": false,
+  "test_axis": -1,
+  "lease_ms": 0
+ },
+ "status": {
+  "state": "STOPPED",
+  "config_source": "VOLATILE",
+  "config_revision": 2,
+  "cal_pan": [
+   1800,
+   1000,
+   -2000,
+   2000,
+   3000,
+   -1
+  ],
+  "cal_tilt": [
+   1568,
+   1000,
+   -1200,
+   1200,
+   3000,
+   1
+  ],
+  "pulse_us": [
+   1800,
+   1568
+  ]
+ }
+}

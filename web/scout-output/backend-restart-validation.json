@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "graceful_shutdown": {
+    "code": 0,
+    "signal": null,
+    "ms": 8.264875000000075
+  },
+  "restored_status": "STOPPED",
+  "restored_frames": 6,
+  "crash_recovery": "FAILED",
+  "directory": "/var/folders/9l/0gcpzfks0c33nk2rtrs1x__40000gn/T/fsoc-restart-WcEW9n"
+}

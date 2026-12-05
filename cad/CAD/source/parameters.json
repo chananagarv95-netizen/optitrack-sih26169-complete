@@ -1,0 +1,113 @@
+{
+  "revision": "D2-FINAL-CLAUDE-REV-B",
+  "release": "REV-B reconciliation of D2-FINAL-CLAUDE-R1 against the independent audit (D01-D17) and the clamp photographs. Same Design 2 architecture; interface values that are not MEASURED are parameters verified by the fit coupons.",
+  "units": "mm, g",
+  "evidence_labels": "MEASURED = user measured the physical part; PUBLISHED = manufacturer/retailer data; ESTIMATED = engineering estimate; UNKNOWN = not known, design made tolerant of it; PHOTO-ESTIMATED = scaled from the user clamp photographs (hole \u00d84 used as the scale), +/- a few mm",
+  "pan_axis_x": 0.0,
+  "tilt_axis_z": 167.0,
+  "phone_model": "Realme P3 5G (maximum-size reference phone)",
+  "phone_width": 75.65,
+  "phone_height": 163.15,
+  "phone_thickness": 7.97,
+  "phone_mass_g": 194.0,
+  "phone_dims_status": "PUBLISHED (approximate)",
+  "phone_camera_position": "UNKNOWN - field calibration parameter; design keeps the whole upper back of the phone clear",
+  "clamp_body_width_MEASURED": 38.0,
+  "clamp_hole_diameter_MEASURED": 4.0,
+  "clamp_hole_edge_to_plastic_edge_MEASURED": 0.75,
+  "clamp_hole_to_phone_centre_MEASURED": 60.0,
+  "clamp_boss_protrusion_MEASURED": "less than 0.1 (flush)",
+  "clamp_phone_width_range_MEASURED": [
+    55.0,
+    78.0
+  ],
+  "clamp_lug_thickness": null,
+  "clamp_hole_offset_behind_phone_back_PHOTO_ESTIMATED": -2.0,
+  "clamp_hole_offset_behind_phone_back_range_PHOTO_ESTIMATED": [
+    -8.0,
+    4.0
+  ],
+  "clamp_hole_offset_note": "R1 assumed +10 (hole 10 mm behind the phone back). Photos 03.37.24/03.37.25 put the hole at the rod front face, i.e. near the phone-back plane. REV-B designs for -8..+4 and places the adapter so the whole slot range keeps the phone back >= 2 mm from the carrier beam.",
+  "clamp_jaw_allowance_per_side_ESTIMATED": 8.0,
+  "clamp_rod_depth_behind_phone_ESTIMATED": 12.0,
+  "clamp_mass_g_ESTIMATED": 35.0,
+  "clamp_hole_x": 64.0,
+  "clamp_hole_y_nominal": -8.0,
+  "clamp_adapter_y_adjust": 4.0,
+  "servo_body_length": 40.7,
+  "servo_body_width": 19.7,
+  "servo_case_height_assumed": 37.0,
+  "servo_total_height_reference": 42.9,
+  "servo_mass_g": 55.0,
+  "servo_ear_span_assumed": 54.0,
+  "servo_ear_hole_pitch_long_nominal": 49.0,
+  "servo_ear_hole_pitch_slot_outward_each_side": 0.8,
+  "servo_ear_hole_pitch_short": 10.0,
+  "servo_ear_bottom_assumed": 26.8,
+  "servo_ear_thickness_assumed": 2.5,
+  "servo_dims_status": "40.7 x 19.7 x 42.9 and 55 g PUBLISHED; ear pitch/height/spline ESTIMATED (third-party CAD 49.42 x 9.85); slotted seats + fit coupon C1",
+  "horn_diameter_assumed": 26.0,
+  "horn_bolt_radius_assumed": 10.0,
+  "horn_hole_diameter_assumed": 2.7,
+  "horn_screw_slot_radius_range": [
+    8.0,
+    15.0
+  ],
+  "spline_teeth": null,
+  "horn_retaining_screw_thread": null,
+  "printed_stub_diameter": 8.0,
+  "bushing_bore": 8.4,
+  "laser_diameter_assumed": 6.0,
+  "laser_length_assumed": 22.0,
+  "m3_clearance": 3.4,
+  "m4_clearance": 4.5,
+  "m3_nut_pocket_af": 5.8,
+  "m4_nut_pocket_af": 7.3,
+  "pan_hard_stop_deg": 100.0,
+  "tilt_hard_stop_deg": 70.0,
+  "pan_software_limit_deg_recommended": "NOT SET: commission at +/-45 deg, then set from the measured travel of each servo (TowerPro lists 159 deg total for this model)",
+  "tilt_software_limit_deg_recommended": "NOT SET: commission at +/-30 deg, then set from the measured travel",
+  "PETG_density_g_cm3_assumed": 1.27,
+  "printed_effective_solid_fraction_estimate": 0.7,
+  "clamp_lug_round_end_radius_PHOTO_ESTIMATED": 8.7,
+  "clamp_lug_front_extent_from_hole_PHOTO_ESTIMATED": 17.0,
+  "clamp_jaw_depth_in_front_of_phone_back_PHOTO_ESTIMATED": 18.0,
+  "clamp_hole_to_fixed_jaw_face_PHOTO_ESTIMATED": 13.8,
+  "clamp_lug_thickness_nominal_CAD": 6.0,
+  "clamp_lug_thickness_supported_range": [
+    3.0,
+    12.0
+  ],
+  "clamp_plate_width_y": 42.0,
+  "clamp_keying_bolt_offset_y": 17.5,
+  "clamp_antirotation_shim_thickness": 2.0,
+  "clamp_x_shim_range": [
+    0.0,
+    4.0
+  ],
+  "carrier_passive_plate_y_range": [
+    -21.0,
+    24.0
+  ],
+  "carrier_passive_plate_bottom_below_tilt_axis": 36.0,
+  "m3_nyloc_height_DIN985": 4.0,
+  "fender_washer_M3_od_t": [
+    12.0,
+    1.0
+  ],
+  "horn_screw_axes_deg": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "laser_tie_tunnel_w_h": [
+    3.2,
+    1.8
+  ],
+  "laser_tie_band_w_t": [
+    2.5,
+    1.0
+  ],
+  "min_thread_protrusion_mm": 1.0
+}

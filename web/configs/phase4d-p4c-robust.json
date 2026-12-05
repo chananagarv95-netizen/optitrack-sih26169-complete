@@ -1,0 +1,198 @@
+{
+ "version": "phase4d-p4c-robust",
+ "campaign_prefix": "phase4d-p4c-robust",
+ "description": "Phase 4D entry 4D-3: model falsification under PS-max jitter (20 px/frame) and platform motion (20 px/frame) at 5 and 10 deg/s.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "log": "docs/phase4d/PREREGISTRATION_4D.md (entry 4D-3)",
+  "written": "2026-10-03, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 105000,
+   "count": {
+    "default": 60
+   }
+  }
+ },
+ "arms": {
+  "p4c_v5_j20": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "lawn_ptos_hold9_ncap",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos",
+      "candidate_hold_frames": 9,
+      "search_speed_rule": "noise_cap"
+     }
+    }
+   ]
+  ],
+  "p4c_v5_p20": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "lawn_ptos_hold9_ncap",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos",
+      "candidate_hold_frames": 9,
+      "search_speed_rule": "noise_cap"
+     }
+    }
+   ]
+  ],
+  "p4c_v10_j20": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "lawn_ptos_hold9_ncap",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos",
+      "candidate_hold_frames": 9,
+      "search_speed_rule": "noise_cap"
+     }
+    }
+   ]
+  ],
+  "p4c_v10_p20": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "lawn_ptos_hold9_ncap",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos",
+      "candidate_hold_frames": 9,
+      "search_speed_rule": "noise_cap"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "p4c_v5_j20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "j20",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "jitter_px_per_frame": 20
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4c_v5_p20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "p20",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "platform_motion": {
+       "pattern": "linear",
+       "amplitude_px_per_frame": 20
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4c_v10_j20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "j20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "jitter_px_per_frame": 20
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4c_v10_p20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "p20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "platform_motion": {
+       "pattern": "linear",
+       "amplitude_px_per_frame": 20
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

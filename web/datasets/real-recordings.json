@@ -1,0 +1,15 @@
+{
+  "note": "Own controlled recordings, 2026-09-20. Originals are 4K/60-class HEVC in ~/Downloads/videos and are NEVER modified; datasets/media/real_*.mp4 are symlinks to deterministic 1080p30 H.264 derived copies produced by ffmpeg (scale=1920:1080:flags=area, fps=30, libx264 crf20). Labels come from an independent proposer with human verification; see docs.",
+  "recordings": [
+    { "recording_id": "real_0002", "scenario_id": "brick_textured_beam_column", "camera_id": "phone_a", "split": "train",       "scenario_tags": ["wall_texture"],        "target": "green_laser" },
+    { "recording_id": "real_0003", "scenario_id": "brick_textured_sweep",       "camera_id": "phone_a", "split": "train",       "scenario_tags": ["wall_texture"],        "target": "green_laser" },
+    { "recording_id": "real_0004", "scenario_id": "brick_dim_fast",             "camera_id": "phone_a", "split": "train",       "scenario_tags": ["wall_texture"],        "target": "green_laser" },
+    { "recording_id": "real_0005", "scenario_id": "coloured_wall_magenta",      "camera_id": "phone_a", "split": "train",       "scenario_tags": ["green_object"],        "target": "green_laser" },
+    { "recording_id": "real_0006", "scenario_id": "coloured_wall_magenta_fast", "camera_id": "phone_a", "split": "train",       "scenario_tags": ["green_object"],        "target": "green_laser" },
+    { "recording_id": "real_0007", "scenario_id": "matte_wall_medium",          "camera_id": "phone_a", "split": "validation",  "scenario_tags": [],                      "target": "green_laser" },
+    { "recording_id": "real_0008", "scenario_id": "matte_wall_edge_crossing",   "camera_id": "phone_a", "split": "validation",  "scenario_tags": [],                      "target": "green_laser" },
+    { "recording_id": "real_0009", "scenario_id": "SEALED_dim_mixed",           "camera_id": "phone_a", "split": "sealed_test", "scenario_tags": [],                      "target": "green_laser" },
+    { "recording_id": "real_0010", "scenario_id": "SEALED_brick_mixed",         "camera_id": "phone_a", "split": "sealed_test", "scenario_tags": ["wall_texture"],        "target": "green_laser" },
+    { "recording_id": "real_0011", "scenario_id": "SEALED_matte_absent_events", "camera_id": "phone_a", "split": "sealed_test", "scenario_tags": [],                      "target": "green_laser" }
+  ]
+}

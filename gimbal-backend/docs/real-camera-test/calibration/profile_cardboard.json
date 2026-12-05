@@ -1,0 +1,49 @@
+{
+ "_about": "MEASURED by cardboard_calibrate.py 2026-09-30 11:51 (runs/cardboard-cal-20260930-114910)",
+ "serial": {
+  "cardboard": {
+   "tilt_gain": 0.8757,
+   "pan_gain": 1.0,
+   "tilt_backlash_deg": 2.08,
+   "pan_backlash_deg": 0.0,
+   "_pan": "NOT APPLIED: the 2026-09-30 11:49 image-based pan measurement was inconsistent (fit gain 1.103 vs about 1.0 in the uncompensated pointing pass; one image-match failure read -31.9 deg for a 6 deg command). Uncompensated pan measured 0.94 deg RMS. Tilt values are MEASURED against the accelerometer and verified (RMS 1.47 -> 0.78 deg)."
+  }
+ },
+ "calibration": {
+  "image_width": 1280,
+  "image_height": 720,
+  "cx": 639.5,
+  "cy": 359.5,
+  "px_per_deg_pan": 18.952,
+  "px_per_deg_tilt": 18.952
+ },
+ "_calibration_meta": {
+  "provenance": {
+   "px_per_deg": "MEASURED (image shift / accelerometer tilt)",
+   "servo_gain_backlash": "MEASURED (accelerometer tilt, image pan)"
+  },
+  "results": {
+   "tilt": {
+    "gain": 0.8757186043694027,
+    "backlash_servo_deg": 2.0808905106621682,
+    "fit_rms_deg": 0.5495469012225725,
+    "level_servo": 89.4980807675831,
+    "pitch_at_centre_deg": 0.4395400097182858
+   },
+   "pan": {
+    "gain": 1.1031092592254277,
+    "backlash_servo_deg": 1.0407882450873054,
+    "fit_rms_deg": 0.6562175404261951
+   },
+   "camera": {
+    "px_per_real_deg": 18.952131976613945,
+    "width": 1280,
+    "height": 720
+   }
+  }
+ },
+ "control": {
+  "deadband_deg": 0.5,
+  "_deadband_deg": "Half a servo step: the cardboard firmware moves in whole degrees (0.88 deg real tilt), so a smaller error cannot be improved by moving; chasing it only hunts between neighbouring steps."
+ }
+}

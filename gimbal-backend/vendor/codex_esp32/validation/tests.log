@@ -1,0 +1,59 @@
+Software validation only. No physical servo feedback or hardware tests.
+$ /Users/garvchanana/SIH-Optical-Tracking-Phase1/SOFTWARE-CODEX/ESP32-Control/.build/core_tests
+PASS CRC standard vector
+PASS disabled startup and default pulse limits
+PASS pin whitelist and defaults
+PASS slew both axes and atomic limit rejection
+PASS home slews without bypassing rate
+PASS STOP holds last setpoint and rejects queued session
+PASS watchdog clears target and session; STATUS cannot feed
+PASS fresh PING renews lease
+PASS exact replay cached but cannot keep alive
+PASS sequence substitution rejected
+PASS DISABLE removes PWM; ESTOP latch needs CLEAR
+PASS NC physical stop prevents CLEAR while open
+PASS calibration atomic and disabled only
+PASS hard pulse envelope and configuration bounds
+PASS save load defaults and corrupt storage safe
+PASS persistent record version CRC and ranges
+PASS malformed frames reject then resynchronize
+PASS numeric and argument validation
+PASS invalid traffic does not renew lease
+PASS partial/new start and CRLF support
+PASS finite sweep ends and other axis holds
+PASS test interrupted by stop and by timeout
+PASS millis rollover maintains lease and slew
+PASS scheduler and PWM failures latch safely
+PASS FAULT cannot be cleared through ESTOP
+PASS transport overflow invalidates existing motion
+PASS bounded random frame fuzz retains disabled startup
+27 core tests passed
+$ /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 -m unittest discover -s tests -v
+test_existing_pipeline_start_and_pulse_mapping (test_claude_adapter.ClaudeAdapterTests.test_existing_pipeline_start_and_pulse_mapping) ... ok
+test_no_widening_or_map_override (test_claude_adapter.ClaudeAdapterTests.test_no_widening_or_map_override) ... ok
+test_out_of_limit_pulses_are_rejected (test_claude_adapter.ClaudeAdapterTests.test_out_of_limit_pulses_are_rejected) ... ok
+test_stop_requires_explicit_enable (test_claude_adapter.ClaudeAdapterTests.test_stop_requires_explicit_enable) ... ok
+test_calibration_save_load (test_protocol_client.ClientTests.test_calibration_save_load) ... ok
+test_corrupt_request_no_motion_and_recovery (test_protocol_client.ClientTests.test_corrupt_request_no_motion_and_recovery) ... ok
+test_estop_clear_remains_off (test_protocol_client.ClientTests.test_estop_clear_remains_off) ... ok
+test_explicit_enable_session_and_limits (test_protocol_client.ClientTests.test_explicit_enable_session_and_limits) ... ok
+test_reconnect_hello_cancels_target (test_protocol_client.ClientTests.test_reconnect_hello_cancels_target) ... ok
+test_status_is_passive_and_boot_disabled (test_protocol_client.ClientTests.test_status_is_passive_and_boot_disabled) ... ok
+test_stop_prevents_resume_without_hello (test_protocol_client.ClientTests.test_stop_prevents_resume_without_hello) ... ok
+test_sweep_is_finite_and_can_ping (test_protocol_client.ClientTests.test_sweep_is_finite_and_can_ping) ... ok
+test_timeout_without_heartbeat (test_protocol_client.ClientTests.test_timeout_without_heartbeat) ... ok
+test_crc_vector (test_protocol_client.ProtocolTests.test_crc_vector) ... ok
+test_finite_angle_conversion (test_protocol_client.ProtocolTests.test_finite_angle_conversion) ... ok
+test_invalid_responses (test_protocol_client.ProtocolTests.test_invalid_responses) ... ok
+test_request_framing (test_protocol_client.ProtocolTests.test_request_framing) ... ok
+test_unsafe_request_tokens (test_protocol_client.ProtocolTests.test_unsafe_request_tokens) ... ok
+test_disconnect_triggers_controller_watchdog (test_tcp_mock.TcpMockTests.test_disconnect_triggers_controller_watchdog) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.587s
+
+OK
+PASS: build rejects prohibited GPIO0
+PASS: build rejects prohibited GPIO2
+PASS: build rejects prohibited GPIO12
+PASS: build rejects prohibited GPIO15

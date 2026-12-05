@@ -1,0 +1,14 @@
+{
+ "utc": "2026-10-04T12:11:07Z",
+ "label": "MEASURED: resting laser dot at the OPERATOR centre (after pan repair, motors free)",
+ "frames": 94,
+ "consistent_frames": 94,
+ "dot_raw_px": [
+  470.59,
+  505.23
+ ],
+ "spread_px": [
+  0.14,
+  0.2
+ ]
+}

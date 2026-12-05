@@ -1,0 +1,10 @@
+{
+ "stage": "S7 camera orientation (physical)",
+ "utc": "2026-10-04T10:39:48Z",
+ "camera_orientation": "portrait",
+ "source": "OPERATOR: phone mounted portrait in the 3D cradle",
+ "software_now": {
+  "camera_source.json rotation": 0
+ },
+ "status": "physical orientation known; software rotation still to be set and verified upright with camera_diagnostic.py"
+}

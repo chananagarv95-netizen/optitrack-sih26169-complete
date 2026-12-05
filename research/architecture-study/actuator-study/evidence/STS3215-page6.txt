@@ -1,0 +1,22 @@
+深圳飞特模型有限公司                                   
+SHENZHEN FEETECH RC MODEL CO.,LTD.
+版本EDITION：    
+A/0
+型号/MODEL:
+STS3215
+产品规格书
+PRODUCT SPECIFICATION
+日期/Date：
+2020-04-10
+页    码 Page：6/8
+8 可靠性测试 Reliability  Testing
+No. 项目(Item) 规格 
+(Specification) 备注（remarks）
+8-1 负载寿命测试Life test ＞100000次 正转60度0.25S，停0.5S，反转60度0.25S，停0.5S为一
+次，持续循环工作，负载1/5堵转扭力。
+8-2 马达噪音The motor noises 45±5dB 环境噪音40-45 dB  距离噪音仪30cm处测试
+8-3 舵机噪音Steering gear 
+noises 60±5dB 环境噪音40-45 dB  距离噪音仪30cm处测试
+8-4 防水性能Waterproof 
+performance No
+9 外观尺寸 Outside Dimension(单位Unit：mm)

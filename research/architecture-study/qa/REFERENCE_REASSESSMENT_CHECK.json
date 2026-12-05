@@ -1,0 +1,28 @@
+{
+  "completed_at_utc": "2026-09-26T23:57:52.245570+00:00",
+  "status": "PASS",
+  "checks": {
+    "support_force_and_moment_equilibrium": true,
+    "idler_support_force_equilibrium": true,
+    "gravity_torque_linear_with_offset": true,
+    "pan_motor_relocation_sensitivity_fixed_torque_consistency": true,
+    "supported_fork_motor_relocation_sensitivity_fixed_torque_consistency": true,
+    "tilt_inertia_independent_phone_and_cradle_sum": true,
+    "rounded_tilt_demand_matches_note": true,
+    "all_baseline_project_content_unchanged": true,
+    "three_supplied_reference_hashes_unchanged": true,
+    "local_artifact_links_resolve": true
+  },
+  "baseline_files": 225,
+  "unchanged_files": 224,
+  "metadata_only_differences": [
+    ".DS_Store"
+  ],
+  "modified_or_missing_project_content": [],
+  "missing_local_links": [],
+  "supplied_references_reviewed": 3,
+  "study_or_concept_generators_run": false,
+  "hardware_tested": false,
+  "note_word_count": 2706,
+  "limits": "Arithmetic/equilibrium and preservation checks only; no actual servo capacity, stiffness, tracking performance or life verified."
+}

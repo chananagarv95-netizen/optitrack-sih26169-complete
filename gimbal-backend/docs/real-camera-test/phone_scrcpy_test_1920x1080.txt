@@ -1,0 +1,9 @@
+=== 2026-09-30 02:27:58 camera_diagnostic.py --test --source phone --size 1920x1080 --fps 30 --seconds 20 --no-window
+SOURCE: PHONE_SCRCPY (PHONE CAMERA)  camera_id=PHONE-SERIAL-REDACTED:0  device=adb PHONE-SERIAL-REDACTED camera 0
+RESOLUTION: 1920x1080 (requested 1920x1080 @ 30 fps), orientation {'rotation': 0, 'flip_h': False, 'flip_v': False}
+MEASURED FPS: 29.94   frames produced 601, consumed 601, dropped (latest-frame policy) 0, run 20.03 s, open 4.34 s
+CAPTURE->HOST LATENCY: median 118.2 ms, p95 128.7, min 101.6, max 142.2 +-13.5 ms (clock mapping)  [pts clock: device-monotonic]
+DECODE LATENCY (packet received -> BGR frame): median 4.3 ms, p95 6.3
+FRAME AGE AT CONSUMER: median 0.1 ms, p95 0.1
+FRAME IDS STRICTLY INCREASING: True   non-monotonic timestamps fixed: 0   connected at end: True
+rc=0

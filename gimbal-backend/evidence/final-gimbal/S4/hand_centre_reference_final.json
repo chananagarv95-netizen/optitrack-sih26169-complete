@@ -1,0 +1,14 @@
+{
+ "utc": "2026-10-04T12:19:03Z",
+ "label": "MEASURED: resting laser dot at the OPERATOR centre (servo power unplugged, centred by hand)",
+ "frames": 92,
+ "consistent_frames": 83,
+ "dot_raw_px": [
+  355.65,
+  394.82
+ ],
+ "spread_px": [
+  0.33,
+  0.15
+ ]
+}

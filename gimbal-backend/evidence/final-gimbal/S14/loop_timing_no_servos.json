@@ -1,0 +1,69 @@
+{
+ "stage": "S14 pipeline timing, real phone + real ESP32 (Codex firmware), NO servos attached",
+ "run_dir": "runs/phone-20261004-151207",
+ "utc": "2026-10-04T09:42:56Z",
+ "label": "MEASURED (real phone camera + real ESP32 serial; no servos, no beacon, lawnmower search commands; px/deg DEFAULT)",
+ "run_label_from_software": "REAL camera + REAL ESP32 servos (hardware run)",
+ "failure_reason": null,
+ "metrics": {
+  "frames": 895,
+  "camera_fps": 29.77,
+  "backend_fps": 27.518699787612675,
+  "dropped_frames": 95,
+  "camera_frames_total": 991,
+  "capture_to_host_ms": {
+   "n": 900,
+   "min": 90.81679098017048,
+   "median": 110.96624999481719,
+   "p95": 123.35916599840857,
+   "max": 130.92633298947476
+  },
+  "frame_age_ms": {
+   "n": 895,
+   "p50": 116.99670800589956,
+   "p95": 129.50883299054112,
+   "max": 2721.1186249915045
+  },
+  "detect_ms": {
+   "n": 895,
+   "p50": 3.8157079980010167,
+   "p95": 4.367862507933751,
+   "max": 28.23141700355336
+  },
+  "command_latency_ms": {
+   "n": 391,
+   "p50": 116.1767910089111,
+   "p95": 128.9462079948862,
+   "max": 2784.686082988628
+  },
+  "serial_rtt_ms": {
+   "n": 391,
+   "p50": 27.032415993744507,
+   "p95": 27.499958501721267,
+   "max": 27.939707986661233
+  },
+  "detection_rate_pct": 0.0,
+  "states": {
+   "SEARCH": 895
+  },
+  "events": {
+   "ARM": 1
+  },
+  "safe_stop": false,
+  "real_esp32_wire": {
+   "frames_written": 397,
+   "replies_read": 397,
+   "moves": 391,
+   "by_command": {
+    "HELLO": 2,
+    "ENABLE": 2,
+    "STOP": 2,
+    "MOVE": 391
+   },
+   "last_move_centideg": [
+    -906,
+    -906
+   ]
+  }
+ }
+}

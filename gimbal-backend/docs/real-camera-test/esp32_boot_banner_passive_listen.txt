@@ -1,0 +1,22 @@
+=== 2026-09-30 ~02:38 passive listen on /dev/cu.usbserial-5A770550981 (WCH USB serial 1a86:55d4), 115200 baud,
+    DTR/RTS held low, NOTHING written, 4 s. Opening the port reset the board (POWERON_RESET) despite DTR/RTS low.
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+...
+==============================================
+ SIH OPTITRACK - CARDBOARD GIMBAL TEST
+==============================================
+PAN  GPIO: 18
+TILT GPIO: 19
+Limits: PAN 70-110 / TILT 70-110
+Timeout: 500 ms
+----------------------------------------------
+Type HELP for commands.
+----------------------------------------------
+Servos moved to HOME.
+System ready.
+
+Consequence: this board runs a cardboard-gimbal TEST firmware, not the Codex firmware. The Codex HELLO was
+answered "ERR: UNKNOWN COMMAND: @1,0,1,HELLO*3472" (esp32_readonly_probe_wire.log). Each port open resets the board
+and this firmware moves the servos to HOME at boot. No ENABLE/MOVE/CAL/STOP was ever sent; no firmware was flashed.

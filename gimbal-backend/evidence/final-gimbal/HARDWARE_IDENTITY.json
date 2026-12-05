@@ -1,0 +1,114 @@
+{
+ "kind": "optitrack-final-3d-gimbal-hardware-identity/1",
+ "updated_local": "2026-10-04 14:34 IST",
+ "rules": "MEASURED = read from the device itself; OPERATOR = stated or read off the hardware by the operator; HISTORICAL = from the cardboard rig records; UNKNOWN = not confirmed. Nothing is inferred from design documents or photographs.",
+ "esp32": {
+  "board": {
+   "value": "same board as the cardboard rig",
+   "status": "OPERATOR"
+  },
+  "usb_bridge": {
+   "value": "WCH CH9102 (VID 0x1A86, PID 0x55D4, 'USB Single Serial', serial 5A77055098)",
+   "status": "MEASURED",
+   "method": "macOS ioreg USB descriptor, 2026-10-04 03:46 IST"
+  },
+  "serial_port": {
+   "value": "/dev/cu.usbserial-5A770550981",
+   "status": "MEASURED",
+   "method": "/dev listing"
+  },
+  "chip": {
+   "value": "ESP32-D0WD-V3 revision v3.1, 40 MHz crystal, MAC MAC-REDACTED, flash 4 MB (mfr 0x5e dev 0x4016, 3.3 V)",
+   "status": "MEASURED",
+   "method": "esptool 5.1.0 flash-id, S1/esptool_flash_id.txt"
+  },
+  "firmware_now": {
+   "value": "Codex OpticalTracker release (unchanged binaries, app sha256 b1b1745f...), protocol v1; DISABLED BOOT, pwm False, config DEFAULT, 3/3 resets",
+   "status": "MEASURED",
+   "evidence": "S2/flash.log, S2/firmware_identity_after_flash_{1,2,3}.json",
+   "flashed_utc": "2026-10-03T23:40Z (operator-approved)"
+  },
+  "firmware_before": {
+   "value": "SIH OPTITRACK - CARDBOARD GIMBAL TEST",
+   "status": "MEASURED",
+   "evidence": "S2/firmware_identity.json; full flash backup S1/flash_backup_cardboard_firmware.bin sha256 98f21ff72cdb5a52e2eafe5c482668eeeb8d8380e2e4baca564da30e4406cc08"
+  }
+ },
+ "pan_servo": {
+  "unit": {
+   "value": "same physical servo as the cardboard rig",
+   "status": "OPERATOR"
+  },
+  "model": {
+   "value": null,
+   "status": "UNKNOWN",
+   "note": "the cardboard pan label was never read (CARDBOARD_RIG_TEST.md: 'the pan servo is not visible')"
+  }
+ },
+ "tilt_servo": {
+  "unit": {
+   "value": "same physical servo as the cardboard rig",
+   "status": "OPERATOR"
+  },
+  "model": {
+   "value": "TowerPro MG995",
+   "status": "HISTORICAL",
+   "source": "docs/CARDBOARD_RIG_TEST.md: read off the tilt label in a photo of the cardboard rig"
+  }
+ },
+ "model_discrepancy": {
+  "resolution": "The only physical label evidence says TowerPro MG995 (tilt). 'MG996R' appears only in design notes and defaults, never on a label, so it is NOT recorded as the model. The pan model stays UNKNOWN until its label is read; it is the same unit as on the cardboard rig (operator).",
+  "status": "PARTIALLY RESOLVED"
+ },
+ "servo_supply": {
+  "unit": {
+   "value": "No external supply: the servos are powered from the ESP32 board, exactly as on the cardboard rig ('every setup is same as the cardboard one; only the cardboard is replaced by the 3D model')",
+   "status": "OPERATOR (2026-10-04; earlier 'external supply' statement superseded)"
+  },
+  "rated_voltage_v": {
+   "value": null,
+   "status": "UNKNOWN",
+   "note": "never recorded for the cardboard rig either; HARDWARE_BRINGUP.md requires 5-6 V regulated (a requirement, not a measurement)"
+  },
+  "rated_current_a": {
+   "value": null,
+   "status": "UNKNOWN",
+   "note": "requirement >= 3 A, 5 A recommended"
+  }
+ },
+ "gpio": {
+  "pan": {
+   "value": 18,
+   "status": "OPERATOR + SOURCE",
+   "source": "operator 2026-10-04; Codex BoardConfig.h SIH_PAN_PIN 18 (compile-time)"
+  },
+  "tilt": {
+   "value": 19,
+   "status": "OPERATOR + SOURCE",
+   "source": "operator 2026-10-04; Codex BoardConfig.h SIH_TILT_PIN 19"
+  }
+ },
+ "ground_topology": {
+  "value": "N/A as wired now: the servos take power and ground from the ESP32 board itself (no external supply). With the required external supply, its GND must join ESP32 GND.",
+  "status": "OPERATOR (2026-10-04)"
+ },
+ "servo_power_source": {
+  "value": "FROM THE ESP32 BOARD (servo red + wires on an ESP32 5V / VIN / 3V3 pin; no separate supply)",
+  "status": "OPERATOR",
+  "source": "operator answer 2026-10-04",
+  "verdict": "WIRING INCONSISTENT - violates the brief ('do not power servos from the ESP32 regulator') and HARDWARE_BRINGUP.md (separate 5-6 V, >= 3 A supply; common ground). No servo motion and no port opening until changed.",
+  "note": "The cardboard rig was wired the same way, so ALL cardboard hardware evidence (serial timeout, session drops, 0-2 % TRACK, backlash, latency) was collected with ESP32-powered servos. Power instability (cause M) is a candidate for those cardboard failures; not established."
+ },
+ "phone": {
+  "value": "realme P3 5G RMX5070, Android 16 (SDK 36), adb PHONE-SERIAL-REDACTED",
+  "status": "MEASURED",
+  "method": "adb getprop"
+ },
+ "candidate_servo_supply": {
+  "value": "Zebronics Power Adapter, model ZEB MA522, input 100-240 VAC 50/60 Hz 0.5 A, output 5.0 V DC 2.1 A (IS 13252 / IEC 60950-1, R-71004103)",
+  "status": "OPERATOR (label photos S1/supply_label_{1,2}.jpeg)",
+  "assessment": "5.0 V suits the servos; 2.1 A is below the 3 A guideline (HARDWARE_BRINGUP.md) - acceptable for slow one-axis calibration only, voltage under load to be checked. The housing appears cracked near the lower pin in both photos - inspect before use.",
+  "not_used": "9 V battery (Nippo): rejected - above the servos' supply voltage and cannot deliver servo current.",
+  "blocker": "no multimeter: the polarity / continuity of a hand-cut USB cable cannot be verified"
+ }
+}

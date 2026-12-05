@@ -1,0 +1,92 @@
+{
+ "port": "/dev/cu.usbserial-5A770550981",
+ "utc": "2026-10-03T23:40:51Z",
+ "sent": [
+  "@1,0,1,STATUS*2690"
+ ],
+ "boot_text": "",
+ "firmware": "CODEX OpticalTracker",
+ "protocol_version": 1,
+ "state": "DISABLED",
+ "reason": "BOOT",
+ "pwm": false,
+ "config_source": "DEFAULT",
+ "config_revision": 0,
+ "watchdog_ms": 500,
+ "cal_pan": [
+  1500,
+  1000,
+  -1000,
+  1000,
+  1000,
+  1
+ ],
+ "cal_tilt": [
+  1500,
+  1000,
+  -1000,
+  1000,
+  1000,
+  1
+ ],
+ "physical_estop": false,
+ "status_reply": {
+  "v": 1,
+  "sid": 0,
+  "seq": 1,
+  "ok": true,
+  "cmd": "STATUS",
+  "error": "",
+  "state": "DISABLED",
+  "reason": "BOOT",
+  "commanded_cd": [
+   0,
+   0
+  ],
+  "target_cd": [
+   0,
+   0
+  ],
+  "pulse_us": [
+   0,
+   0
+  ],
+  "pwm": false,
+  "feedback": false,
+  "test_axis": -1,
+  "lease_ms": 0,
+  "watchdog_ms": 500,
+  "config_source": "DEFAULT",
+  "config_revision": 0,
+  "cal_pan": [
+   1500,
+   1000,
+   -1000,
+   1000,
+   1000,
+   1
+  ],
+  "cal_tilt": [
+   1500,
+   1000,
+   -1000,
+   1000,
+   1000,
+   1
+  ],
+  "physical_estop": false
+ },
+ "raw_log": [
+  {
+   "t": 105197.801,
+   "dir": "tx",
+   "data": "@1,0,1,STATUS*2690\n"
+  },
+  {
+   "t": 105197.906,
+   "dir": "rx",
+   "tag": "codex-status",
+   "data": "@{\"v\":1,\"sid\":0,\"seq\":1,\"ok\":true,\"cmd\":\"STATUS\",\"error\":\"\",\"state\":\"DISABLED\",\"reason\":\"BOOT\",\"commanded_cd\":[0,0],\"target_cd\":[0,0],\"pulse_us\":[0,0],\"pwm\":false,\"feedback\":false,\"test_axis\":-1,\"lease_ms\":0,\"watchdog_ms\":500,\"config_source\":\"DEFAULT\",\"config_revision\":0,\"cal_pan\":[1500,1000,-1000,1000,1000,1],\"cal_tilt\":[1500,1000,-1000,1000,1000,1],\"physical_estop\":false}*E155\n"
+  }
+ ]
+}

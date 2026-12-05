@@ -1,0 +1,75 @@
+{
+ "utc": "2026-10-04T10:56:05Z",
+ "label": "MEASURED (operator-set straight-ahead reference; phone camera phase correlation)",
+ "points": [
+  {
+   "pan_cmd_deg": 0.0,
+   "dx_px": 217.9,
+   "dy_px": 178.8,
+   "response": 0.009
+  },
+  {
+   "pan_cmd_deg": -4.0,
+   "dx_px": 208.1,
+   "dy_px": -3.6,
+   "response": 0.011
+  },
+  {
+   "pan_cmd_deg": -8.0,
+   "dx_px": 202.2,
+   "dy_px": 69.0,
+   "response": 0.026
+  },
+  {
+   "pan_cmd_deg": -10.0,
+   "dx_px": 200.9,
+   "dy_px": 99.8,
+   "response": 0.024
+  },
+  {
+   "pan_cmd_deg": -12.0,
+   "dx_px": 197.2,
+   "dy_px": 140.5,
+   "response": 0.016
+  },
+  {
+   "pan_cmd_deg": -14.0,
+   "dx_px": 65.8,
+   "dy_px": 86.4,
+   "response": 0.002
+  },
+  {
+   "pan_cmd_deg": -16.0,
+   "dx_px": 70.7,
+   "dy_px": 86.8,
+   "response": 0.011
+  },
+  {
+   "pan_cmd_deg": -18.0,
+   "dx_px": 43.3,
+   "dy_px": 24.9,
+   "response": 0.023
+  },
+  {
+   "pan_cmd_deg": -20.0,
+   "dx_px": 39.0,
+   "dy_px": -62.6,
+   "response": 0.01
+  },
+  {
+   "pan_cmd_deg": -22.0,
+   "dx_px": 41.0,
+   "dy_px": 64.2,
+   "response": 0.011
+  }
+ ],
+ "pan_zero_cmd_deg": null,
+ "cal_pan_volatile": [
+  1500,
+  1000,
+  -2500,
+  1000,
+  500,
+  1
+ ]
+}

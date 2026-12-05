@@ -1,0 +1,59 @@
+{
+ "kind": "optitrack-h0-servo-power/1",
+ "rig": "cardboard | codex3d",
+ "operator": "",
+ "date_local": "",
+ "servos": {
+  "pan": {
+   "label_part_number": "",
+   "label_photo": "h0_pan_label.jpg",
+   "label_text_verbatim": ""
+  },
+  "tilt": {
+   "label_part_number": "",
+   "label_photo": "h0_tilt_label.jpg",
+   "label_text_verbatim": ""
+  }
+ },
+ "swapped_since_2026_09_30": null,
+ "supply": {
+  "kind": "bench | bec | battery | usb_charger | usb_host_port | esp32_5v_pin",
+  "description": "",
+  "rated_voltage_v": null,
+  "rated_current_a": null,
+  "current_limit_set_a": null
+ },
+ "wiring": {
+  "common_ground": null,
+  "capacitor_uF": null
+ },
+ "meter": {
+  "model": "",
+  "kind": "multimeter | usb_power_meter | bench_supply_display",
+  "peak_hold": null
+ },
+ "load_procedure": "exact command of the EXISTING rig tool that moved the servos (H0 itself never moves anything)",
+ "readings": {
+  "v_idle_v": null,
+  "v_load_min_v": null,
+  "i_idle_a": null,
+  "pan": {
+   "i_peak_a": null,
+   "stall_method": "peak_on_step | blocked_stall | not_measured"
+  },
+  "tilt": {
+   "i_peak_a": null,
+   "stall_method": "peak_on_step | blocked_stall | not_measured"
+  }
+ },
+ "observations": {
+  "esp32_reset_during_load": null,
+  "jitter_at_rest": null,
+  "comments": ""
+ },
+ "meter_photos": [],
+ "datasheet": {
+  "source": "",
+  "override_limits": {}
+ }
+}

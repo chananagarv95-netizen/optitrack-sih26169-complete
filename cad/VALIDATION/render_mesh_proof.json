@@ -1,0 +1,5510 @@
+[
+  {
+    "id": "R_foot_-78_-63",
+    "stl": "ASSEMBLY/reference_stl/R_foot_-78_-63.stl",
+    "sha256": "c010773ecb69e60b1fe91285b8a356b758788225e97bc5122067b1903b52130e",
+    "position_sha256": "8a55a2cef105fbd5cc9f9ce4e9c0fe5ed51f2e4001e4234505f6dba03d6e3a80",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -78
+      ],
+      [
+        0,
+        1,
+        0,
+        -63
+      ],
+      [
+        0,
+        0,
+        1,
+        -8
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "R_foot_-78_63",
+    "stl": "ASSEMBLY/reference_stl/R_foot_-78_63.stl",
+    "sha256": "b24d020068a291d28a6310c2fab039dbf6083585dca5b9d6707f450787c19c60",
+    "position_sha256": "633ef21e7c4b1bd59412719ab7a8e6c736aab455693bf1401d114d26a2e66cdb",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -78
+      ],
+      [
+        0,
+        1,
+        0,
+        63
+      ],
+      [
+        0,
+        0,
+        1,
+        -8
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "R_foot_78_-63",
+    "stl": "ASSEMBLY/reference_stl/R_foot_78_-63.stl",
+    "sha256": "c010773ecb69e60b1fe91285b8a356b758788225e97bc5122067b1903b52130e",
+    "position_sha256": "8a55a2cef105fbd5cc9f9ce4e9c0fe5ed51f2e4001e4234505f6dba03d6e3a80",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        78
+      ],
+      [
+        0,
+        1,
+        0,
+        -63
+      ],
+      [
+        0,
+        0,
+        1,
+        -8
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "R_foot_78_63",
+    "stl": "ASSEMBLY/reference_stl/R_foot_78_63.stl",
+    "sha256": "b24d020068a291d28a6310c2fab039dbf6083585dca5b9d6707f450787c19c60",
+    "position_sha256": "633ef21e7c4b1bd59412719ab7a8e6c736aab455693bf1401d114d26a2e66cdb",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        78
+      ],
+      [
+        0,
+        1,
+        0,
+        63
+      ],
+      [
+        0,
+        0,
+        1,
+        -8
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "01_BASE",
+    "stl": "STL/01_BASE.stl",
+    "sha256": "4990d8bd577c58047d59b084f83195008280bf1f0c0e27a7bc83bb4980ec0db6",
+    "position_sha256": "0f0055b09bc4630222e2600fc56a94168eaf8bce3dcf9f78b124cc8414eccb7f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -0.000324249267578125
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 9136,
+    "visible": true
+  },
+  {
+    "id": "R_pad_0",
+    "stl": "ASSEMBLY/reference_stl/R_pad_0.stl",
+    "sha256": "9dea9c28aad4e0b576fe286d05d54c7c40d9231f40023d728797ae19cd682775",
+    "position_sha256": "98f460d2ef32eff97f610c1956c77d047027b3711eeaff32fec22662a2837cd9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        41.569217681884766
+      ],
+      [
+        0,
+        1,
+        0,
+        24
+      ],
+      [
+        0,
+        0,
+        1,
+        56
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "R_pad_1",
+    "stl": "ASSEMBLY/reference_stl/R_pad_1.stl",
+    "sha256": "bbce9b4d8f615fa97ddd4a4bca532e0d42f6b4e9b2fc18c6c8826572b534fbdd",
+    "position_sha256": "99d4f7426cf83cd1bc2596ce4c38b2ec36fe62e19d1a663eed5c59fe7ee9ed9d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -41.569217681884766
+      ],
+      [
+        0,
+        1,
+        0,
+        24
+      ],
+      [
+        0,
+        0,
+        1,
+        56
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "R_pad_2",
+    "stl": "ASSEMBLY/reference_stl/R_pad_2.stl",
+    "sha256": "c38d1488d50ef263d6ed7f29fc675cc3000bf6db25104b9ad316392ef50b8306",
+    "position_sha256": "c1187c707c9a24216c0fef88bbcdb5537e78c7d32fe87dcd5ac3fb381803e6e1",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -48
+      ],
+      [
+        0,
+        0,
+        1,
+        56
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "R_pan_servo",
+    "stl": "ASSEMBLY/reference_stl/R_pan_servo.stl",
+    "sha256": "94876d9ca8b56cfcf6b8418aea28887fc50735ecb2124aa52cb366a4302661b2",
+    "position_sha256": "a7ad387ee76768f0167421e5ec557e76443e4c79a694569abadc9e4f00fe12ae",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -10
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 3588,
+    "visible": true
+  },
+  {
+    "id": "R_pan_horn",
+    "stl": "ASSEMBLY/reference_stl/R_pan_horn.stl",
+    "sha256": "4e7478e0789f8e78406a44fe96915a23866ad2c80cf46cf8567d323253fb4c9c",
+    "position_sha256": "d1fe2954d55a45dd4a1e0efa8820698b545caef7893c729589d457c4a2cadc9f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        47
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 4048,
+    "visible": true
+  },
+  {
+    "id": "H_panear00",
+    "stl": "ASSEMBLY/reference_stl/H_panear00.stl",
+    "sha256": "9ecd26fd04c34d0f9130c83fa1bbef8cfc48cced4fae041078dce9183fce3a87",
+    "position_sha256": "f798f63784e1ba3ba2ca8bb901bd4e41e1360bb25be7febec13456e5a7f32c23",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -34.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -7.199999809265137
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panear00",
+    "stl": "ASSEMBLY/reference_stl/W_panear00.stl",
+    "sha256": "55c0c93589732859b2a6afac7a4b90ffa3f2391d42182573667acd73d403b54b",
+    "position_sha256": "d2b55e494a2bf16e71c5aedad13b4a2aae24c8fd3ff83834ac0f9d285959101d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -34.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -0.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panear00",
+    "stl": "ASSEMBLY/reference_stl/N_panear00.stl",
+    "sha256": "647c5273a3ea9c6f83a48cabb16e23eb35d4898f011f90b09cfef7b731eeadb3",
+    "position_sha256": "2762d541c75feb4b0d0f938a99891a97716a566bfe3e150b356ab8bf30c1ba58",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -34.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -5
+      ],
+      [
+        0,
+        0,
+        1,
+        -2.9000000953674316
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panear01",
+    "stl": "ASSEMBLY/reference_stl/H_panear01.stl",
+    "sha256": "d537b7defcf3ac7423543089e850b41242ccb19cfa94f08ef2bb45876ed49d2b",
+    "position_sha256": "f112873a0e6ac0d98052e6d52df5c425384f0e1ff397b016346f634357e854a8",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -34.5
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -7.199999809265137
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panear01",
+    "stl": "ASSEMBLY/reference_stl/W_panear01.stl",
+    "sha256": "187bed826e4b6025dca75e55bd0925ef3a48383644650fe94830aa527edc176f",
+    "position_sha256": "d591e6f5c2d299b1c32ca7c1815f069d1c75780103014170a287716dd3cb9a1f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -34.5
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -0.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panear01",
+    "stl": "ASSEMBLY/reference_stl/N_panear01.stl",
+    "sha256": "ecf74eba1544deff5a162062e43821f47050974d9b093f0dfb1459e95f166d45",
+    "position_sha256": "52680ad0449c02de93084cb829afc66254ac859ee12ebf5acfb284ce45e08758",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -34.5
+      ],
+      [
+        0,
+        1,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        1,
+        -2.9000000953674316
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panear10",
+    "stl": "ASSEMBLY/reference_stl/H_panear10.stl",
+    "sha256": "c8e50c3e9c88861e99714d07079ab38f066c320ab5bd544cc88bd09bc6526210",
+    "position_sha256": "50ec537f544fd631b4c1746b344a760a3653c3ecd8c273404c887c984221ebf9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        14.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -7.199999809265137
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panear10",
+    "stl": "ASSEMBLY/reference_stl/W_panear10.stl",
+    "sha256": "90e96addce3f6d9f1e098aa16f219a7b55336e7506e537cded119d35c0414650",
+    "position_sha256": "df753d6d40aea8abfadd2ed7a5dc3163579db03e465720db02f263e461c85091",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        14.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -0.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panear10",
+    "stl": "ASSEMBLY/reference_stl/N_panear10.stl",
+    "sha256": "26b24de3ec9b91845d77509ef17ec499450cb51abc4c9a8a09e4e4084cadf031",
+    "position_sha256": "94a5ef8edc85ee1c6f570e3d5b5a01a54e7fa5425659e6bfc5e00aa815da9f00",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        14.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -5
+      ],
+      [
+        0,
+        0,
+        1,
+        -2.9000000953674316
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panear11",
+    "stl": "ASSEMBLY/reference_stl/H_panear11.stl",
+    "sha256": "ed004c92cc381812be7c9434d462418eb80023a80e10309e3b49dbf18099cca8",
+    "position_sha256": "62caf7cc21c7aca44ec1300f6312841e3e32b5daccbb53fec4b5db099ed4934b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        14.5
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -7.199999809265137
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panear11",
+    "stl": "ASSEMBLY/reference_stl/W_panear11.stl",
+    "sha256": "32ce0448d474a2f3e5e194239e4543c7dadbec3f0609ea2570774f1df3ee548f",
+    "position_sha256": "7539460ed9b1592ed4daa80a331a24089b72e41fc2354db522aaecd5750bbf17",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        14.5
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        -0.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panear11",
+    "stl": "ASSEMBLY/reference_stl/N_panear11.stl",
+    "sha256": "3261fec7931077e6d55becce6bfecc7a697eff1e154bdfa9701cd0a249ee8edd",
+    "position_sha256": "2de3cf6e20199cffe718d7d2ed0267708341c995ec88b7498defdfdc82c8ffaa",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        14.5
+      ],
+      [
+        0,
+        1,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        1,
+        -2.9000000953674316
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_pan_horn_center",
+    "stl": "ASSEMBLY/reference_stl/H_pan_horn_center.stl",
+    "sha256": "405706e740c87b7798ba81e15189036268adc0e7b23d37773f1ed487e45029c8",
+    "position_sha256": "ee608b89339d531a73e09692aa361e64f4de525cfedf7faaa78721cf892ad255",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        45
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "08A_HORN_ADAPTER_PAN",
+    "stl": "STL/08A_HORN_ADAPTER_PAN.stl",
+    "sha256": "eeced2a433dc829f1842f7aef04657649fe1311bdfd5ee3ef2bfb999d75a3499",
+    "position_sha256": "fbf693b1a8adc5c3b6b5eb4dbfdf47b4a0d22bf3d2512667c2bfb16bc71874fd",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        53
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 4616,
+    "visible": true
+  },
+  {
+    "id": "H_panhorn0",
+    "stl": "ASSEMBLY/reference_stl/H_panhorn0.stl",
+    "sha256": "8a4b042d4889250edd06946dc9aad411bba8cba367d03311eab1caabc7d53721",
+    "position_sha256": "ffa7f212d1a2e77d98e845e896496da45cc80873ca75833202766720d8719279",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "H_panhorn1",
+    "stl": "ASSEMBLY/reference_stl/H_panhorn1.stl",
+    "sha256": "6a668126bfb398c3a4962432912256e8e3e5267b3ac22505eb9fcb60d0a0f1f2",
+    "position_sha256": "e5f65f599b9b80dc1873a33e5195697a7128d423abf91a6bb7de51ff601be652",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "H_panhorn2",
+    "stl": "ASSEMBLY/reference_stl/H_panhorn2.stl",
+    "sha256": "eaf29a2eaea8800eb16160e63687a5cfc3102e5b82956151dc7b77db6ec2775c",
+    "position_sha256": "46bae9ffafaaa6931ed6a11bb74574757ef696724ebd05a26c2c31b0141297e9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -10
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "H_panhorn3",
+    "stl": "ASSEMBLY/reference_stl/H_panhorn3.stl",
+    "sha256": "9ecf992f1373b8539995e045cfc70318836c34081ef80f4d883ac6adba6e763c",
+    "position_sha256": "905629acf3b889fd622ab42e131cd19e65f6c8a34eafe9a5444cd0467ede857d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -10
+      ],
+      [
+        0,
+        0,
+        1,
+        49
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "02_PAN_DECK",
+    "stl": "STL/02_PAN_DECK.stl",
+    "sha256": "c67ed8d764f3a16eabdf6671bba7ce4c14d078c756e60f5c66bbd20aeb4bd1b7",
+    "position_sha256": "c3317d2eba9d035454ee1ddb0212c50c5a3ca9867b6c26ed28606b5074cdc228",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        1.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -8.5
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 7712,
+    "visible": true
+  },
+  {
+    "id": "H_panadapt00",
+    "stl": "ASSEMBLY/reference_stl/H_panadapt00.stl",
+    "sha256": "6a01ec0ad214a030d90705c5b46b5b5a6cebf01a2cc0bea41fd364d9b7e42e99",
+    "position_sha256": "0f728f975d973f8d5b44dcd9b00c6b0b30ad02b449220bcbe2f5eccc9643cbe1",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -18
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        47.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panadapt00",
+    "stl": "ASSEMBLY/reference_stl/W_panadapt00.stl",
+    "sha256": "39297b1178f7f4b6d17c02381b0402c7b5fc2616af2d73a96d48c0e7e08d287d",
+    "position_sha256": "4bed2d943e50d48ad4a06146ea1dac51cc71d99ef2988d9dddf359c38c165c37",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -18
+      ],
+      [
+        0,
+        1,
+        0,
+        -18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        52.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panadapt00",
+    "stl": "ASSEMBLY/reference_stl/N_panadapt00.stl",
+    "sha256": "481b4491e1af08e58f17bc6b6c0f00a5cc9b40bb12d4c9f6a4c4a2295b2a9cb0",
+    "position_sha256": "9b239192d100e01b345a1818563ec521f7f7655e5ee3419f781878f3c6f94402",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -18
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        50.099998474121094
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panadapt01",
+    "stl": "ASSEMBLY/reference_stl/H_panadapt01.stl",
+    "sha256": "f15dc45db7e55e030046b351fcf12fd317b9b152533ae39014fdc95d001d22d6",
+    "position_sha256": "7f56ee608a98d6ea401f71cf5537184105829eec6a36f13907f139f5913c5f15",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -18
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        47.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panadapt01",
+    "stl": "ASSEMBLY/reference_stl/W_panadapt01.stl",
+    "sha256": "f24d85d12fd01fca116361063ad3dc797f34bfa45311af5a03d58d58fb3ba4d0",
+    "position_sha256": "143a72a02d4b88b4cf3dc5403d9f28a5331f3d0e2cb5d80a597d83550c72e2df",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -18
+      ],
+      [
+        0,
+        1,
+        0,
+        18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        52.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panadapt01",
+    "stl": "ASSEMBLY/reference_stl/N_panadapt01.stl",
+    "sha256": "7a3c5a9bf957acb4fe16f2c123055b14758f188f7ab129f9ce12639d0c56e654",
+    "position_sha256": "4aa4abd71f5cdbedd7406175ba7889b4592409ff41a3ebb700c99a66d7f8fb27",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -18
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        50.099998474121094
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panadapt10",
+    "stl": "ASSEMBLY/reference_stl/H_panadapt10.stl",
+    "sha256": "747483ced773f226a79e6c5177a3ae065d131389722b7ab2e3f2e78ba9a27347",
+    "position_sha256": "7856a669265c10517ebfe196c9e53f2d8f0b9d334993044492f2b941c1a6224e",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        47.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panadapt10",
+    "stl": "ASSEMBLY/reference_stl/W_panadapt10.stl",
+    "sha256": "5ab401adc6343b13557843c268fdd25d0f00da4d545b1571c898fc1484796b35",
+    "position_sha256": "f3366a59eba801d3f6d5a6f94a86165bdf6eaa3c449152e549f9079aba07ab4d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        1,
+        0,
+        -18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        52.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panadapt10",
+    "stl": "ASSEMBLY/reference_stl/N_panadapt10.stl",
+    "sha256": "4bff6143fd8db7a08ee137d3ea4e2a848caac922b3e2e76078b79a4ea8aea44c",
+    "position_sha256": "e4e131157b45de6b98b17676bcedf282ffae9c69ae3e0b0b1b2f4b846707c15b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        50.099998474121094
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panadapt11",
+    "stl": "ASSEMBLY/reference_stl/H_panadapt11.stl",
+    "sha256": "8ddb8699ac0cbd8d4df3e481353757e14ff6dde45f02c3dffa6289aa7ccb52db",
+    "position_sha256": "7b8f63286a38d842b73b21d4471c9e4ebc44bc4c804ecd72e75247449f8eb528",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        47.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panadapt11",
+    "stl": "ASSEMBLY/reference_stl/W_panadapt11.stl",
+    "sha256": "27092dd9586accd277cd1a6f43c7a60bfeed6b7c0c4d1f777ecf6c1d70c150ab",
+    "position_sha256": "e0af36c5c2815e428324f7f1fcfda77945a88588be6e0dd46f4818d0fdb0f80c",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        1,
+        0,
+        18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        52.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panadapt11",
+    "stl": "ASSEMBLY/reference_stl/N_panadapt11.stl",
+    "sha256": "11084557b7d05de572586dbe139dbb22e24bf2cc6916e26ee7c4d2ab71a72844",
+    "position_sha256": "36fd5928abf93c4a6e61e61a61690bfaaa18e6680077aecd2b3802e0b767e035",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        50.099998474121094
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_panstop",
+    "stl": "ASSEMBLY/reference_stl/H_panstop.stl",
+    "sha256": "9d1f98845563ef6f3b04911333d7958de7cb990fa4cbed784babfacc440e93b1",
+    "position_sha256": "3833f1e5e1125d235a9dfbeff461e1175853e7971824d1bd70efe91a3c9aff86",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -65
+      ],
+      [
+        0,
+        0,
+        1,
+        28.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_panstop",
+    "stl": "ASSEMBLY/reference_stl/W_panstop.stl",
+    "sha256": "bff74e261bf3b194ff04db57145c3bcb509497549ce4035db99cf8431341f8a3",
+    "position_sha256": "d473725ea31b37100cc800e3fd6c51a9f71d5d1df6456a9953575abad9d24058",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -64.99999809265137
+      ],
+      [
+        0,
+        0,
+        1,
+        56.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_panstop",
+    "stl": "ASSEMBLY/reference_stl/N_panstop.stl",
+    "sha256": "f6da7c81c11426388051b8562ae0be69865f937a9c9d4a4cee38cd6c51b2f356",
+    "position_sha256": "6d9f74fce3fc5a71d74d356e35228bdb99df204fc6adcf85bf07c959d7cb625e",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -65
+      ],
+      [
+        0,
+        0,
+        1,
+        54.099998474121094
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "04_TILT_SERVO_UPRIGHT",
+    "stl": "STL/04_TILT_SERVO_UPRIGHT.stl",
+    "sha256": "02a7bfb4fe531a9459616ade83afd69f34bdb32c7a56c0f3020c9ff29af41fad",
+    "position_sha256": "5bec3526412c61ca64877ef4223bc02fcabf6a4f6300b869ace92e5190a0bfdc",
+    "matrix": [
+      [
+        0,
+        0,
+        -1,
+        -69.19999694824219
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        126
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 4684,
+    "visible": true
+  },
+  {
+    "id": "R_tilt_servo",
+    "stl": "ASSEMBLY/reference_stl/R_tilt_servo.stl",
+    "sha256": "244613fe0f3dd29e3e245329c5f97be12995fa8130d54def645cf59e0eb75dc4",
+    "position_sha256": "e17ebd5335cc9b6a3d012bbad2209ab14ae77d9ee7029e539f5076ebb490e72a",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -74.54999923706055
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        130
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 3588,
+    "visible": true
+  },
+  {
+    "id": "R_tilt_horn",
+    "stl": "ASSEMBLY/reference_stl/R_tilt_horn.stl",
+    "sha256": "978e407db354bd61beebc960af32c647feddb008428204aa249f4552a49e35fc",
+    "position_sha256": "4e84ab7847d1424340f5e75ac91b54ec8994eb1bc8d753989cb66f7d042182cf",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -54
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        154
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 4048,
+    "visible": true
+  },
+  {
+    "id": "H_tiltear00",
+    "stl": "ASSEMBLY/reference_stl/H_tiltear00.stl",
+    "sha256": "c12ea5697916febee4ae3f348ece42b28b31a22f7d4d5e3429e9e2e8cd406f6c",
+    "position_sha256": "a36399c78755a814629413385c47d84e6849a39f9820b32f472964ad2b40651b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -71.69999885559082
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        129.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_tiltear00",
+    "stl": "ASSEMBLY/reference_stl/W_tiltear00.stl",
+    "sha256": "a78bed7546f8bd6b488005442e39f922a6db2ac1a8d09038e5d2a431f8a0dd24",
+    "position_sha256": "20132f58ca3c1bb8a0faf955935a48b02b4a95f124e83fc31423e4d98b4f516f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -70.8499984741211
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        129
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_tiltear00",
+    "stl": "ASSEMBLY/reference_stl/N_tiltear00.stl",
+    "sha256": "8bcfb57b8e34fd962567e44453ebbe370c8befbee4c37b8a760a07ebebce0c78",
+    "position_sha256": "49f24de14ec772f272f1f417a971aadc1613b5329efe794c1f116def5fffde06",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -76.70000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        -5
+      ],
+      [
+        0,
+        0,
+        1,
+        129.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_tiltear01",
+    "stl": "ASSEMBLY/reference_stl/H_tiltear01.stl",
+    "sha256": "b265c86e156b595e2697154a827f724b98e5c275d0b5238d458c9e8b0c3828a1",
+    "position_sha256": "ff28faf9fd8d8048031609d8f059606f830653fb84d863b61fa4d43c2608b0f9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -71.69999885559082
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        129.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_tiltear01",
+    "stl": "ASSEMBLY/reference_stl/W_tiltear01.stl",
+    "sha256": "2e8a10d4a98e202fabbfbf56b21eb3b4695f01ea3fda0c1314cc296a745c3ed3",
+    "position_sha256": "def19f4d894101ae13372531897a39ad6e6ae1ab2d8b8d522e139e38dcdae06b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -70.8499984741211
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        129
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_tiltear01",
+    "stl": "ASSEMBLY/reference_stl/N_tiltear01.stl",
+    "sha256": "eed321721d339be32130be0d7888b9e445efaeecd211426e604368dd2ecf57d8",
+    "position_sha256": "53643f5bd8527be9cd807bbdfcf03c1e33bdaf0ce618ab78da48959c8e47fd8b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -76.70000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        1,
+        129.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_tiltear10",
+    "stl": "ASSEMBLY/reference_stl/H_tiltear10.stl",
+    "sha256": "c12ea5697916febee4ae3f348ece42b28b31a22f7d4d5e3429e9e2e8cd406f6c",
+    "position_sha256": "a36399c78755a814629413385c47d84e6849a39f9820b32f472964ad2b40651b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -71.69999885559082
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        178.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_tiltear10",
+    "stl": "ASSEMBLY/reference_stl/W_tiltear10.stl",
+    "sha256": "a78bed7546f8bd6b488005442e39f922a6db2ac1a8d09038e5d2a431f8a0dd24",
+    "position_sha256": "20132f58ca3c1bb8a0faf955935a48b02b4a95f124e83fc31423e4d98b4f516f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -70.8499984741211
+      ],
+      [
+        0,
+        1,
+        0,
+        -4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        178
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_tiltear10",
+    "stl": "ASSEMBLY/reference_stl/N_tiltear10.stl",
+    "sha256": "8bcfb57b8e34fd962567e44453ebbe370c8befbee4c37b8a760a07ebebce0c78",
+    "position_sha256": "49f24de14ec772f272f1f417a971aadc1613b5329efe794c1f116def5fffde06",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -76.70000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        -5
+      ],
+      [
+        0,
+        0,
+        1,
+        178.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_tiltear11",
+    "stl": "ASSEMBLY/reference_stl/H_tiltear11.stl",
+    "sha256": "b265c86e156b595e2697154a827f724b98e5c275d0b5238d458c9e8b0c3828a1",
+    "position_sha256": "ff28faf9fd8d8048031609d8f059606f830653fb84d863b61fa4d43c2608b0f9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -71.69999885559082
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        178.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_tiltear11",
+    "stl": "ASSEMBLY/reference_stl/W_tiltear11.stl",
+    "sha256": "2e8a10d4a98e202fabbfbf56b21eb3b4695f01ea3fda0c1314cc296a745c3ed3",
+    "position_sha256": "def19f4d894101ae13372531897a39ad6e6ae1ab2d8b8d522e139e38dcdae06b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -70.8499984741211
+      ],
+      [
+        0,
+        1,
+        0,
+        4.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        178
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_tiltear11",
+    "stl": "ASSEMBLY/reference_stl/N_tiltear11.stl",
+    "sha256": "eed321721d339be32130be0d7888b9e445efaeecd211426e604368dd2ecf57d8",
+    "position_sha256": "53643f5bd8527be9cd807bbdfcf03c1e33bdaf0ce618ab78da48959c8e47fd8b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -76.70000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        1,
+        178.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_leftfoot00",
+    "stl": "ASSEMBLY/reference_stl/H_leftfoot00.stl",
+    "sha256": "830e3f0ce20fcf61db24c697e4be12a0171f74f485691552889c880838f72067",
+    "position_sha256": "1aa0f1dd92ec3c2ab6b7eef9816abdacd90f7dccaaee33dd992f281d7a7cece3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -84
+      ],
+      [
+        0,
+        1,
+        0,
+        -16
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_leftfoot00",
+    "stl": "ASSEMBLY/reference_stl/W_leftfoot00.stl",
+    "sha256": "c6da96d59277d3d399a6402ed756f2cadc99d0672902a431a959211930099edc",
+    "position_sha256": "24863307b0223790ca8627e0e6b21a148696b93a3588d3c1e8edff59074ae26c",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -84
+      ],
+      [
+        0,
+        1,
+        0,
+        -16.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_leftfoot00",
+    "stl": "ASSEMBLY/reference_stl/N_leftfoot00.stl",
+    "sha256": "02a2f11936e8337ce300209393eb30de34cc1513e9099b04e136fbfb0f3a3626",
+    "position_sha256": "5023e5adee34447c4b94cf75b371c6646da55c3cecdcf50e1f0c0639bde37359",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -84
+      ],
+      [
+        0,
+        1,
+        0,
+        -16
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_leftfoot01",
+    "stl": "ASSEMBLY/reference_stl/H_leftfoot01.stl",
+    "sha256": "bf61390f1f89267d31f0b433fbd37c9241d3786eb853a9e7a4dd4370298d1730",
+    "position_sha256": "ba9d258383ba0c8176906db2a98bd042f3db4d056e941438a852dc9caae2e2c9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -84
+      ],
+      [
+        0,
+        1,
+        0,
+        16
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_leftfoot01",
+    "stl": "ASSEMBLY/reference_stl/W_leftfoot01.stl",
+    "sha256": "0a81c1722b5df2d389cbbfe6d4a0abfc5f23df7d95e4bf34b6cdb94c667c1835",
+    "position_sha256": "7caa1e2fc4ac5f3b09a296fb10453031431b49044b0f712d6cd91783ffe30b09",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -84
+      ],
+      [
+        0,
+        1,
+        0,
+        16.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_leftfoot01",
+    "stl": "ASSEMBLY/reference_stl/N_leftfoot01.stl",
+    "sha256": "98a0d8b7feba12cddcbbd7cb0e9b7f7e2dd0541841cf81e6e16efc4baa3529ab",
+    "position_sha256": "2b38bfedd3e50fdc1fe5d6fc066f8f1e464d1064b2383024db96572e09da06e2",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -84
+      ],
+      [
+        0,
+        1,
+        0,
+        16
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_leftfoot10",
+    "stl": "ASSEMBLY/reference_stl/H_leftfoot10.stl",
+    "sha256": "e66d222db430d0892265fd13ad1fca7faa993b4ca2daa60be076a6cb323ed3f1",
+    "position_sha256": "e201ee47933908242dda7bae87ec89df9078b1bc2dffab7583df955436c9b6a7",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -79.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -8.000000238418579
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_leftfoot10",
+    "stl": "ASSEMBLY/reference_stl/W_leftfoot10.stl",
+    "sha256": "8fed8dd2a6b4ad2a346b62c0d9b25a835cd07d667ba8c460c8e49711687b7a6f",
+    "position_sha256": "803b142d0078b48d3e2b28182258083c1c30519cd60c1864ed0dd9362625dac7",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -79.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -7.999999761581421
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_leftfoot10",
+    "stl": "ASSEMBLY/reference_stl/N_leftfoot10.stl",
+    "sha256": "639b45b3e085ecdcb6271fd49461686feda1c9d1ca5a556c44f0819e28f44fed",
+    "position_sha256": "d2a720e1ec9a55b8a23850b5f13d98d5fff78e161cf5c4b9103af35e5913c9ec",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -79.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -8
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_leftfoot11",
+    "stl": "ASSEMBLY/reference_stl/H_leftfoot11.stl",
+    "sha256": "eb98009fbdc84f05d32f9f3aa6140e18c8e63eb7b7b20d93ebdfea1279db934a",
+    "position_sha256": "8ed04eef9140afdfdaa92e139b50a01ff2dd526b525b9f6df3bad687fcb7262f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -79.5
+      ],
+      [
+        0,
+        1,
+        0,
+        8.000000238418579
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_leftfoot11",
+    "stl": "ASSEMBLY/reference_stl/W_leftfoot11.stl",
+    "sha256": "aa938446e47714442e78787030bbdbd70b13b8555eb5e5a41cb0377f119efa46",
+    "position_sha256": "c2dde2ad9e0656001afd9de0d60033bd16b56a6793973960429cc6cd0a89b631",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -79.5
+      ],
+      [
+        0,
+        1,
+        0,
+        7.999999761581421
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_leftfoot11",
+    "stl": "ASSEMBLY/reference_stl/N_leftfoot11.stl",
+    "sha256": "ea67785873004a8404e55ef8e844569da775e08cc5f1cbba9bbb98aba5570592",
+    "position_sha256": "409dba4aad74d60d523149a6bf5ea877504c536d9fa3bc157aede0435f4f34d1",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -79.5
+      ],
+      [
+        0,
+        1,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_tilt_horn_center",
+    "stl": "ASSEMBLY/reference_stl/H_tilt_horn_center.stl",
+    "sha256": "bb23e8e4666811e5e9691e9736c2fc37e119cf77dd4dcf1e0043f2e9ec7662d6",
+    "position_sha256": "644c575d3a9dc6ae232bcf191e6c8f76e643c408a07727de0a041fe0c7d3cec9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -53.5
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "08B_HORN_ADAPTER_TILT",
+    "stl": "STL/08B_HORN_ADAPTER_TILT.stl",
+    "sha256": "64dd2a14ff3c5839462cc0d36c7af52f5c06b4639303fa280ae5ffb662a5b772",
+    "position_sha256": "53efcbe75f06eef357f946408498934463adb90dde43d4b75a3d09d39c8b1184",
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        -51
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        167
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 4616,
+    "visible": true
+  },
+  {
+    "id": "H_tilthorn0",
+    "stl": "ASSEMBLY/reference_stl/H_tilthorn0.stl",
+    "sha256": "b55d4698fe8b002be89e718b14d8c060adde30647f200eb88f51ae5f69a0e39f",
+    "position_sha256": "c9ccc780626ff8c548d1e0f9c653a8efb9d2068d31675618714947af494c2c71",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -50.20000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        175.10000610351562
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "H_tilthorn1",
+    "stl": "ASSEMBLY/reference_stl/H_tilthorn1.stl",
+    "sha256": "b9cb1e8f768a49254e498d2e6564bb2e8319d212ebc88d6304b7b4872e05bd4c",
+    "position_sha256": "4b525a603c6166ce85bd2a98893fa1e1ea24b8eb45810f19803fac3a3336dee3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -50.20000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        1,
+        165.10000610351562
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "H_tilthorn2",
+    "stl": "ASSEMBLY/reference_stl/H_tilthorn2.stl",
+    "sha256": "9956e62000f25a0e3ab40a11a00aea2f278f9fccde006ec96ee16a951a3cb188",
+    "position_sha256": "060b1f5278a2265b9544793dc3811bfe6e98d7ef7b7d7f600603c7ea83cbba2a",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -50.20000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        155.10000610351562
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "H_tilthorn3",
+    "stl": "ASSEMBLY/reference_stl/H_tilthorn3.stl",
+    "sha256": "b9cb1e8f768a49254e498d2e6564bb2e8319d212ebc88d6304b7b4872e05bd4c",
+    "position_sha256": "4b525a603c6166ce85bd2a98893fa1e1ea24b8eb45810f19803fac3a3336dee3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -50.20000076293945
+      ],
+      [
+        0,
+        1,
+        0,
+        -10
+      ],
+      [
+        0,
+        0,
+        1,
+        165.10000610351562
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "03_TILT_CARRIER",
+    "stl": "STL/03_TILT_CARRIER.stl",
+    "sha256": "37125899a9c1762b307b98adec82b1309c18a20d1f19251a65481470f97b1911",
+    "position_sha256": "ac9e56bccb0985c526b581adc5cd36d335f93d0fc87e7dc699ad37f937f217e8",
+    "matrix": [
+      [
+        0,
+        1,
+        0,
+        10.5
+      ],
+      [
+        0,
+        0,
+        -1,
+        24
+      ],
+      [
+        -1,
+        0,
+        0,
+        161
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 8932,
+    "visible": true
+  },
+  {
+    "id": "H_cradle0",
+    "stl": "ASSEMBLY/reference_stl/H_cradle0.stl",
+    "sha256": "5e7b54a5dbdc733ce5381145b2a9655ad43bea43cbcddcfd83e671ad4efbb688",
+    "position_sha256": "b9c9bb443ba1627bf4c470c08076257a658e4c147e918df3701a4d8529ef29bf",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -47
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        146.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_cradle0",
+    "stl": "ASSEMBLY/reference_stl/W_cradle0.stl",
+    "sha256": "30daf2f2f2eeb4e17bb0e90a81afa7179a02e311222d8449196845e1767bd501",
+    "position_sha256": "3cdade739caa472b6444fcd93d10816db0ffd0a06533397eafaa3344291ec39a",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -51.25
+      ],
+      [
+        0,
+        1,
+        0,
+        -18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        145.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_cradle0",
+    "stl": "ASSEMBLY/reference_stl/N_cradle0.stl",
+    "sha256": "3e447985ad7e898cef66162c78619885d7de81ebbe9798e11fe8c460047431a2",
+    "position_sha256": "1903912a77bbb7fcf7c19a9f195c9572ca6775c3c94917034e9c849d76475fb5",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -43.39999961853027
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        146.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_cradle1",
+    "stl": "ASSEMBLY/reference_stl/H_cradle1.stl",
+    "sha256": "5e7b54a5dbdc733ce5381145b2a9655ad43bea43cbcddcfd83e671ad4efbb688",
+    "position_sha256": "b9c9bb443ba1627bf4c470c08076257a658e4c147e918df3701a4d8529ef29bf",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -47
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        182.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_cradle1",
+    "stl": "ASSEMBLY/reference_stl/W_cradle1.stl",
+    "sha256": "30daf2f2f2eeb4e17bb0e90a81afa7179a02e311222d8449196845e1767bd501",
+    "position_sha256": "3cdade739caa472b6444fcd93d10816db0ffd0a06533397eafaa3344291ec39a",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -51.25
+      ],
+      [
+        0,
+        1,
+        0,
+        -18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        181.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_cradle1",
+    "stl": "ASSEMBLY/reference_stl/N_cradle1.stl",
+    "sha256": "3e447985ad7e898cef66162c78619885d7de81ebbe9798e11fe8c460047431a2",
+    "position_sha256": "1903912a77bbb7fcf7c19a9f195c9572ca6775c3c94917034e9c849d76475fb5",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -43.39999961853027
+      ],
+      [
+        0,
+        1,
+        0,
+        -18
+      ],
+      [
+        0,
+        0,
+        1,
+        182.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_cradle2",
+    "stl": "ASSEMBLY/reference_stl/H_cradle2.stl",
+    "sha256": "b85d7917dbd9992287a626992549147ba4ca757d4394e477951095caac6a82d8",
+    "position_sha256": "fcb86555fc1fad550de85e993c4c162f3a43b398fd10833bc6eb9d0328528c38",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -47
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        146.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_cradle2",
+    "stl": "ASSEMBLY/reference_stl/W_cradle2.stl",
+    "sha256": "10512ef2bfc2f259422f17a04767e1b2765f678b6687b8db54cfb701571751c2",
+    "position_sha256": "d7e4f7d508b254ba2b49131ab5ec9315b27e271e647e76f3888010f0772e820d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -51.25
+      ],
+      [
+        0,
+        1,
+        0,
+        18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        145.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_cradle2",
+    "stl": "ASSEMBLY/reference_stl/N_cradle2.stl",
+    "sha256": "1a6d30b40f8cdfc9cde46a2c9f87efa448891d7370a19f9f7f06fa2338a7d179",
+    "position_sha256": "1103938e7a28f052b04cb1462bae20072d527450b91a36bfd199495628196851",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -43.39999961853027
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        146.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_cradle3",
+    "stl": "ASSEMBLY/reference_stl/H_cradle3.stl",
+    "sha256": "b85d7917dbd9992287a626992549147ba4ca757d4394e477951095caac6a82d8",
+    "position_sha256": "fcb86555fc1fad550de85e993c4c162f3a43b398fd10833bc6eb9d0328528c38",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -47
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        182.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_cradle3",
+    "stl": "ASSEMBLY/reference_stl/W_cradle3.stl",
+    "sha256": "10512ef2bfc2f259422f17a04767e1b2765f678b6687b8db54cfb701571751c2",
+    "position_sha256": "d7e4f7d508b254ba2b49131ab5ec9315b27e271e647e76f3888010f0772e820d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -51.25
+      ],
+      [
+        0,
+        1,
+        0,
+        18.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        181.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_cradle3",
+    "stl": "ASSEMBLY/reference_stl/N_cradle3.stl",
+    "sha256": "1a6d30b40f8cdfc9cde46a2c9f87efa448891d7370a19f9f7f06fa2338a7d179",
+    "position_sha256": "1103938e7a28f052b04cb1462bae20072d527450b91a36bfd199495628196851",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -43.39999961853027
+      ],
+      [
+        0,
+        1,
+        0,
+        18
+      ],
+      [
+        0,
+        0,
+        1,
+        182.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "07_TRUNNION",
+    "stl": "STL/07_TRUNNION.stl",
+    "sha256": "9aa2878f2ba8364e16d71d1ffd1180315921766b06c9b96ee9810f3412c784fc",
+    "position_sha256": "971be18664c278e7750a4f3dbe0e24ad6ceecfed23754dddada03c1d383b52c5",
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        68
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        172.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 3516,
+    "visible": true
+  },
+  {
+    "id": "H_trfl0",
+    "stl": "ASSEMBLY/reference_stl/H_trfl0.stl",
+    "sha256": "7374cf847456c3c32aaaa076ee211024e7b86eb867517d69e424caa2fe713a13",
+    "position_sha256": "9970868fa76a8c5ed8d021cbc6da4c9691fbbae733722ca41a8dec7f858f8180",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        65.30000114440918
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        155.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_trfl0",
+    "stl": "ASSEMBLY/reference_stl/W_trfl0.stl",
+    "sha256": "3225cb6ef170a62d323a86ffc4d5b1a3ec4da62621f5d17494a975f745572a3e",
+    "position_sha256": "d64bfc6e963279d49a4e45db3c6a9e542b8f70692c57e4c363201451890764db",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        61.75
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        154.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_trfl0",
+    "stl": "ASSEMBLY/reference_stl/N_trfl0.stl",
+    "sha256": "ee30a3323e076ca3731268ae203528f5553b36144d95763d39260830f0f30c70",
+    "position_sha256": "1c080e67ea8c6e41c511efc0d1019682cdce448a94b142671ff715179ff920e0",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        60.29999923706055
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        155.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_trfl1",
+    "stl": "ASSEMBLY/reference_stl/H_trfl1.stl",
+    "sha256": "7374cf847456c3c32aaaa076ee211024e7b86eb867517d69e424caa2fe713a13",
+    "position_sha256": "9970868fa76a8c5ed8d021cbc6da4c9691fbbae733722ca41a8dec7f858f8180",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        65.30000114440918
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        173.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_trfl1",
+    "stl": "ASSEMBLY/reference_stl/W_trfl1.stl",
+    "sha256": "3225cb6ef170a62d323a86ffc4d5b1a3ec4da62621f5d17494a975f745572a3e",
+    "position_sha256": "d64bfc6e963279d49a4e45db3c6a9e542b8f70692c57e4c363201451890764db",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        61.75
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        172.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_trfl1",
+    "stl": "ASSEMBLY/reference_stl/N_trfl1.stl",
+    "sha256": "ee30a3323e076ca3731268ae203528f5553b36144d95763d39260830f0f30c70",
+    "position_sha256": "1c080e67ea8c6e41c511efc0d1019682cdce448a94b142671ff715179ff920e0",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        60.29999923706055
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        173.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_stub_core",
+    "stl": "ASSEMBLY/reference_stl/H_stub_core.stl",
+    "sha256": "2b3170c32a24dc337d3b89d8337dbce039e0f75fce0c477ed760711e14166dc1",
+    "position_sha256": "26ecbd4b12b5d3467b65954651ccbb3d808449c7c431451b4b2196c68e9554ed",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        77.5
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_stub_core",
+    "stl": "ASSEMBLY/reference_stl/W_stub_core.stl",
+    "sha256": "15a4be860ce7176029da26f9b79ae6fd01e46e493d594e4868abcb97f0d43aaa",
+    "position_sha256": "45ef3042cc6920ffefd360733ea33d9503873ebd3033f9e3a8a95bb26113b503",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        75.25
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        161
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2016,
+    "visible": true
+  },
+  {
+    "id": "N_stub_core",
+    "stl": "ASSEMBLY/reference_stl/N_stub_core.stl",
+    "sha256": "2316a39f35635a350e7fc2d34633ea738989d10cf4a3d37b49732aa394064728",
+    "position_sha256": "775b88e7b42c53b49a2801e05bbd5067e9a2c91549a8f6d61f2e04bc659a55db",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        91
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "05_PASSIVE_UPRIGHT",
+    "stl": "STL/05_PASSIVE_UPRIGHT.stl",
+    "sha256": "66a74a357fccad48934f5e14b262e58d0b38ffb95825c8a33f1e4ef6b7237bd5",
+    "position_sha256": "284636aef7d14c58a565cb1c38f2674480b2f475c307476ce272a50f07eca58a",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        79
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        63
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 3504,
+    "visible": true
+  },
+  {
+    "id": "H_rightfoot00",
+    "stl": "ASSEMBLY/reference_stl/H_rightfoot00.stl",
+    "sha256": "68f6cf0136879f29731e0cbc129ffad69d4acd4fe341a58167198d7f78647594",
+    "position_sha256": "80201bc5675e82e76855de4e99a20ba83ae0d7cbcd39c9f8c213faff3643ade5",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        71.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -20
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_rightfoot00",
+    "stl": "ASSEMBLY/reference_stl/W_rightfoot00.stl",
+    "sha256": "7c78e8c7fcbf46290ad0be940470cca437909b9ff28bfd3f5bece816de0ac3ab",
+    "position_sha256": "e16a3cef183fa54f54a4829b9ec23c96646fad5cbf776fe9d7eccac877ac0a06",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        71.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -20
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_rightfoot00",
+    "stl": "ASSEMBLY/reference_stl/N_rightfoot00.stl",
+    "sha256": "a911d6a8a6ac273fbdb6532d112490eba31deb279895e22b5f6f5357d35e7757",
+    "position_sha256": "d920a6bd2b504ef83a6dc10a3370d984a9a89296ef1cda01dadd0a1a6228d5d3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        71.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -20
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_rightfoot01",
+    "stl": "ASSEMBLY/reference_stl/H_rightfoot01.stl",
+    "sha256": "68f6cf0136879f29731e0cbc129ffad69d4acd4fe341a58167198d7f78647594",
+    "position_sha256": "80201bc5675e82e76855de4e99a20ba83ae0d7cbcd39c9f8c213faff3643ade5",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        71.5
+      ],
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_rightfoot01",
+    "stl": "ASSEMBLY/reference_stl/W_rightfoot01.stl",
+    "sha256": "7c78e8c7fcbf46290ad0be940470cca437909b9ff28bfd3f5bece816de0ac3ab",
+    "position_sha256": "e16a3cef183fa54f54a4829b9ec23c96646fad5cbf776fe9d7eccac877ac0a06",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        71.5
+      ],
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_rightfoot01",
+    "stl": "ASSEMBLY/reference_stl/N_rightfoot01.stl",
+    "sha256": "a911d6a8a6ac273fbdb6532d112490eba31deb279895e22b5f6f5357d35e7757",
+    "position_sha256": "d920a6bd2b504ef83a6dc10a3370d984a9a89296ef1cda01dadd0a1a6228d5d3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        71.5
+      ],
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_rightfoot10",
+    "stl": "ASSEMBLY/reference_stl/H_rightfoot10.stl",
+    "sha256": "68f6cf0136879f29731e0cbc129ffad69d4acd4fe341a58167198d7f78647594",
+    "position_sha256": "80201bc5675e82e76855de4e99a20ba83ae0d7cbcd39c9f8c213faff3643ade5",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        86.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -20
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_rightfoot10",
+    "stl": "ASSEMBLY/reference_stl/W_rightfoot10.stl",
+    "sha256": "7c78e8c7fcbf46290ad0be940470cca437909b9ff28bfd3f5bece816de0ac3ab",
+    "position_sha256": "e16a3cef183fa54f54a4829b9ec23c96646fad5cbf776fe9d7eccac877ac0a06",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        86.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -20
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_rightfoot10",
+    "stl": "ASSEMBLY/reference_stl/N_rightfoot10.stl",
+    "sha256": "a911d6a8a6ac273fbdb6532d112490eba31deb279895e22b5f6f5357d35e7757",
+    "position_sha256": "d920a6bd2b504ef83a6dc10a3370d984a9a89296ef1cda01dadd0a1a6228d5d3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        86.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -20
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_rightfoot11",
+    "stl": "ASSEMBLY/reference_stl/H_rightfoot11.stl",
+    "sha256": "68f6cf0136879f29731e0cbc129ffad69d4acd4fe341a58167198d7f78647594",
+    "position_sha256": "80201bc5675e82e76855de4e99a20ba83ae0d7cbcd39c9f8c213faff3643ade5",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        86.5
+      ],
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        1,
+        55.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_rightfoot11",
+    "stl": "ASSEMBLY/reference_stl/W_rightfoot11.stl",
+    "sha256": "7c78e8c7fcbf46290ad0be940470cca437909b9ff28bfd3f5bece816de0ac3ab",
+    "position_sha256": "e16a3cef183fa54f54a4829b9ec23c96646fad5cbf776fe9d7eccac877ac0a06",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        86.5
+      ],
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        1,
+        69
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_rightfoot11",
+    "stl": "ASSEMBLY/reference_stl/N_rightfoot11.stl",
+    "sha256": "a911d6a8a6ac273fbdb6532d112490eba31deb279895e22b5f6f5357d35e7757",
+    "position_sha256": "d920a6bd2b504ef83a6dc10a3370d984a9a89296ef1cda01dadd0a1a6228d5d3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        86.5
+      ],
+      [
+        0,
+        1,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        1,
+        57
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "06_BUSHING_CARTRIDGE",
+    "stl": "STL/06_BUSHING_CARTRIDGE.stl",
+    "sha256": "5ce272def54d53973932d5d39c18a0e25a390af5f34129e51f0e6f3da1901c21",
+    "position_sha256": "9d430439eff20f8caea5e01092545301bc8e280807bed2aeb50ab7bb1e5ba9bb",
+    "matrix": [
+      [
+        0,
+        0,
+        -1,
+        85
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        167
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 2040,
+    "visible": true
+  },
+  {
+    "id": "H_bush0",
+    "stl": "ASSEMBLY/reference_stl/H_bush0.stl",
+    "sha256": "93b149461a34f015fae4a16aa2b3aceb1e6f53c69d4e7700bee88cbe09a8c168",
+    "position_sha256": "1f0d50c5786a87445fcfdb236044980305a6f60b9c2bfe656902efe611d388a0",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        82
+      ],
+      [
+        0,
+        1,
+        0,
+        -14
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_bush0",
+    "stl": "ASSEMBLY/reference_stl/W_bush0.stl",
+    "sha256": "758c8ef2d7cb19aa6d0dc60dc27cb0c0f9c19930d09d76cef456b34467456045",
+    "position_sha256": "b606231463ac2524dbb0c3f1779ec64e1a9ab58ce8d9fc105e6080ebbd7c9fe7",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        85.25
+      ],
+      [
+        0,
+        1,
+        0,
+        -14.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        163.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_bush0",
+    "stl": "ASSEMBLY/reference_stl/N_bush0.stl",
+    "sha256": "f6b4bf7a98d21351b7eeb9ea0a91adb3615be0a7787e91a7853be86f511b82a5",
+    "position_sha256": "d022a211ef7b67229ea11ad5538358e7a68f33baeb28d062dbc23976eb485b3f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        77.89999771118164
+      ],
+      [
+        0,
+        1,
+        0,
+        -14
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_bush1",
+    "stl": "ASSEMBLY/reference_stl/H_bush1.stl",
+    "sha256": "681664701121094c81018c3725ede875cbc0964113485ad7f9674e1aff03d1d6",
+    "position_sha256": "0890c4f6a00fcd5a8cf47d594361769f48ad393e0007cd5ccd4a046f03dcd6d3",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        82
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_bush1",
+    "stl": "ASSEMBLY/reference_stl/W_bush1.stl",
+    "sha256": "cbe9dce84152d8352f5d9629bc74a22551d4afca07b1d74e2172c6e3a9d28b6b",
+    "position_sha256": "65a03ea2524ebdeb455f56615b1f85a35204f56cb5ac3f33d90d0922dfdb8e1f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        85.25
+      ],
+      [
+        0,
+        1,
+        0,
+        14.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        163.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_bush1",
+    "stl": "ASSEMBLY/reference_stl/N_bush1.stl",
+    "sha256": "c3ff5a0f3c550d218a3afe7cf3bd830f81f59e30bc50242af6efbe964808b5c5",
+    "position_sha256": "48aa4c645f5f9e32da6f507ad2df3404bc08977cf4a98844b3ebe82135414e8e",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        77.89999771118164
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        164.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "09_CLAMP_ADAPTER",
+    "stl": "STL/09_CLAMP_ADAPTER.stl",
+    "sha256": "a4891f3f095ba73a87e92a4ec1c8cd4aa8d177dbd3ca1464687fa1684874de83",
+    "position_sha256": "99474514abddd3b8af0183e7daaeef4d025aafd62e4a24cbcdc122015caba963",
+    "matrix": [
+      [
+        0,
+        -1,
+        0,
+        61.5
+      ],
+      [
+        0,
+        0,
+        1,
+        -26
+      ],
+      [
+        -1,
+        0,
+        0,
+        129
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 3232,
+    "visible": true
+  },
+  {
+    "id": "10_CLAMP_BACKING_PLATE",
+    "stl": "STL/10_CLAMP_BACKING_PLATE.stl",
+    "sha256": "e7c97ec9a4bfcc5121fe96d7f12e339dcefe95803adef031932e0c4a2a2eb7aa",
+    "position_sha256": "8705e973bacd4952d04d483e7669e4b0495afd1642193ebc85ca3483e7c52b93",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        61.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -6
+      ],
+      [
+        0,
+        0,
+        1,
+        107
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1028,
+    "visible": true
+  },
+  {
+    "id": "12_CLAMP_ANTIROTATION_SHIM",
+    "stl": "STL/12_CLAMP_ANTIROTATION_SHIM.stl",
+    "sha256": "32892a6c2a4d9c55820d2cea1f83e005ef1da918df912d1de089e2121bf30691",
+    "position_sha256": "8b52a119d6382524c29695c1c5d1d5f9c618fefd65b7a0503771d8cc6b489899",
+    "matrix": [
+      [
+        0,
+        0,
+        1,
+        50
+      ],
+      [
+        0,
+        1,
+        0,
+        -8
+      ],
+      [
+        -1,
+        0,
+        0,
+        131.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 26,
+    "visible": true
+  },
+  {
+    "id": "H_hanger0",
+    "stl": "ASSEMBLY/reference_stl/H_hanger0.stl",
+    "sha256": "9f577a197f812488fc6a40bd1b99013153e8831a9d7799c9d9d86c670f760761",
+    "position_sha256": "87d80a30eeaa0bd1ce818e22cdb8489e9b61ad0f5c728dae2f9f88ec3ee65270",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        61.69999885559082
+      ],
+      [
+        0,
+        1,
+        0,
+        -17
+      ],
+      [
+        0,
+        0,
+        1,
+        132.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "N_hanger0",
+    "stl": "ASSEMBLY/reference_stl/N_hanger0.stl",
+    "sha256": "b2d51bf92b66c976146a5f13c745b42ca1764d61c03f9dc79b2ca4da09c47e37",
+    "position_sha256": "79c315ef1faf774253a08214743dc082738e03a6eabdced3a091a0c0d22396cc",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        66.60000228881836
+      ],
+      [
+        0,
+        1,
+        0,
+        -17
+      ],
+      [
+        0,
+        0,
+        1,
+        132.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_hanger1",
+    "stl": "ASSEMBLY/reference_stl/H_hanger1.stl",
+    "sha256": "c1890b89199906e45dbee3e41f6b2a5d398202bf57330e45837ecf874cbd72af",
+    "position_sha256": "96ae5639dce997e8f8852615955f6ba6ae2bc2a136d1046caaf1b13a2cd64f4d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        61.69999885559082
+      ],
+      [
+        0,
+        1,
+        0,
+        -1.9999998807907104
+      ],
+      [
+        0,
+        0,
+        1,
+        132.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "N_hanger1",
+    "stl": "ASSEMBLY/reference_stl/N_hanger1.stl",
+    "sha256": "4771b2bc8ac4521d3f9bb57917fd572a04f21ff36e7a0c6a2d3b09638fc1cd9d",
+    "position_sha256": "5751e86bbf97adffac4fb0359c634a4c7b4deede1677d55313df7b5644acb81a",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        66.60000228881836
+      ],
+      [
+        0,
+        1,
+        0,
+        -2
+      ],
+      [
+        0,
+        0,
+        1,
+        132.25
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_clamp_m4",
+    "stl": "ASSEMBLY/reference_stl/H_clamp_m4.stl",
+    "sha256": "adca7dff5c3260ade620f0e364807dac35784c593a9a5387245df20ea210ccda",
+    "position_sha256": "31925960dae867df2aa07b178b5083fb23de88fadae921334bcc34a14944adaf",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        64
+      ],
+      [
+        0,
+        1,
+        0,
+        -7.999999761581421
+      ],
+      [
+        0,
+        0,
+        1,
+        102.19999694824219
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_clamp_m4",
+    "stl": "ASSEMBLY/reference_stl/W_clamp_m4.stl",
+    "sha256": "30761d0b6929d313c636be17e0e04dcead677b0c811733b7dbb28aca2a22d65b",
+    "position_sha256": "5e7ba3c44ea210ea0e59555820dea129dcc38e081f7714ff6fb773ef1e333d04",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        64
+      ],
+      [
+        0,
+        1,
+        0,
+        -7.999999761581421
+      ],
+      [
+        0,
+        0,
+        1,
+        106.19999694824219
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_clamp_m4",
+    "stl": "ASSEMBLY/reference_stl/N_clamp_m4.stl",
+    "sha256": "6a67a32280bbcdf3a0f5441205848adf6b97de01036de0e4e8486f9fd063febe",
+    "position_sha256": "a7ca641893dedd072a9dbb0e658dc02f38859f2915e846cc4a87850c3b4308be",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        64
+      ],
+      [
+        0,
+        1,
+        0,
+        -8
+      ],
+      [
+        0,
+        0,
+        1,
+        120.5999984741211
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_clampkey",
+    "stl": "ASSEMBLY/reference_stl/H_clampkey.stl",
+    "sha256": "4545d05b377de92fcc10095e83be538268b777ddb2530c8eb654295de884beba",
+    "position_sha256": "b8359efece7e1338297dd8c813580f8a5b595783f5e024c698b3574a059d63f9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        66.5
+      ],
+      [
+        0,
+        1,
+        0,
+        9.500000238418579
+      ],
+      [
+        0,
+        0,
+        1,
+        103.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_clampkey",
+    "stl": "ASSEMBLY/reference_stl/W_clampkey.stl",
+    "sha256": "c482fb11b6017c9f33c3fb35362e766560e131e48e7d7d4d2237eebbbcd673a1",
+    "position_sha256": "45331cd9fa51e731e3ee5904101dcbccb9690fa33116414ed2e269a9ac67e22d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        66.5
+      ],
+      [
+        0,
+        1,
+        0,
+        9.499999761581421
+      ],
+      [
+        0,
+        0,
+        1,
+        106.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_clampkey",
+    "stl": "ASSEMBLY/reference_stl/N_clampkey.stl",
+    "sha256": "f01d4bf329dbb5fc1729fa2897d8aa2bae823a75901e903847fadfc6b1a11a2b",
+    "position_sha256": "3f6d023b62bb054fc060b4ab931f761ece01a70789fe276959b97135dfc596a6",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        66.49999809265137
+      ],
+      [
+        0,
+        1,
+        0,
+        9.5
+      ],
+      [
+        0,
+        0,
+        1,
+        121.4000015258789
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "11_LASER_MOUNT",
+    "stl": "STL/11_LASER_MOUNT.stl",
+    "sha256": "f70ae64e8f78fdeb2e3397589137d6d8bfda7cc12e231f21b1169d9a557d5875",
+    "position_sha256": "38d9f8883ee1d4d583a62c1c9fb480c91d3ebd1bda10f485269f8b0ce2168c9f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        1,
+        0,
+        19
+      ],
+      [
+        0,
+        0,
+        1,
+        161
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1104,
+    "visible": true
+  },
+  {
+    "id": "H_laser0",
+    "stl": "ASSEMBLY/reference_stl/H_laser0.stl",
+    "sha256": "7b05b96ae1e0259e4fbfa874bcc0c409445fe48d4739a61598a303e6e9283679",
+    "position_sha256": "444a57bba11648caf05082f108d052eccfcc51174d6bc8e1e89151de18f8ec70",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        139.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_laser0",
+    "stl": "ASSEMBLY/reference_stl/W_laser0.stl",
+    "sha256": "bff0c052a557e4df4798a7e21aaa180ad62457d899f6aed9a1d300a4db3ad606",
+    "position_sha256": "3d91d8608d1878374bce90e0341b2caa792f89d94d705fb6491594b3a224e1a9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        0,
+        14.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        164
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_laser0",
+    "stl": "ASSEMBLY/reference_stl/N_laser0.stl",
+    "sha256": "7c3d53906c887e6cbcbedbd8ec51b5cb84725a0e2d23f1eeb474f726e930d5cb",
+    "position_sha256": "60a9393e2e04eb41bf5982ae08fda3c5a3abff5801fc5edbfaf6e6d04ec5a726",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        141
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "H_laser1",
+    "stl": "ASSEMBLY/reference_stl/H_laser1.stl",
+    "sha256": "5380b348b1705c8fcfb73ee82ff250344f436c26604a635427ed9405241ec80a",
+    "position_sha256": "c48181af00c3ecc015ce773268d63e19b5befc2b6dbee29dde459bd6ad2d9957",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        27
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        139.5
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1508,
+    "visible": true
+  },
+  {
+    "id": "W_laser1",
+    "stl": "ASSEMBLY/reference_stl/W_laser1.stl",
+    "sha256": "a3b848991ea4dbf27d71f724a6b722a6174962e3e2e05bae1c8f10fc33b653da",
+    "position_sha256": "7483c1bf0710f2015b5b5b0116ae8c2a63b6cd40a0ff421daf20fa792424eadf",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        27
+      ],
+      [
+        0,
+        1,
+        0,
+        14.000000476837158
+      ],
+      [
+        0,
+        0,
+        1,
+        164
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 1008,
+    "visible": true
+  },
+  {
+    "id": "N_laser1",
+    "stl": "ASSEMBLY/reference_stl/N_laser1.stl",
+    "sha256": "cb6fbfbd7daf29da1a9a706a424600532f3ffaa20289b598c558c075a69f3e44",
+    "position_sha256": "afb7a1f4b8a769d2993846508b528d9ad2706ad6ef715549b47435ce4819d9aa",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        27
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        141
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 528,
+    "visible": true
+  },
+  {
+    "id": "R_laser_module",
+    "stl": "ASSEMBLY/reference_stl/R_laser_module.stl",
+    "sha256": "c96ff0c7e4fcc2daf73236098a67d1b5880b2d1dc548b3509711247ee3e8577b",
+    "position_sha256": "bfecc7ddfab51d687df999afadb9d84cf6854594c7bcc0596347a641624f051b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        1,
+        0,
+        21
+      ],
+      [
+        0,
+        0,
+        1,
+        168.24264526367188
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 500,
+    "visible": true
+  },
+  {
+    "id": "R_laser_aperture",
+    "stl": "ASSEMBLY/reference_stl/R_laser_aperture.stl",
+    "sha256": "729e2854b7f541df902e5ca5e5937c81f36999c3af1a0ec9aaa08000dbf549f2",
+    "position_sha256": "bb048b50d0d440d9871c6c2610dc106155eaf0c8f4cc8ba0b2d5e3836f47f5ff",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        16.000000476837158
+      ],
+      [
+        0,
+        1,
+        0,
+        32.20000076293945
+      ],
+      [
+        0,
+        0,
+        1,
+        169.5426483154297
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 500,
+    "visible": true
+  },
+  {
+    "id": "R_laser_tie0",
+    "stl": "ASSEMBLY/reference_stl/R_laser_tie0.stl",
+    "sha256": "3859c388755bb2a38fd9c8cb1d4c5e70a341997fe645ec1e22c54740b52eb932",
+    "position_sha256": "a3dbf6aa7bfb872de258866c1d5c8882efdbd7a78f186d65e59f02480419a0fb",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        1,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        164.6999969482422
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 88,
+    "visible": true
+  },
+  {
+    "id": "R_laser_tie1",
+    "stl": "ASSEMBLY/reference_stl/R_laser_tie1.stl",
+    "sha256": "3859c388755bb2a38fd9c8cb1d4c5e70a341997fe645ec1e22c54740b52eb932",
+    "position_sha256": "a3dbf6aa7bfb872de258866c1d5c8882efdbd7a78f186d65e59f02480419a0fb",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        1,
+        0,
+        28
+      ],
+      [
+        0,
+        0,
+        1,
+        164.6999969482422
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 88,
+    "visible": true
+  },
+  {
+    "id": "R_phone",
+    "stl": "ASSEMBLY/reference_stl/R_phone.stl",
+    "sha256": "e8c812ab28feacb720c2616e7a6b39f0a4fc3787bd8dc76068005944bce43409",
+    "position_sha256": "700143ed2e26dd4eeb0e903a703ec38c1e80acc5bbdcb0e70ab22e1fbd44f6a8",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        -9.985000133514404
+      ],
+      [
+        0,
+        0,
+        1,
+        85.42500305175781
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 12,
+    "visible": true
+  },
+  {
+    "id": "R_screen",
+    "stl": "ASSEMBLY/reference_stl/R_screen.stl",
+    "sha256": "6ef76d344f50f05cfbc3037bcc051baca7dfc329de3adee00ccf8413d32c500e",
+    "position_sha256": "804a258d1c71f8037cc1724bf582ce10d24c733becb57e1161299ee561c4e631",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        -14.12000036239624
+      ],
+      [
+        0,
+        0,
+        1,
+        91.42500305175781
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 12,
+    "visible": true
+  },
+  {
+    "id": "R_clamp_keepout",
+    "stl": "ASSEMBLY/reference_stl/R_clamp_keepout.stl",
+    "sha256": "fb20a1a94327939c64d5b8aba288be03905b5e96735a560ace7aaef652393fdc",
+    "position_sha256": "0c13b6ce52adfb7b9ffef53841f1aa22e79cbaa48d538db6994553620ca92119",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        -9
+      ],
+      [
+        0,
+        0,
+        1,
+        96
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 28,
+    "visible": true
+  },
+  {
+    "id": "R_clamp_lug",
+    "stl": "ASSEMBLY/reference_stl/R_clamp_lug.stl",
+    "sha256": "adceda6082628e5fbc2720b4bc624cd5f69f8a49dbf55ee66e300137b0952858",
+    "position_sha256": "a4a923c4246c16193d0b4e99e6e9a73af6c78b5fb0fa78e3bb4ae2af924d4983",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        61.262495040893555
+      ],
+      [
+        0,
+        1,
+        0,
+        -12.15047413110733
+      ],
+      [
+        0,
+        0,
+        1,
+        112
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 900,
+    "visible": true
+  },
+  {
+    "id": "R_usb_plug",
+    "stl": "ASSEMBLY/reference_stl/R_usb_plug.stl",
+    "sha256": "b82b254a11a1d63ec7cd5c98b2d2a84c25d9239b22883a4c407c67f0b246d52c",
+    "position_sha256": "c33650a556024bfb6eae0b849da44cf6e6191ca7d9beb5c593801ea45a543e4b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        -9.984999895095825
+      ],
+      [
+        0,
+        0,
+        1,
+        71.42500305175781
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 12,
+    "visible": true
+  },
+  {
+    "id": "R_esp32_pads",
+    "stl": "ASSEMBLY/reference_stl/R_esp32_pads.stl",
+    "sha256": "ada899a44426fc45e463cf669b0872ed0ac0c0e5463cb2ff577e45bb92f11cfd",
+    "position_sha256": "243aebd5b05887ec06f51aa9e5c6170112ed1543036f83a629ca12ebc09dd60f",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        45
+      ],
+      [
+        0,
+        1,
+        0,
+        -52
+      ],
+      [
+        0,
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 24,
+    "visible": true
+  },
+  {
+    "id": "R_esp32_board",
+    "stl": "ASSEMBLY/reference_stl/R_esp32_board.stl",
+    "sha256": "6a08141d3e54a5175bf88ad1edce62b79d3453739e2c676e5a0f020ec07b6466",
+    "position_sha256": "6223769f8ae9437f4e135b0e5a533568c65db9a7b7195a199ce727d1d9f628b1",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        45
+      ],
+      [
+        0,
+        1,
+        0,
+        -52
+      ],
+      [
+        0,
+        0,
+        1,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 12,
+    "visible": true
+  },
+  {
+    "id": "R_esp32_components",
+    "stl": "ASSEMBLY/reference_stl/R_esp32_components.stl",
+    "sha256": "3ee54f4df724b215b0d7db4a65ee810e5ff198b53a13c983a1b6341f70bf9d99",
+    "position_sha256": "bb99817b061604779f481b3e3c4d6a5bc362074d197ff96688844b9218ee0245",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        39.75
+      ],
+      [
+        0,
+        1,
+        0,
+        -52
+      ],
+      [
+        0,
+        0,
+        1,
+        11.600000381469727
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 36,
+    "visible": true
+  },
+  {
+    "id": "R_usb_cable",
+    "stl": "ASSEMBLY/reference_stl/R_usb_cable.stl",
+    "sha256": "36484f4c26108a2e84352ef1994a96db3f0881d24f11607e15fdc6b2c89eb9a2",
+    "position_sha256": "6db6aaebae36e3df4f2290f8a8c7300956ecab57372be01dbac92a44330547e9",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        60.98767018318176
+      ],
+      [
+        0,
+        1,
+        0,
+        -69.83534717559814
+      ],
+      [
+        0,
+        0,
+        1,
+        8.00039291381836
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 16452,
+    "visible": true
+  },
+  {
+    "id": "R_tilt_wire",
+    "stl": "ASSEMBLY/reference_stl/R_tilt_wire.stl",
+    "sha256": "abf82b7616ab646bff1c85a98de52c9202ddcce7e11ee2a5fdfff772f077e4bc",
+    "position_sha256": "3114aef2e21564b89ad757bd142fcfbe6c05c6cbf7f9e62f6b5727bf4685b253",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        3.595470428466797
+      ],
+      [
+        0,
+        1,
+        0,
+        -52.98344701528549
+      ],
+      [
+        0,
+        0,
+        1,
+        10.16466236114502
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 11852,
+    "visible": true
+  },
+  {
+    "id": "R_pan_wire",
+    "stl": "ASSEMBLY/reference_stl/R_pan_wire.stl",
+    "sha256": "b5c784472eab12aafcbdb99a27ebd6c34898318cabe1f9571e9d1d052b36a73f",
+    "position_sha256": "2c1cd2602b24497dc0bff6d8393b1679dfa52041286948dad6d9eff62dbf619c",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        -13.507347106933594
+      ],
+      [
+        0,
+        1,
+        0,
+        -24.493631720542908
+      ],
+      [
+        0,
+        0,
+        1,
+        9.800000190734863
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 11426,
+    "visible": true
+  },
+  {
+    "id": "R_power_lead",
+    "stl": "ASSEMBLY/reference_stl/R_power_lead.stl",
+    "sha256": "47a006b09a52f1066534ad511337042611fc0faa6c5c39d1c06eb9b12d3850ea",
+    "position_sha256": "bab502fce3d538d8eddde76778811be22f118e63ffb76e06592887059e1d846d",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        54.844839096069336
+      ],
+      [
+        0,
+        1,
+        0,
+        -78.35961532592773
+      ],
+      [
+        0,
+        0,
+        1,
+        8.154897689819336
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 11442,
+    "visible": true
+  },
+  {
+    "id": "R_laser_wire",
+    "stl": "ASSEMBLY/reference_stl/R_laser_wire.stl",
+    "sha256": "9ea6c2f2afb24db2d1b44b9bcd1f99b27f36e73bada87cbfbedfc4a169bd8d83",
+    "position_sha256": "33fb01c79199ed4dd6e101b51702589244004711a36f73211d12934cca21d223",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        39.31110143661499
+      ],
+      [
+        0,
+        1,
+        0,
+        -7.249999523162842
+      ],
+      [
+        0,
+        0,
+        1,
+        145.3786163330078
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 12824,
+    "visible": true
+  },
+  {
+    "id": "R_pcb_tie0",
+    "stl": "ASSEMBLY/reference_stl/R_pcb_tie0.stl",
+    "sha256": "38f3e4812e8cda5fc63dab2ab2c26a0b8a623bf97131eba2f69f1a50ef116cb7",
+    "position_sha256": "a21e5a2b7e8f70e85008c3098a009ae29ef6704118f8d4d643b40ca03d61831b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        30
+      ],
+      [
+        0,
+        1,
+        0,
+        -52
+      ],
+      [
+        0,
+        0,
+        1,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 32,
+    "visible": true
+  },
+  {
+    "id": "R_pcb_tie1",
+    "stl": "ASSEMBLY/reference_stl/R_pcb_tie1.stl",
+    "sha256": "38f3e4812e8cda5fc63dab2ab2c26a0b8a623bf97131eba2f69f1a50ef116cb7",
+    "position_sha256": "a21e5a2b7e8f70e85008c3098a009ae29ef6704118f8d4d643b40ca03d61831b",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        60
+      ],
+      [
+        0,
+        1,
+        0,
+        -52
+      ],
+      [
+        0,
+        0,
+        1,
+        -2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 32,
+    "visible": true
+  },
+  {
+    "id": "R_cable_anchor0",
+    "stl": "ASSEMBLY/reference_stl/R_cable_anchor0.stl",
+    "sha256": "f0b488999478602db8277639e07f200c8fbe38abf664f8e0c0b22e4c83d0376a",
+    "position_sha256": "838a68e7af4455b2ab0873288d0b5aab511ea9952853264512ebbc3f833150fc",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        65.5
+      ],
+      [
+        0,
+        1,
+        0,
+        -19.75
+      ],
+      [
+        0,
+        0,
+        1,
+        143.75
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 32,
+    "visible": true
+  },
+  {
+    "id": "R_cable_anchor1",
+    "stl": "ASSEMBLY/reference_stl/R_cable_anchor1.stl",
+    "sha256": "482ec6d8c1ba653eb39902a63d4f43ade0b2c758f76168bcf953f18a03601e48",
+    "position_sha256": "759072f4b3e47ec6440b41f821106fdc2d3f34456ccfcca93761749669826512",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        79
+      ],
+      [
+        0,
+        1,
+        0,
+        -27
+      ],
+      [
+        0,
+        0,
+        1,
+        106
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 32,
+    "visible": true
+  },
+  {
+    "id": "R_cable_anchor2",
+    "stl": "ASSEMBLY/reference_stl/R_cable_anchor2.stl",
+    "sha256": "b70d1abe018fccf882002c0d8b202c2b3b567abf9f9f716c3638804e0d9b73b2",
+    "position_sha256": "035211dee9b46761fc23a1a60fc21310e552fa8496da8e4e7c28add8ff5bffd7",
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        74
+      ],
+      [
+        0,
+        1,
+        0,
+        -72
+      ],
+      [
+        0,
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "triangles": 32,
+    "visible": true
+  }
+]

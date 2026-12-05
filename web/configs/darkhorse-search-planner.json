@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "campaign_prefix": "darkhorse-search-planner",
+  "description": "T1-C+ search planner study. Paired: every (cell, seed) runs every arm on identical physics (only cgt.cold_search differs; the pairing guard refuses anything else). Declared before running; the runner writes the expanded plan, with pre-run feasibility labels, before the first run.",
+  "base": { "profile": "PS26169_COMPLIANCE", "duration_s": 15, "realtime": false, "detector_smear_tolerance_px": 24, "tracker_policy": "cgt" },
+  "seed_sets": {
+    "dev": { "start": 70000, "count": { "default": 20 } },
+    "confirm": { "start": 90000, "count": { "default": 40 } }
+  },
+  "pre_run_feasibility": true,
+  "arms": {
+    "default": [
+      ["A_spiral", { "cgt": { "cold_search": "spiral" } }],
+      ["B_lawnmower", { "cgt": { "cold_search": "lawnmower" } }],
+      ["C_centred", { "cgt": { "cold_search": "centred" } }],
+      ["D_greedy", { "cgt": { "cold_search": "greedy" } }]
+    ]
+  },
+  "strata": [
+    { "name": "cold_nominal", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "size10", "patch": { "target": { "size_px": 10 } } } ] },
+    { "name": "cold_size", "motions": ["figure8", "random"], "cases": [
+      { "id": "size5", "patch": { "target": { "size_px": 5 } } },
+      { "id": "size20", "patch": { "target": { "size_px": 20 } } } ] },
+    { "name": "cold_slew10", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "slew10", "patch": { "pan_rate_deg_s": 10, "tilt_rate_deg_s": 10 } } ] },
+    { "name": "cold_jitter", "motions": ["linear", "figure8"], "cases": [
+      { "id": "J10", "patch": { "jitter_px_per_frame": 10 } } ] },
+    { "name": "cold_noise", "motions": ["linear", "figure8"], "cases": [
+      { "id": "gauss10", "patch": { "noise": { "type": "gaussian", "sigma": 10 } } } ] },
+    { "name": "cold_atmosphere", "motions": ["linear", "figure8"], "cases": [
+      { "id": "haze", "patch": { "atmosphere": "haze" } } ] },
+    { "name": "cold_platform", "motions": ["figure8"], "cases": [
+      { "id": "linear10", "patch": { "platform_motion": { "pattern": "linear", "amplitude_px_per_frame": 10 } } } ] },
+    { "name": "reacq", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "occ1", "patch": { "duration_s": 20, "occlusion": { "start_s": 10, "duration_s": 1 } } },
+      { "id": "occ3", "patch": { "duration_s": 20, "occlusion": { "start_s": 10, "duration_s": 3 } } },
+      { "id": "occ5", "patch": { "duration_s": 20, "occlusion": { "start_s": 10, "duration_s": 5 } } } ] },
+    { "name": "coverage", "motions": ["linear"], "cases": [
+      { "id": "hidden_slew5", "patch": { "occlusion": { "start_s": 0, "duration_s": 15 } } },
+      { "id": "hidden_slew10", "patch": { "pan_rate_deg_s": 10, "tilt_rate_deg_s": 10, "occlusion": { "start_s": 0, "duration_s": 15 } } } ] }
+  ],
+  "pre_registration": {
+    "question": "Does an FOV-aware, bounded search planner (B lawnmower, C uncertainty-centred, D mass-rate greedy) acquire or reacquire faster than the existing spiral (A), with no increase in false locks, no nominal degradation, no Tier-1 regression and no feasibility contradiction?",
+    "primary_endpoint": "Restricted mean acquisition time: per (cell, seed) pair, first-lock time capped at the run duration (never acquired = duration), difference arm - A, mean over all pairs of the cold_* strata, 95 % percentile bootstrap over pairs (2000 resamples, seed 26169). Improvement = interval entirely below 0.",
+    "secondary": [
+      "P(first lock within the run), P(first lock <= 2 s) (PS-16): paired differences, cold_* strata",
+      "Acquisition median and P95 per arm (never acquired counts as > duration)",
+      "Reacquisition (reacq occ3/occ5): recovery after the target reappears, pairs where both arms locked before the outage; paired difference arm - A. Improvement = interval entirely below 0",
+      "Coverage at 1/2/5/10 s and time-to-cover (coverage stratum), first-hit time, miss count, commands issued, commanded slew"
+    ],
+    "selection": "On dev seeds, among B, C, D, the candidate with the lowest primary-endpoint mean that satisfies every guard is the only one taken to confirmation. Ties: the simpler pattern (B, then C, then D).",
+    "guards": {
+      "false_locks": "Candidate wrong-target lock events <= A's (all cells), and all false-lock events per minute of TRACKING <= A's",
+      "nominal": "No resolved degradation in any cold_* cell group: paired truth-verified lock-retention % not lower with an interval excluding 0; for pairs where both arms acquired, paired mean tracking error and post-acquisition loss % not higher with an interval excluding 0",
+      "tier1": "Dark-Horse suite (incl. golden bit-identity and Tier-1 re-execution fixture), 15 legacy regression suites vs baseline, Tier-1 confirm-v2 recompute & verify: 0 differences",
+      "contradictions": "0 ENVELOPE_CONTRADICTION on PS rows and 0 search-row contradictions, every arm"
+    },
+    "clearly_beneficial_on_dev": "Selected candidate: primary interval entirely below 0 and every guard holds -> run the confirmation seed set (fresh, 40 per cell, all arms). Otherwise no confirmation run; keep the spiral.",
+    "promotion": "Promote (make cold_search default) only if, on confirmation seeds, the dev-selected candidate shows a measurable improvement (primary interval, or reacquisition interval, entirely below 0, and the other not resolved worse) and every guard holds. Otherwise KEEP THE EXISTING SPIRAL and document the negative result."
+  }
+}

@@ -1,0 +1,74 @@
+# Dark-Horse paired campaign — dist seeds
+
+Engine `fsoc-a92f8b9bd99727b1`; 34 cells; 680 runs; per-cell rates with 95 % Clopper–Pearson intervals; paired delta = mean over seeds of (arm − baseline) with a 95 % percentile bootstrap interval. SIMULATED.
+
+| Cell | Arm | Overall PASS | Acq ≤2 s | Err ≤10 px | Loss <5 % | Reacq ≤1 s | TV lock % (median) | False locks: wrong-target / pointing | Contradictions |
+|---|---|---|---|---|---|---|---|---|---|
+| nominal/linear/none | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| nominal/linear/none | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| nominal/figure8/none | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| nominal/figure8/none | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/linear/gauss10 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/gauss10 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/gauss20 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/gauss20 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/sp10-roi | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/sp10-roi | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/poisson1 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/linear/poisson1 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| noise/figure8/gauss10 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/figure8/gauss10 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/figure8/gauss20 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.2 | 0 / 0 | 0 |
+| noise/figure8/gauss20 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/figure8/sp10-roi | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/figure8/sp10-roi | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/figure8/poisson1 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| noise/figure8/poisson1 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| jitter/linear/J5 | baseline | 0/10 [0–31] | 10% | 0% | 0% | 33% | 22.4 | 0 / 0 | 0 |
+| jitter/linear/J5 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 97.0 | 0 / 0 | 0 |
+| jitter/linear/J10 | baseline | 0/10 [0–31] | 0% | 0% | 0% | 0% | 0.0 | 0 / 0 | 0 |
+| jitter/linear/J10 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 92.3 | 0 / 0 | 0 |
+| jitter/linear/J20 | baseline | 0/10 [0–31] | 0% | 0% | 0% | N/A | 0.0 | 0 / 0 | 0 |
+| jitter/linear/J20 | cgt | 0/10 [0–31] | 30% | 0% | 100% | N/A | 80.7 | 0 / 0 | 0 |
+| jitter/figure8/J5 | baseline | 0/10 [0–31] | 0% | 0% | 0% | 44% | 24.4 | 0 / 0 | 0 |
+| jitter/figure8/J5 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 96.8 | 0 / 0 | 0 |
+| jitter/figure8/J10 | baseline | 0/10 [0–31] | 0% | 0% | 0% | N/A | 0.0 | 0 / 0 | 0 |
+| jitter/figure8/J10 | cgt | 0/10 [0–31] | 90% | 0% | 100% | N/A | 90.4 | 0 / 0 | 0 |
+| jitter/figure8/J20 | baseline | 0/10 [0–31] | 0% | 0% | 0% | N/A | 0.0 | 0 / 0 | 0 |
+| jitter/figure8/J20 | cgt | 0/10 [0–31] | 20% | 0% | 100% | N/A | 79.1 | 0 / 0 | 0 |
+| platform/linear/linear5 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 96.7 | 0 / 0 | 0 |
+| platform/linear/linear5 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 96.4 | 0 / 0 | 0 |
+| platform/linear/linear10 | baseline | 0/10 [0–31] | 100% | 0% | 100% | N/A | 96.0 | 0 / 0 | 0 |
+| platform/linear/linear10 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 96.0 | 0 / 0 | 0 |
+| platform/linear/linear20 | baseline | 0/10 [0–31] | 100% | 0% | 0% | 100% | 82.4 | 0 / 20 | 0 |
+| platform/linear/linear20 | cgt | 0/10 [0–31] | 100% | 0% | 0% | 100% | 82.4 | 0 / 20 | 0 |
+| platform/figure8/linear5 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 96.4 | 0 / 0 | 0 |
+| platform/figure8/linear5 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 96.2 | 0 / 0 | 0 |
+| platform/figure8/linear10 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 95.8 | 0 / 0 | 0 |
+| platform/figure8/linear10 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 95.8 | 0 / 0 | 0 |
+| platform/figure8/linear20 | baseline | 0/10 [0–31] | 100% | 0% | 100% | N/A | 95.1 | 0 / 0 | 0 |
+| platform/figure8/linear20 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 95.1 | 0 / 0 | 0 |
+| vibration/linear/v0.25 | baseline | 0/10 [0–31] | 20% | 0% | 0% | 13% | 24.1 | 0 / 0 | 0 |
+| vibration/linear/v0.25 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 97.3 | 0 / 0 | 0 |
+| vibration/linear/v0.5 | baseline | 0/10 [0–31] | 0% | 0% | 0% | N/A | 0.0 | 0 / 0 | 0 |
+| vibration/linear/v0.5 | cgt | 0/10 [0–31] | 90% | 0% | 100% | N/A | 94.9 | 0 / 0 | 0 |
+| vibration/linear/v1.0 | baseline | 0/10 [0–31] | 0% | 0% | 0% | 0% | 0.0 | 0 / 0 | 0 |
+| vibration/linear/v1.0 | cgt | 0/10 [0–31] | 60% | 0% | 90% | N/A | 87.6 | 0 / 0 | 0 |
+| vibration/figure8/v0.25 | baseline | 0/10 [0–31] | 20% | 0% | 0% | 13% | 10.3 | 0 / 0 | 0 |
+| vibration/figure8/v0.25 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 96.6 | 0 / 0 | 0 |
+| vibration/figure8/v0.5 | baseline | 0/10 [0–31] | 0% | 0% | 0% | N/A | 0.0 | 0 / 0 | 0 |
+| vibration/figure8/v0.5 | cgt | 0/10 [0–31] | 80% | 0% | 100% | N/A | 94.6 | 0 / 0 | 0 |
+| vibration/figure8/v1.0 | baseline | 0/10 [0–31] | 0% | 0% | 0% | N/A | 0.0 | 0 / 0 | 0 |
+| vibration/figure8/v1.0 | cgt | 0/10 [0–31] | 60% | 0% | 100% | N/A | 87.6 | 0 / 0 | 0 |
+| turbulence/linear/t0.25 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| turbulence/linear/t0.25 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| turbulence/linear/t0.5 | baseline | 5/10 [19–81] | 100% | 50% | 90% | 100% | 94.1 | 0 / 0 | 0 |
+| turbulence/linear/t0.5 | cgt | 9/10 [55–100] | 100% | 90% | 100% | N/A | 97.6 | 0 / 0 | 0 |
+| turbulence/linear/t1.0 | baseline | 0/10 [0–31] | 40% | 0% | 0% | 11% | 35.3 | 0 / 0 | 0 |
+| turbulence/linear/t1.0 | cgt | 0/10 [0–31] | 100% | 0% | 100% | 100% | 97.2 | 0 / 0 | 0 |
+| turbulence/figure8/t0.25 | baseline | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| turbulence/figure8/t0.25 | cgt | 10/10 [69–100] | 100% | 100% | 100% | N/A | 97.1 | 0 / 0 | 0 |
+| turbulence/figure8/t0.5 | baseline | 3/10 [7–65] | 100% | 40% | 80% | 100% | 94.1 | 0 / 0 | 0 |
+| turbulence/figure8/t0.5 | cgt | 8/10 [44–97] | 100% | 80% | 100% | N/A | 97.0 | 0 / 0 | 0 |
+| turbulence/figure8/t1.0 | baseline | 0/10 [0–31] | 50% | 0% | 0% | 11% | 25.0 | 0 / 0 | 0 |
+| turbulence/figure8/t1.0 | cgt | 0/10 [0–31] | 100% | 0% | 100% | N/A | 96.6 | 0 / 0 | 0 |

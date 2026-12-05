@@ -1,0 +1,16 @@
+# safety net: backup.sh already leaves these out
+node_modules/
+.next/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vercel/
+.DS_Store
+**/datasets/sealed-heldout/

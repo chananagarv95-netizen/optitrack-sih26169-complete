@@ -1,0 +1,10 @@
++-o Root  <class IORegistryEntry, id 0x100000100, retain 30>
+  +-o AppleT8112USBXHCI@00000000  <class AppleT8112USBXHCI, id 0x1000002fc, registered, matched, active, busy 0 (11397 ms), retain 148>
+  | +-o realme P3 5G@00100000  <class IOUSBHostDevice, id 0x1000aaee1, registered, matched, active, busy 0 (14 ms), retain 29>
+  |       "idProduct" = 10089
+  |       "USB Product Name" = "realme P3 5G"
+  |       "USB Vendor Name" = "realme"
+  |       "idVendor" = 8921
+  |       "kUSBProductString" = "realme P3 5G"
+  |       "USB Serial Number" = "PHONE-SERIAL-REDACTED"
+  +-o AppleT8112USBXHCI@01000000  <class AppleT8112USBXHCI, id 0x100000302, registered, matched, active, busy 0 (12235 ms), retain 50>

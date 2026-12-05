@@ -1,0 +1,47 @@
+/* Methodology page motion (presentation only). CSS-driven, no per-frame JS; all of it is off under reduced motion. */
+
+/* Travelling data pulse on an SVG path with pathLength="100": one 3-unit dash per 200-unit period, so it is on the
+   path half of the cycle and wraps seamlessly. Colour comes from `color` (text-* class). */
+.pulse {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-dasharray: 3 197;
+  stroke-dashoffset: 3;
+  animation: flow var(--dur, 4.8s) linear infinite;
+  filter: drop-shadow(0 0 3px currentColor);
+}
+.paused .pulse { animation-play-state: paused; }
+@keyframes flow { to { stroke-dashoffset: -197; } }
+
+/* Highlighted path of the hovered / selected stage: draws itself once. */
+.trail {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  opacity: 0.9;
+  stroke-dasharray: 100;
+  animation: draw 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  filter: drop-shadow(0 0 4px currentColor);
+}
+@keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+
+/* Flowing connector between pipeline nodes (Why Darkhorse lanes). */
+.flowX {
+  background-image: repeating-linear-gradient(90deg, currentColor 0 4px, transparent 4px 9px);
+  animation: flowx 0.9s linear infinite;
+}
+@keyframes flowx { to { background-position: 9px 0; } }
+
+/* Traceability chain: the spine grows, then each step arrives in order (--i). Replays when a tab panel is shown. */
+.traceLine { transform-origin: top; animation: grow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@keyframes grow { from { transform: scaleY(0); } }
+.traceStep { animation: stepIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: calc(var(--i, 0) * 150ms + 120ms); }
+@keyframes stepIn { from { opacity: 0; transform: translateY(6px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse { display: none; }
+  .trail, .flowX, .traceLine, .traceStep { animation: none; }
+}

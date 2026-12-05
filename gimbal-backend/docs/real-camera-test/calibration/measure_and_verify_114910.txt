@@ -1,0 +1,48 @@
+tilt servo  78 (up): pitch -10.74 deg
+tilt servo  82 (up): pitch  -8.74 deg
+tilt servo  86 (up): pitch  -3.61 deg
+tilt servo  90 (up): pitch  +0.28 deg
+tilt servo  94 (up): pitch  +3.00 deg
+tilt servo  98 (up): pitch  +6.87 deg
+tilt servo 102 (up): pitch  +9.63 deg
+tilt servo  98 (down): pitch  +7.90 deg
+tilt servo  94 (down): pitch  +4.79 deg
+tilt servo  90 (down): pitch  +1.36 deg
+tilt servo  86 (down): pitch  -1.17 deg
+tilt servo  82 (down): pitch  -5.97 deg
+tilt servo  78 (down): pitch  -9.31 deg
+TILT: gain 0.876 real deg/servo deg, backlash 2.08 servo deg, fit rms 0.55 deg, level at servo 89.5; camera 18.95 px per real degree at 1280x720
+pan servo  82 (up): real pan  +0.00 deg (image)
+pan servo  86 (up): real pan  -6.22 deg (image)
+pan servo  90 (up): real pan -10.07 deg (image)
+pan servo  94 (up): real pan -14.02 deg (image)
+pan servo  98 (up): real pan -17.74 deg (image)
+pan servo  94 (down): real pan -15.12 deg (image)
+pan servo  90 (down): real pan -10.82 deg (image)
+pan servo  86 (down): real pan  -7.20 deg (image)
+pan servo  82 (down): real pan  -1.06 deg (image)
+PAN: gain 1.103 real deg/servo deg, backlash 1.04 servo deg, fit rms 0.66 deg
+VERIFY (same targets, real angles measured):
+  uncompensated target ( -6, +5) -> servo [96, 95] -> real ( -5.66, +2.67)  error (+0.34,-2.33) deg
+  uncompensated target ( +4, -7) -> servo [86, 83] -> real ( +2.78, -4.46)  error (-1.22,+2.54) deg
+  uncompensated target ( -2, +8) -> servo [92, 98] -> real ( -0.00, +6.13)  error (+2.00,-1.87) deg
+  uncompensated target ( +7, -3) -> servo [83, 87] -> real ( +6.86, -1.30)  error (-0.14,+1.70) deg
+  uncompensated target ( +0, +0) -> servo [90, 90] -> real ( -0.19, +0.29)  error (-0.19,+0.29) deg
+  uncompensated target ( -8, -6) -> servo [98, 84] -> real ( -7.97, -4.86)  error (+0.03,+1.14) deg
+  uncompensated target ( +3, +4) -> servo [87, 94] -> real ( +3.05, +3.25)  error (+0.05,-0.75) deg
+  uncompensated target ( +6, +9) -> servo [84, 99] -> real ( +5.43, +8.53)  error (-0.57,-0.47) deg
+  uncompensated target ( -4, -2) -> servo [94, 88] -> real ( -3.96, -0.85)  error (+0.04,+1.15) deg
+  uncompensated target ( +0, +0) -> servo [90, 90] -> real ( -1.76, +0.13)  error (-1.76,+0.13) deg
+  compensated   target ( -6, +5) -> servo [96, 97] -> real ( -3.49, +4.06)  error (+2.51,-0.94) deg
+  compensated   target ( +4, -7) -> servo [86, 81] -> real ( +6.22, -5.95)  error (+2.22,+1.05) deg
+  compensated   target ( -2, +8) -> servo [92, 100] -> real ( +4.88, +7.86)  error (+6.88,-0.14) deg
+  compensated   target ( +7, -3) -> servo [83, 86] -> real ( +8.56, -1.33)  error (+1.56,+1.67) deg
+  compensated   target ( +0, +0) -> servo [91, 91] -> real ( +1.89, +0.31)  error (+1.89,+0.31) deg
+  compensated   target ( -8, -6) -> servo [98, 82] -> real ( -4.33, -6.72)  error (+3.67,-0.72) deg
+  compensated   target ( +3, +4) -> servo [87, 96] -> real ( +4.44, +4.65)  error (+1.44,+0.65) deg
+  compensated   target ( +6, +9) -> servo [84, 101] -> real (-31.88,+10.10)  error (-37.88,+1.10) deg
+  compensated   target ( -4, -2) -> servo [94, 87] -> real ( -1.96, -2.05)  error (+2.04,-0.05) deg
+  compensated   target ( +0, +0) -> servo [89, 91] -> real ( +2.79, +0.47)  error (+2.79,+0.47) deg
+uncompensated: pointing error (relative) RMS pan 0.94 deg, tilt 1.47 deg; worst pan 2.14, tilt 2.49; tilt absolute RMS 1.48 deg
+compensated  : pointing error (relative) RMS pan 12.29 deg, tilt 0.78 deg; worst pan 36.60, tilt 1.33; tilt absolute RMS 0.85 deg
+saved profile 'cardboard' -> /Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/config/profiles/cardboard.json  (use: demo_phone.py ... --profile cardboard)

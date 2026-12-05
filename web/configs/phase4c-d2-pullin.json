@@ -1,0 +1,155 @@
+{
+ "version": "phase4c-d2-pullin",
+ "campaign_prefix": "phase4c-d2-pullin",
+ "description": "Phase 4C D2: fast pull-in after first confident detection (lock definition unchanged).",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "protocol": "docs/PHASE4C_RESEARCH_EXPERIMENT_PLAN.md",
+  "log": "docs/phase4c/PREREGISTRATION_LOG.md (entry 2)",
+  "written": "2026-10-02, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 101000,
+   "count": {
+    "default": 33
+   }
+  }
+ },
+ "arms": {
+  "d2_5": [
+   [
+    "cgt_pid",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "pid"
+     }
+    }
+   ],
+   [
+    "cgt_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ],
+   [
+    "cgt_ptos_smear",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos_smear"
+     }
+    }
+   ],
+   [
+    "cgt_ptos_lead",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos_lead"
+     }
+    }
+   ]
+  ],
+  "d2_10": [
+   [
+    "cgt_pid",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "pid"
+     }
+    }
+   ],
+   [
+    "cgt_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ],
+   [
+    "cgt_ptos_smear",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos_smear"
+     }
+    }
+   ],
+   [
+    "cgt_ptos_lead",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos_lead"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "d2_5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "clean",
+     "patch": {
+      "gimbal_rate_deg_s": 5
+     }
+    }
+   ]
+  },
+  {
+   "name": "d2_10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "clean",
+     "patch": {
+      "gimbal_rate_deg_s": 10
+     }
+    }
+   ]
+  }
+ ]
+}

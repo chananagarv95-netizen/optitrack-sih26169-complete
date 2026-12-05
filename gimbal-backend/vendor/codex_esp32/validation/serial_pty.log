@@ -1,0 +1,1 @@
+PASS: pyserial 115200/8N1 PTY startup, framed movement, STOP, watchdog, DISABLE. No physical hardware tested.

@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-09-26T20:43:53.750876+00:00",
+  "status": "PASS",
+  "local_workspace": "/Users/garvchanana/SIH-Optical-Tracking-Phase1",
+  "original_source_files_unchanged": 119,
+  "copied_original_files_unchanged": 119,
+  "baseline_files": 119,
+  "baseline_directories_excluding_root": 8,
+  "baseline_bytes": 93737339,
+  "supplied_references_unchanged": 3,
+  "concept_count": 5,
+  "individual_png_views_verified": 30,
+  "individual_svg_views_parsed": 30,
+  "combined_sheets_verified": 5,
+  "local_links_checked": 207,
+  "manufacturing_CAD_generated": false,
+  "physical_testing_performed": false,
+  "scope": "File integrity, readable image/XML artifacts, budget consistency and local link resolution. Does not validate mechanical performance, clearance or browser rendering.",
+  "errors": []
+}

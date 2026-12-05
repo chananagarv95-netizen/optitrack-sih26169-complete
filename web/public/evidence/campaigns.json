@@ -1,0 +1,86 @@
+{
+ "root": "static:docs/darkhorse-tier1/campaign",
+ "static": true,
+ "campaigns": [
+  {
+   "name": "confirm-v1",
+   "campaign": "darkhorse-tier1-confirm",
+   "seed_set": "confirm",
+   "engine": "fsoc-18e8a3722dd46532",
+   "cells": 95,
+   "runs": 3140,
+   "created_utc": "2026-09-29T08:09:24.164Z",
+   "success_rules": {
+    "PS-16 acquisition": "first TRACKING sample at <= 2 s from run start (state-based, existing metric definition); never acquired = FAIL",
+    "PS-17 tracking error": "maximum truth pointing error (truth beacon to image centre, px) over TRACKING samples <= 10 px; never acquired = FAIL",
+    "PS-18 target loss": "post-acquisition non-TRACKING duration < 5 % (existing metric definition); never acquired = FAIL",
+    "PS-19 reacquisition": "every loss-to-relock <= 1 s and no unresolved loss at the end; no loss = N/A",
+    "PS-20 processing": "core processing FPS >= 20 (1000 * frames / sum of per-frame core ms, this machine; timing-dependent)"
+   },
+   "verified": null,
+   "verified_utc": null,
+   "static_runs_bundled": 0,
+   "static_failures_total": 0
+  },
+  {
+   "name": "confirm-v2",
+   "campaign": "darkhorse-tier1-confirm",
+   "seed_set": "confirm",
+   "engine": "fsoc-220b710ae742cd8f",
+   "cells": 99,
+   "runs": 3380,
+   "created_utc": "2026-09-29T08:31:26.839Z",
+   "success_rules": {
+    "PS-16 acquisition": "first TRACKING sample at <= 2 s from run start (state-based, existing metric definition); never acquired = FAIL",
+    "PS-17 tracking error": "maximum truth pointing error (truth beacon to image centre, px) over TRACKING samples <= 10 px; never acquired = FAIL",
+    "PS-18 target loss": "post-acquisition non-TRACKING duration < 5 % (existing metric definition); never acquired = FAIL",
+    "PS-19 reacquisition": "every loss-to-relock <= 1 s and no unresolved loss at the end; no loss = N/A",
+    "PS-20 processing": "core processing FPS >= 20 (1000 * frames / sum of per-frame core ms, this machine; timing-dependent)"
+   },
+   "verified": true,
+   "verified_utc": "2026-09-29T19:21:01.260Z",
+   "static_runs_bundled": 14,
+   "static_failures_total": 3351
+  },
+  {
+   "name": "dev-v1",
+   "campaign": "darkhorse-tier1-dev",
+   "seed_set": "dev",
+   "engine": "fsoc-1482943ae62b32a5",
+   "cells": 95,
+   "runs": 1256,
+   "created_utc": "2026-09-29T06:55:41.690Z",
+   "success_rules": {
+    "PS-16 acquisition": "first TRACKING sample at <= 2 s from run start (state-based, existing metric definition); never acquired = FAIL",
+    "PS-17 tracking error": "maximum truth pointing error (truth beacon to image centre, px) over TRACKING samples <= 10 px; never acquired = FAIL",
+    "PS-18 target loss": "post-acquisition non-TRACKING duration < 5 % (existing metric definition); never acquired = FAIL",
+    "PS-19 reacquisition": "every loss-to-relock <= 1 s and no unresolved loss at the end; no loss = N/A",
+    "PS-20 processing": "core processing FPS >= 20 (1000 * frames / sum of per-frame core ms, this machine; timing-dependent)"
+   },
+   "verified": null,
+   "verified_utc": null,
+   "static_runs_bundled": 14,
+   "static_failures_total": 1130
+  },
+  {
+   "name": "dev-v2",
+   "campaign": "darkhorse-tier1-dev",
+   "seed_set": "dev",
+   "engine": "fsoc-e87a6062a225995b",
+   "cells": 95,
+   "runs": 1256,
+   "created_utc": "2026-09-29T07:29:45.126Z",
+   "success_rules": {
+    "PS-16 acquisition": "first TRACKING sample at <= 2 s from run start (state-based, existing metric definition); never acquired = FAIL",
+    "PS-17 tracking error": "maximum truth pointing error (truth beacon to image centre, px) over TRACKING samples <= 10 px; never acquired = FAIL",
+    "PS-18 target loss": "post-acquisition non-TRACKING duration < 5 % (existing metric definition); never acquired = FAIL",
+    "PS-19 reacquisition": "every loss-to-relock <= 1 s and no unresolved loss at the end; no loss = N/A",
+    "PS-20 processing": "core processing FPS >= 20 (1000 * frames / sum of per-frame core ms, this machine; timing-dependent)"
+   },
+   "verified": null,
+   "verified_utc": null,
+   "static_runs_bundled": 14,
+   "static_failures_total": 1122
+  }
+ ]
+}

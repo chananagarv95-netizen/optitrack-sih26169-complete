@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "/Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/serial_protocol/cardboard.py", line 78, in __init__
+    tr = transport or _Transport(port, c.get('baud', 115200))
+                      ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/serial_protocol/cardboard.py", line 33, in __init__
+    self.s.open()
+    ~~~~~~~~~~~^^
+  File "/Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/.venv/lib/python3.13/site-packages/serial/serialposix.py", line 332, in open
+    self._reconfigure_port(force_update=True)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/.venv/lib/python3.13/site-packages/serial/serialposix.py", line 517, in _reconfigure_port
+    termios.tcsetattr(
+    ~~~~~~~~~~~~~~~~~^
+        self.fd,
+        ^^^^^^^^
+        termios.TCSANOW,
+        ^^^^^^^^^^^^^^^^
+        [iflag, oflag, cflag, lflag, ispeed, ospeed, cc])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+termios.error: (22, 'Invalid argument')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/serial_protocol/actuators.py", line 394, in open_actuator
+    return CardboardActuator(port, cfg)
+  File "/Users/garvchanana/SIH-Optical-Tracking-Phase1/OPTITRACK-REAL-CAMERA-IMPL/software/serial_protocol/cardboard.py", line 80, in __init__
+    raise LinkError(f'cannot open {port}: {e}') from e
+serial_protocol.link.LinkError: cannot open /dev/cu.usbserial-5A770550981: (22, 'Invalid argument')

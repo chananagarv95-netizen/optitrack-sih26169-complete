@@ -1,0 +1,400 @@
+{
+ "version": "phase4c-c1-exposure",
+ "campaign_prefix": "phase4c-c1-exposure",
+ "description": "Phase 4C EXP-C1: generalised derived tolerance ceil(eta*(slew+1.1)*160/fps)+2 across exposure fraction and frame rate.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "protocol": "docs/PHASE4C_RESEARCH_EXPERIMENT_PLAN.md",
+  "log": "docs/phase4c/PREREGISTRATION_LOG.md",
+  "written": "2026-10-02, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 100075,
+   "count": {
+    "default": 25
+   }
+  }
+ },
+ "arms": {
+  "c1_e3_f30_v5": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 12,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e3_f30_v10": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 20,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e3_f60_v5": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 7,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e3_f60_v10": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 11,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e6_f30_v5": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e6_f30_v10": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e6_f60_v5": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 12,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e6_f60_v10": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 20,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e9_f30_v5": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 32,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e9_f30_v10": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 56,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e9_f60_v5": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 17,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ],
+  "c1_e9_f60_v10": [
+   [
+    "cgt_sDg_lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 29,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "c1_e3_f30_v5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.3-fps30-v5",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "fps": 30,
+      "exposure_fraction": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e3_f30_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.3-fps30-v10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "fps": 30,
+      "exposure_fraction": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e3_f60_v5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.3-fps60-v5",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "fps": 60,
+      "exposure_fraction": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e3_f60_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.3-fps60-v10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "fps": 60,
+      "exposure_fraction": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e6_f30_v5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.6-fps30-v5",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "fps": 30,
+      "exposure_fraction": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e6_f30_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.6-fps30-v10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "fps": 30,
+      "exposure_fraction": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e6_f60_v5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.6-fps60-v5",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "fps": 60,
+      "exposure_fraction": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e6_f60_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.6-fps60-v10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "fps": 60,
+      "exposure_fraction": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e9_f30_v5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.9-fps30-v5",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "fps": 30,
+      "exposure_fraction": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e9_f30_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.9-fps30-v10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "fps": 30,
+      "exposure_fraction": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e9_f60_v5",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.9-fps60-v5",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "fps": 60,
+      "exposure_fraction": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "name": "c1_e9_f60_v10",
+   "motions": [
+    "linear",
+    "circular",
+    "figure8",
+    "random"
+   ],
+   "cases": [
+    {
+     "id": "eta0.9-fps60-v10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "fps": 60,
+      "exposure_fraction": 0.9
+     }
+    }
+   ]
+  }
+ ]
+}

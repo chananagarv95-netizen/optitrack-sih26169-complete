@@ -1,0 +1,18 @@
+# Phase 5 §7 — the identified competitor capabilities: reason, implementation, test, evidence
+
+**Rules:**
+- Independent implementation only; no competitor code was copied (sources: `docs/PHASE4B_COMPETITOR_CAPABILITY_LEDGER.md`).
+- Each capability is included only with evidence.
+- Defaults are unchanged unless a pre-registered promotion rule passes (entry 5-1).
+
+| Capability (ledger source) | Reason | Implementation | Test | Evidence | Phase 5 status |
+|---|---|---|---|---|---|
+| **Adaptive search field** (ANVESHA adaptive FOV; HORIZON belief map) | Coverage is the binding limit: 54–99 % of random starts are COVERAGE_LIMITED | (a) **Adaptive FOV: not implemented.** PS row 4 "Camera FOV: User-defined, Default 4° × 3°" makes the FOV a user setting; a system-driven FOV change during a run is not provided for. (b) **Adaptive search over the uncertainty field:** the existing uncertainty-aware `greedy` planner (`cgt.cold_search: 'greedy'`). | (a) N1 stage 1 (CALCULATED). (b) Phase 4D 4D-1; Phase 5 entry 5-1 (fresh paired) | (a) A 1.5 × FOV lifts the blind ≤ 2 s ceiling 44 → 72 % (CALCULATED only). (b) 4D-1: pooled WORSE on P(≤ 2 s) under the PS's uniform prior. Phase 5: `docs/phase5/results/P5_PROMOTION.md`. | (a) RESEARCH. (b) EXPERIMENTAL (opt-in planner) |
+| **Brightness / smear-aware acceptance** (HORIZON) | Smear decides detection and confirmation | (a) The **derived smear tolerance**, L = ⌈η(v + 1.1)k/f⌉ + 2, already the GUI PS default. (b) The **Phase 5 observability decision support** (`src/sim/observability.ts`): slew, exposure, fps, image velocity, smear, gate / detection / confirmation edges → OBSERVABLE / MARGINAL / UNOBSERVABLE, in every simulation report and the GUI form. (c) **Candidate hold** (`cgt.candidate_hold_frames`): confirm a smeared candidate on a still camera. | (a) B1, EXP-C1. (b) `scripts/phase5/observability-selfcheck.mjs` (12 / 12: the A3 regime map, the jitter domain flag, the 24 px gate at 10 °/s). (c) 4D-2, Phase 5 entry 5-1. | (a) Gate edge 370 / 378 and 105 / 105 bins. (c) 4D-2: BETTER, +6.3 pp P(≤ 2 s), −1.33 s. | (a) PRODUCTION (GUI default). (b) Decision support (DERIVED). (c) EXPERIMENTAL / promotion study. **Photometry-conditioned acceptance (B2) stays REJECTED** (eval-03). |
+| **Pipelined video decode** (SAT idea) | The Benchmark Lab ran at 14.2 FPS (< 20) | FPS-1: seek / draw of frame i + 1 overlapped with the worker on frame i; results committed in order | Frame-exact guards; FPS profile | 29.6–29.7 FPS on a quiet machine (MEASURED) | PRODUCTION (already integrated) |
+| **Cold-start vs first-visibility acquisition reporting** (SAT) | Separates coverage from detection + handover | Simulation `performance_report`: `first_visible_s` and `acquisition_from_first_visible_s` (cold `acquisition_time_s` stays primary). Video path: §7 below. | `hold-cap-selfcheck` (fields equal to the NDJSON-derived values) | Phase 4C P2: cold 9–22 % vs 91–99 % from first visibility | PRODUCTION (simulation reports) |
+| **Designated target / multiple beacons** (SAT, Lakshya) | PS row 8 "multiple optional"; expected solution "one or more moving targets"; "a designated target" | O1 + cue-directed acquisition + runtime re-designation (`optitrack-web-PHASE4D-MB`; off by default; single-target behaviour bit-identical) | Pre-registered confirm, 1,024 runs; Phase 5 exact rerun of the failed cell | 11 / 12 clean cells and 8 / 8 switching cells pass. Figure-8 at 1°: 93.7 %, an association / separation limit (Phase 5 diagnosis). | EXPERIMENTAL |
+
+## Video first-visibility reporting
+
+*Filled after the Phase 5 campaign: implementation status and check.*

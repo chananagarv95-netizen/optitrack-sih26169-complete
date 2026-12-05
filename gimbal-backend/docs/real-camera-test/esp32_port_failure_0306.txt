@@ -1,0 +1,23 @@
+=== 2026-09-30 ~03:06 ESP32 USB-serial (WCH 1a86:55d4, /dev/cu.usbserial-5A770550981) became unusable
+- The tilt-direction test (camera DOWN) could not start: pyserial open -> termios.tcsetattr EINVAL (22, Invalid argument).
+- Just before, the device node had disappeared from /dev and re-appeared (USB re-enumeration while the rig was being
+  handled). `stty -f` can still READ the port settings; any pyserial open fails. Nothing was sent; no servo moved.
+- Earlier the same port opened fine five times (probes, HELP, semantics test, backend adapter test).
+- Likely cause (NOT verified): the adapter dropped off USB (re-plug or a brown-out); MG996R servos powered from the
+  ESP32's USB 5 V would do that (the port reports 136 mA allocated). Fix: re-plug the ESP32 USB cable; power the
+  servos from a separate 5-6 V supply with a common ground.
+
+=== RESOLVED 2026-09-30 03:20 (diagnosis corrected)
+- The macOS USB registry showed ONE continuous USB session (sessionID 12432298263675, CHCOM driver pid 95201) from
+  02:53:24 until the cable was pulled at 03:19:47. Every open on that session failed: tcsetattr EINVAL even with the
+  port's own unchanged settings, and the macOS speed ioctl IOSSIOSPEED returned errno 83 "Device error". The first
+  "replug" (03:15:43) created a second driver instance that went away within seconds while the stale one kept the
+  /dev node; that replug did not clear it.
+- Fix that worked: cable unplugged (node, driver and session all gone at 03:19:47), plugged into a DIFFERENT Mac USB
+  port (new session 12470805972082, locationID 0x100000, new driver pid) at 03:20:09.
+- With both servos still powered from the ESP32's USB 5 V: port open -> board reset -> firmware HOME at boot ->
+  STATUS x3 answered (RTT 44-47 ms), and the USB session did NOT change across the boot. So the brown-out hypothesis
+  above is NOT supported by this check; the stale-session state is what blocked the port. (Servo current under load
+  on USB power remains a risk; not measured.)
+03:24:55 after the 03:24:22 re-enumeration: open OK, STATUS servo [90, 90] ENABLED
+- 03:25:18 re-enumeration at 03:24:22 coincided with the boot HOME jump servo 70->90 (tilt 20 deg in one step, both servos on USB 5 V); the port recovered by itself (03:24:55 STATUS OK). Small 5 deg steps during the tilt test did not re-enumerate.

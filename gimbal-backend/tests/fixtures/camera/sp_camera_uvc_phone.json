@@ -1,0 +1,14 @@
+{
+  "SPCameraDataType" : [
+    {
+      "_name" : "FaceTime HD Camera",
+      "spcamera_model-id" : "FaceTime HD Camera",
+      "spcamera_unique-id" : "FDF90FEB-59E5-4FCF-AABD-DA03C4E19BFB"
+    },
+    {
+      "_name" : "realme P3 5G",
+      "spcamera_model-id" : "UVC Camera VendorID_8921 ProductID_10084",
+      "spcamera_unique-id" : "0x1100000022d92764"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+深圳飞特模型有限公司                                   
+SHENZHEN FEETECH RC MODEL CO.,LTD.
+版本EDITION：    
+A/0
+型号/MODEL:
+STS3215
+产品规格书
+PRODUCT SPECIFICATION
+日期/Date：
+2020-04-10
+页    码 Page：4/8
+6 机械规格 Mechanical Specification：
+No. 项目(Item) 规格(Specification) 备注（remarks）
+6-1 外观尺寸 Size 45.2X24.7X35 见图纸See drawings
+6-2 机构极限角度 Limit Angle No limit
+6-3 外壳材质 Case material PA+GF
+6-4 齿轮材质 Gear material 铜 Copper
+6-5 轴承类型 Bearing type 滚珠轴承 Ball bearings
+6-6 角度传感器 Angle Sansor
+类型Type 12Bits Magnetic 
+Coding
+角度 Angle 360°
+寿命 Life No limite
+6-7 连接器和电缆
+Connector and Cable
+类型 Type 5264-3P
+Material材
+质 PP
+线长度
+Length 15CM
+引脚定义
+Pin 
+Definition 
+1 GND
+2 Vcc
+3 Signal/TT
+L
+6-8 重量The Weight 55± 1g 
+6-9 出力轴 Horn Type 25T/OD5.9mm
+6-10 减速比Gear Ratio 1/345
+6-11 齿轮虚位Back Lash ≦0.5°
+6-12 摇臂虚位
+The rocker phantom 0°
+6-13 出力轴螺丝
+The rocker screw M3X6
+6-14 马达  Motor Core Motor    
+7-1 控制特性Control Specification：
+No. 项目(Item) 规格(Specification) 备注（remarks）
+7-1 控制信号 Command Signal Digital Packet
+7-2 协议类型 Protocol Type Half Duplex Asynchronous Serial 
+Communication
+8bit, 1stop, 
+No Parity
+7-3 ID范围 ID range 0-253 Customizable 
+7-4 通讯波特率 Communication Baud Rate 38400bps ~ 1 Mbps Customizable  （出厂默
+认1Mbps）
+7-5 控制算法 Control Algorithm PID Customizable   （支持修
+改）
+7-6 中位 Neutral Position 180°（2048）
+7-7 旋转角度  Running degree  360°(when 0～4096)
+7-8 电子分辨率 Resolution [deg/pulse] 0.088°(360°/4096)
+7-9 旋转方向 Rotating Direction Clockwise(0→4096） Customizable 
+7-10 反馈 Feedback
+Load（负载）, Position（位
+置）,Speed（工作速度）, Input 
+Voltage（输入电压），Current（工作
+电流）,Temperature（工作温度） 

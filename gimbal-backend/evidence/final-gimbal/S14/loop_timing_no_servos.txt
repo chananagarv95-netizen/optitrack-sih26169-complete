@@ -1,0 +1,14 @@
+ANDROID:
+  USB = YES (realme P3 5G)
+  ADB = YES (RMX5070, Android 16)
+  UVC = NO
+  BACK CAMERA = YES (id 0 4096x3072, id 2 1600x1200, id 3 4096x3072)
+source: PHONE_SCRCPY (RMX5070 back camera 0) requested 'phone'
+camera: PHONE CAMERA [PHONE_SCRCPY] adb PHONE-SERIAL-REDACTED camera 0 id PHONE-SERIAL-REDACTED:0 1280x720 orientation {'rotation': 0, 'flip_h': False, 'flip_v': False}
+WARNING: no calibration profile - px/deg is the DEFAULT assumption (press CALIBRATE on the real gimbal).
+ESP32 on /dev/cu.usbserial-5A770550981 (codex): firmware Codex state DISABLED
+TRACK: closed loop on (REAL servos)
+{"frames": 895, "camera_fps": 29.77, "backend_fps": 27.518699787612675, "frame_age_ms": {"n": 895, "p50": 116.99670800589956, "p95": 129.50883299054112, "max": 2721.1186249915045}, "dropped_frames": 95, "real_esp32_wire": {"frames_written": 397, "replies_read": 397, "moves": 391, "by_command": {"HELLO": 2, "ENABLE": 2, "STOP": 2, "MOVE": 391}, "last_move_centideg": [-906, -906]}, "states": {"SEARCH": 895}}
+run e37e846c2a138edd (REAL_HARDWARE: REAL camera + REAL ESP32 servos (hardware run)) -> runs/phone-20261004-151207
+Servos are HOLDING their last position (STOP). Support the phone, then switch off the servo supply.
+exit 0

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "description": "DEV-SEED TUNING ONLY (seeds 1000-1007). dev-v2 showed CGT relocks 0.16 s later than baseline after the beacon reappears, because the early warm-search trigger (P(in FOV) < 0.5) moves the camera off a still-good prediction. Compares hold-until-coast-limit (trigger 0) with the early trigger, for both warm-search variants.",
+  "base": { "profile": "PS26169_COMPLIANCE", "duration_s": 15, "realtime": false, "detector_smear_tolerance_px": 24 },
+  "seed_sets": { "dev": { "start": 1000, "count": { "default": 8 } } },
+  "arms": {
+    "default": [
+      ["baseline", {}],
+      ["cgt_trigger0.5", { "tracker_policy": "cgt" }],
+      ["cgt_hold", { "tracker_policy": "cgt", "cgt": { "warm_trigger_p_in_fov": 0 } }],
+      ["cgt_hold_predicted_centre", { "tracker_policy": "cgt", "cgt": { "warm_trigger_p_in_fov": 0, "warm_search": "predicted_centre" } }]
+    ]
+  },
+  "strata": [
+    { "name": "occlusion", "motions": ["linear", "circular", "figure8", "random"], "cases": [
+      { "id": "occ0.5", "patch": { "occlusion": { "start_s": 8, "duration_s": 0.5 } } },
+      { "id": "occ1", "patch": { "occlusion": { "start_s": 8, "duration_s": 1 } } },
+      { "id": "occ2", "patch": { "occlusion": { "start_s": 8, "duration_s": 2 } } },
+      { "id": "occ3", "patch": { "occlusion": { "start_s": 8, "duration_s": 3 } } },
+      { "id": "occ5", "patch": { "occlusion": { "start_s": 6, "duration_s": 5 } } } ] },
+    { "name": "jitter", "motions": ["linear", "random"], "cases": [
+      { "id": "J10", "patch": { "jitter_px_per_frame": 10 } },
+      { "id": "J20", "patch": { "jitter_px_per_frame": 20 } } ] },
+    { "name": "platform", "motions": ["figure8"], "cases": [
+      { "id": "random20", "patch": { "platform_motion": { "pattern": "random", "amplitude_px_per_frame": 20 } } } ] }
+  ]
+}

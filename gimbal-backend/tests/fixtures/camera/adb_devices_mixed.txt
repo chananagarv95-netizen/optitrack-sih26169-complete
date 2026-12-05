@@ -1,0 +1,5 @@
+List of devices attached
+emulator-5554          offline transport_id:1
+R58M123ABC             no permissions (missing udev rules? user is in the plugdev group); see [http://developer.android.com/tools/device.html] usb:1-2 transport_id:2
+PHONE-SERIAL-REDACTED               device usb:0-1 product:RMX5070IN model:RMX5070 device:RE608EL1 transport_id:3
+

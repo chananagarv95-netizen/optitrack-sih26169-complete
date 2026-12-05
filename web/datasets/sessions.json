@@ -1,0 +1,167 @@
+{
+  "dataset_version": "laser-v0.1",
+  "annotation_version": "annotation_v1",
+  "created_utc": "2026-09-20T02:15:38.065Z",
+  "note": "sealed_test is intentionally empty: it must contain real recordings only, and none have been recorded yet. Synthetic data may never enter validation or sealed_test.",
+  "recordings": [
+    {
+      "recording_id": "real_0001",
+      "scenario_id": "public_green_wall_dim_indoor",
+      "camera_id": "unknown_thirdparty",
+      "media_path": "/private/tmp/optitrack-real-world-review-20260919/laser-graffiti/public/media/howitworks.mp4",
+      "split": "validation",
+      "is_synthetic": false,
+      "scenario_tags": [
+        "reflection_specular",
+        "reflection_diffuse",
+        "distractor_light"
+      ],
+      "truth_path": "datasets/media/real_0001.truth.json",
+      "provenance": "consti/laser-graffiti (MIT), commit cc2de5c — third-party footage, not recorded by this project",
+      "media_sha256": "4a72aca11bc266eb0d0c989e906c640afb3a23dce6e33a3b227a63aacaa57320",
+      "annotated": false
+    },
+    {
+      "truth_path": "datasets/media/real_0002.truth.json",
+      "media_path": "datasets/media/real_0002.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0002",
+      "scenario_id": "brick_textured_beam_column",
+      "camera_id": "phone_a",
+      "split": "train",
+      "scenario_tags": [
+        "wall_texture"
+      ],
+      "target": "green_laser",
+      "media_sha256": "5a17dc431c8cd6163ca6c905ca27055d4e69189bfc14595074d37974fe4ea3df",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0003.truth.json",
+      "media_path": "datasets/media/real_0003.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0003",
+      "scenario_id": "brick_textured_sweep",
+      "camera_id": "phone_a",
+      "split": "train",
+      "scenario_tags": [
+        "wall_texture"
+      ],
+      "target": "green_laser",
+      "media_sha256": "5950eea05797af2b5ef4b6aadea724ed0b703c5b7a75cbc22c586cee435d54b6",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0004.truth.json",
+      "media_path": "datasets/media/real_0004.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0004",
+      "scenario_id": "brick_dim_fast",
+      "camera_id": "phone_a",
+      "split": "train",
+      "scenario_tags": [
+        "wall_texture"
+      ],
+      "target": "green_laser",
+      "media_sha256": "87fd7ae0e0d29f9e859e1dc5e77ab1eeef7a746371f8beabca4b49c0b522e9a6",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0005.truth.json",
+      "media_path": "datasets/media/real_0005.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0005",
+      "scenario_id": "coloured_wall_magenta",
+      "camera_id": "phone_a",
+      "split": "train",
+      "scenario_tags": [
+        "green_object"
+      ],
+      "target": "green_laser",
+      "media_sha256": "5c126b340f85a528cafd2ce03757fe36d7f8008216cef745c6297d688703b66d",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0006.truth.json",
+      "media_path": "datasets/media/real_0006.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0006",
+      "scenario_id": "coloured_wall_magenta_fast",
+      "camera_id": "phone_a",
+      "split": "train",
+      "scenario_tags": [
+        "green_object"
+      ],
+      "target": "green_laser",
+      "media_sha256": "fd99225c32126f73f2944ed79f090a508b9dff0596871cac745e519345306429",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0007.truth.json",
+      "media_path": "datasets/media/real_0007.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0007",
+      "scenario_id": "matte_wall_medium",
+      "camera_id": "phone_a",
+      "split": "validation",
+      "scenario_tags": [],
+      "target": "green_laser",
+      "media_sha256": "2751c648e790a7fe9ab5f2f9d78a3eded41ffb0d8ea09a38f744202207b8f2df",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0008.truth.json",
+      "media_path": "datasets/media/real_0008.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0008",
+      "scenario_id": "matte_wall_edge_crossing",
+      "camera_id": "phone_a",
+      "split": "validation",
+      "scenario_tags": [],
+      "target": "green_laser",
+      "media_sha256": "bc7ec65b014dbd206c8cc1da78127eef1264f7a579071005ebc6f0761f948d48",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0009.truth.json",
+      "media_path": "datasets/media/real_0009.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0009",
+      "scenario_id": "SEALED_dim_mixed",
+      "camera_id": "phone_a",
+      "split": "sealed_test",
+      "scenario_tags": [],
+      "target": "green_laser",
+      "media_sha256": "981083eca688f7a64cccfa12447db9c8e839460b4bd26e652e8d58f048ad1688",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0010.truth.json",
+      "media_path": "datasets/media/real_0010.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0010",
+      "scenario_id": "SEALED_brick_mixed",
+      "camera_id": "phone_a",
+      "split": "sealed_test",
+      "scenario_tags": [
+        "wall_texture"
+      ],
+      "target": "green_laser",
+      "media_sha256": "4f3326dde6ef6701b96e623e6582f49e26b241c2d4ed46d165b9a0d5b1e170b9",
+      "annotated": true
+    },
+    {
+      "truth_path": "datasets/media/real_0011.truth.json",
+      "media_path": "datasets/media/real_0011.mp4",
+      "is_synthetic": false,
+      "recording_id": "real_0011",
+      "scenario_id": "SEALED_matte_absent_events",
+      "camera_id": "phone_a",
+      "split": "sealed_test",
+      "scenario_tags": [],
+      "target": "green_laser",
+      "media_sha256": "25bc3b1315b8fa289b199ecc9265ffaeebcf3fe4091bddd5016c2ae009a83cdd",
+      "annotated": true
+    }
+  ]
+}

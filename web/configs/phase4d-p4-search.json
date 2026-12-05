@@ -1,0 +1,521 @@
+{
+ "version": "phase4d-p4-search",
+ "campaign_prefix": "phase4d-p4-search",
+ "description": "Phase 4D Phase 4: search strategies (lawnmower / constant-speed spiral / uncertainty-aware greedy / lawnmower + fast centring), paired fresh seeds.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "smear_model": "physical"
+ },
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "log": "docs/phase4d/PREREGISTRATION_4D.md (entry 4D-1)",
+  "written": "2026-10-03, before the first run"
+ },
+ "seed_sets": {
+  "confirm": {
+   "start": 105000,
+   "count": {
+    "default": 60
+   }
+  }
+ },
+ "arms": {
+  "p4_v5_s0": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v5_s10": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v5_s20": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v10_s0": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v10_s10": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v10_s20": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 38,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v5_j10": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ],
+  "p4_v5_p10": [
+   [
+    "lawn",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower"
+     }
+    }
+   ],
+   [
+    "spiralcs",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "spiral_cs"
+     }
+    }
+   ],
+   [
+    "greedy",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "greedy"
+     }
+    }
+   ],
+   [
+    "lawn_ptos",
+    {
+     "tracker_policy": "cgt",
+     "detector_smear_tolerance_px": 22,
+     "cgt": {
+      "cold_search": "lawnmower",
+      "pull_in": "ptos"
+     }
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "p4_v5_s0",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 5
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v5_s10",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v5_s20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v10_s0",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s0",
+     "patch": {
+      "gimbal_rate_deg_s": 10
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v10_s10",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s10",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v10_s20",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "s20",
+     "patch": {
+      "gimbal_rate_deg_s": 10,
+      "noise": [
+       {
+        "type": "gaussian",
+        "sigma": 20
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v5_j10",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "j10",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "jitter_px_per_frame": 10
+     }
+    }
+   ]
+  },
+  {
+   "name": "p4_v5_p10",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "p10",
+     "patch": {
+      "gimbal_rate_deg_s": 5,
+      "platform_motion": {
+       "pattern": "linear",
+       "amplitude_px_per_frame": 10
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+=== 2026-09-30 02:29:06 camera_diagnostic.py --test --source mac --size 1920x1080 --fps 30 --seconds 10 --no-window
+SOURCE: MAC_WEBCAM (MAC WEBCAM)  camera_id=FDF90FEB-59E5-4FCF-AABD-DA03C4E19BFB  device=FaceTime HD Camera
+RESOLUTION: 1920x1080 (requested 1920x1080 @ 30 fps), orientation {'rotation': 0, 'flip_h': False, 'flip_v': False}
+MEASURED FPS: 30.08   frames produced 302, consumed 302, dropped (latest-frame policy) 0, run 10.13 s, open 0.55 s
+CAPTURE->HOST LATENCY: median 64.6 ms, p95 70.9, min 54.3, max 95.5  [pts clock: host-monotonic]
+FRAME AGE AT CONSUMER: median 0.1 ms, p95 0.2
+FRAME IDS STRICTLY INCREASING: True   non-monotonic timestamps fixed: 0   connected at end: True
+rc=0

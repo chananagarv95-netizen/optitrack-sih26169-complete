@@ -1,0 +1,25 @@
+=== boot seen: True after 1.42 s
+=== sent: HELP
+
+COMMANDS
+------------------------------
+HOME
+PAN 90
+TILT 90
+BOTH 90 90
+PAN+
+PAN-
+TILT+
+TILT-
+PAN_TEST
+TILT_TEST
+COMBINED_TEST
+STOP
+ENABLE
+DISABLE
+ESTOP
+CLEAR
+STATUS
+HELP
+
+

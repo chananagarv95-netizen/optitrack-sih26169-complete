@@ -1,0 +1,6 @@
+=== mid-stream loss test: open phone source, kill the scrcpy server on the phone after 3 s (adb shell pkill -f com.genymobile.scrcpy.Server)
+disconnect detected 0.17 s after the kill; last frame id 94
+connected: False
+last_error: phone stream ended (USB unplugged, phone locked or server stopped). Server log: [server] INFO: Device: [realme] realme RMX5070 (Android 16)
+[server] INFO: Using camera '0'
+read() None count: 1

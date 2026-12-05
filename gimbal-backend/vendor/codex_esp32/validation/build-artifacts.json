@@ -1,0 +1,42 @@
+{
+  "target": "esp32:esp32:esp32",
+  "arduino_esp32": "3.3.1",
+  "gpio": {
+    "pan": 18,
+    "tilt": 19
+  },
+  "built_at_utc": "2026-09-28T18:56:44.026655+00:00",
+  "hardware_tested": false,
+  "artifacts": [
+    {
+      "file": "firmware/releases/OpticalTracker.ino.bin",
+      "bytes": 330464,
+      "sha256": "b1b1745fa7ba593ae37025351201251857d0507e249299612194c478712e324b"
+    },
+    {
+      "file": "firmware/releases/OpticalTracker.ino.bootloader.bin",
+      "bytes": 25168,
+      "sha256": "993b41f19dc7a09646a6df1ea2f18c80a393918ca4aeba7cf156987c8e0f540d"
+    },
+    {
+      "file": "firmware/releases/OpticalTracker.ino.elf",
+      "bytes": 5876316,
+      "sha256": "5e89b74e48727bcf313f32fe4b0a9dad1836b3c62ecc563319de7c3fbffd0e39"
+    },
+    {
+      "file": "firmware/releases/OpticalTracker.ino.map",
+      "bytes": 16974322,
+      "sha256": "9c70a1d502e6a85835ec4682c67bc7253480a30223e1b75560ea472f51a72ea1"
+    },
+    {
+      "file": "firmware/releases/OpticalTracker.ino.merged.bin",
+      "bytes": 4194304,
+      "sha256": "62ba31f6e82e807e79f4e0e8570860a8aeea22fac7aaf5b5babb4d1567d8b2db"
+    },
+    {
+      "file": "firmware/releases/OpticalTracker.ino.partitions.bin",
+      "bytes": 3072,
+      "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
+    }
+  ]
+}

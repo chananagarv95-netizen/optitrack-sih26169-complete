@@ -1,0 +1,18 @@
+{
+ "tau_camera_ms": null,
+ "tau_transport_ms": 111.0,
+ "tau_processing_ms": 3.8,
+ "tau_command_ms": 27.0,
+ "tau_servo_ms": null,
+ "total_ms": null,
+ "method": {
+  "tau_camera_ms": "photon -> capture: needs T4 (screen counter), not measured",
+  "tau_transport_ms": "capture -> host median, scrcpy (phone encode + USB + decode), S14 run phone-20261004-151207",
+  "tau_processing_ms": "detector p50 per frame, same run",
+  "tau_command_ms": "serial MOVE round trip p50 (Codex firmware), same run; S3R gave 25.6 ms",
+  "tau_servo_ms": "needs servo power (S10/S11)",
+  "total_ms": "needs tau_camera and tau_servo"
+ },
+ "label": "MEASURED partial: real phone + real ESP32, no servos attached",
+ "source_run": "runs/phone-20261004-151207"
+}

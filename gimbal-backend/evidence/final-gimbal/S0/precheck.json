@@ -1,0 +1,10 @@
+{
+ "stage": "S0 mechanical pre-check, power OFF",
+ "utc": "2026-10-04T10:39:48Z",
+ "operator": {
+  "axes_free_no_binding_no_snag": true,
+  "left_centred": true
+ },
+ "label": "OPERATOR observation",
+ "photos": "not provided"
+}

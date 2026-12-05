@@ -1,0 +1,55 @@
+深圳飞特模型有限公司                                   
+SHENZHEN FEETECH RC MODEL CO.,LTD.
+版本EDITION：    
+A/0
+型号/MODEL:
+STS3215
+产品规格书
+PRODUCT SPECIFICATION
+日期/Date：
+2020-04-10
+页    码 Page：3/8
+1.使用环境条件 Apply Environmental Condition：
+No. 项目(Item) 规格(Specification)
+1-1 保存温度Storage Temperature Range -30℃～80℃
+1-2 运行温度Operating Temperature Range -20℃～60℃
+2.测试环境 Standard Test Environment：
+No. 项目(Item) 规格(Specification)
+2-1 温度 Temperature Range 25℃ ±5℃
+2-2 湿度 Humidity Range 65%±10%
+3.安全特性与认证 Secure Performance and Certificate
+No. 项目/Item 认证Certificate 备注（remarks）
+3-1 ASTM F963 No 美国玩具检测标准
+3-2 EN71 No 欧盟市场玩具类产品的规范标准
+3-3 FCC No 对电子、电器中的电磁干扰，管理和控制无线电频率范
+围，保护电信网络、电器产品的正常工作。
+3-4 EMC Yes
+对任何的物质而言，不给其无法容许的电磁干扰波，且在
+电磁环境中还需能具有满足其功能的机器，装置或系统的
+能力。
+3-5 ROHS Yes 电子，电器设备中对人体有害物质的含量。
+3-6 REACH NO 欧盟法规《化学品的注册、评估、授权和限制》
+4.外观检查 Appearance Inspection：
+No. 项目(Item) 规格(Specification)
+4-1 外观尺寸OutlineDrawing 尺寸见附件(第12项) See the appendix
+4-2 外观Appearance 无损坏，不允许影响功能
+No damage and mustn’t affect functions.
+5.电气特性 Electrical Specification
+No. 项目(Item) 规格(Specification) 规格(Specification) 备注Remark
+5-1 典型工作电压 Operating Voltage 6V 7.4V
+5-2 空载速度 No Load Speed 0.238sec/60°
+(42RPM)
+0.192sec/60°
+(52RPM)
+5-3 空载电流Running Current ( no load) 130mA 150mA
+5-4 堵车扭力 Stall Torque (at locked)
+16.5kg.cm 19.5kg.cm
+229.54oz.in 271.28oz.in
+5-5 堵转电流
+Stall Current (at locked) 2A 2.5A
+5-6 静态电流 Idle Current (at stopped) 6mA 6mA
+5-7 工作电压 Input Voltage 4V-7.4V
+5-8 额定负载 Rated Torgue 4kg.cm 5kg.cm
+5-9 额定电流 Rated Current 500mA 650mA
+5-10 电机内阻 Terminal resistance 2.5Ω
+5-11 Kt常数 8kg.cm/A

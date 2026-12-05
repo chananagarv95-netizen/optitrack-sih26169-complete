@@ -1,0 +1,5 @@
+package:com.android.DeviceAsWebcam
+package:com.android.camerabigballconfig.overlay
+package:com.android.cameraextensions
+package:com.oplus.engineercamera
+package:com.oplus.camera

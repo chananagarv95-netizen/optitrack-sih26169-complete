@@ -1,0 +1,3015 @@
+{
+ "schema": "optitrack-benchmark-results/1",
+ "generated_at": "2026-09-30T12:49:43.805Z",
+ "provenance": {
+  "command": "node scripts/fsoc-benchmark-run.mjs",
+  "git_commit": "b3b371ebe1ae6c6948f6ce49c4cb6dc3a7b4be17",
+  "git_branch": "darkhorse/runtime-bridge",
+  "git_note": "Commit read from .git/HEAD; the working tree had uncommitted changes, so it identifies the base only.",
+  "node": "v24.13.1",
+  "ffmpeg": "ffmpeg version 9.0.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "platform": "darwin arm64",
+  "cpu": "Apple M2",
+  "analysis": {
+   "profile": "green_laser",
+   "analysis_size": [
+    320,
+    240
+   ],
+   "every_frame": true,
+   "decoder": "ffmpeg -pix_fmt rgb24, scale=in_color_matrix=bt709:in_range=tv:out_range=pc (no resize)",
+   "downscale": "box average to analysis size (src/lib/benchmark/analysis.ts downscaleRgb) — same function the page uses",
+   "timestamps": "MP4 sample tables (src/lib/benchmark/analysis.ts readMp4Info) — same parser the page uses",
+   "tracker": "BrowserFrameTracker (src/lib/fsoc-scout/browser-frame-tracker.ts), the class inside tracking.worker.ts",
+   "ab_arm": "PolicyFrameTracker('cgt') = BrowserFrameTracker frame handling + existing VideoTracker option policy:'cgt'; PolicyFrameTracker('baseline') is asserted trace-identical to BrowserFrameTracker on every video",
+   "timing_note": "processingFps = core detector+tracker clock; wallThroughputFps includes ffmpeg decode and downscale on this machine."
+  },
+  "sealed_heldout": "datasets/sealed-heldout was not opened, analysed, copied or used for tuning."
+ },
+ "entries": [
+  {
+   "id": "rv_20260920_064558",
+   "name": "Matte grey wall — steady beacon",
+   "condition": "Plain grey matte wall, ordinary room light, beacon visible throughout, slow/medium motion (clean reference condition).",
+   "profile": "green_laser",
+   "analysis_size": [
+    320,
+    240
+   ],
+   "labels": [
+    "REAL_VIDEO",
+    "NO_GROUND_TRUTH"
+   ],
+   "ground_truth": false,
+   "ground_truth_note": "No frozen labels exist for this recording (it is not in datasets/real-recordings.json); no accuracy claim is made.",
+   "dataset_status": "Real phone recording from the 2026-09-20 session (phone_a). Not part of the dataset manifest; not in the sealed split.",
+   "original": {
+    "filename": "20260920_064558.mp4",
+    "bytes": 204060881,
+    "sha256": "8a9481801b6f4c37dacefbf1cb08013ecfa3a134126dd32574d022b08aec56da"
+   },
+   "copy": {
+    "path": "public/benchmark/20260920_064558_h264_1080p.mp4",
+    "url": "/benchmark/20260920_064558_h264_1080p.mp4",
+    "bytes": 6370734,
+    "sha256": "112b24f12501fcecea9ddf15a6d71954c583629e22bd8a205658f5e4d33d3e0f",
+    "transcode_command": "ffmpeg -nostdin -v error -y -i <original 20260920_064558.mp4> -map 0:v:0 -an -sn -dn -vf scale=1920:1080:flags=area -fps_mode passthrough -enc_time_base:v demux -c:v libx264 -preset medium -crf 24 -g 15 -keyint_min 15 -sc_threshold 0 -bf 0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart public/benchmark/20260920_064558_h264_1080p.mp4"
+   },
+   "container": {
+    "codec": "avc1",
+    "width": 1920,
+    "height": 1080,
+    "rotationDeg": 0,
+    "timescale": 90000,
+    "frameCount": 827,
+    "durationSec": 27.566744444444446,
+    "fps": 29.999915356949817,
+    "minIntervalSec": 0.03287777777777734,
+    "maxIntervalSec": 0.033822222222221754,
+    "variableFrameRate": false,
+    "bFrames": false
+   },
+   "trace": {
+    "path": "public/benchmark/rv_20260920_064558.trace.json",
+    "url": "/benchmark/rv_20260920_064558.trace.json",
+    "bytes": 89807,
+    "sha256": "22ea4ea11ec0c3c83b467649edc6a6527dca4b5ac55f4a4b416953befcb2b0d6"
+   },
+   "arms": {
+    "baseline": {
+     "policy": "baseline",
+     "execution": "Node offline · BrowserFrameTracker",
+     "decode": "ffmpeg rgb24 (BT.709 limited->full), every frame",
+     "metrics": {
+      "frames": 827,
+      "durationSec": 27.566899999999997,
+      "detectionRatePercent": 98.30713422007256,
+      "acceptedRatePercent": 44.256348246674726,
+      "missingDetectionFrames": 14,
+      "acquisitionTimeSec": 0.23333333333333334,
+      "acquisitionFrame": 7,
+      "lossEvents": 1,
+      "completedReacquisitions": 0,
+      "reacquisitionTimesSec": [],
+      "meanReacquisitionSec": null,
+      "maxReacquisitionSec": null,
+      "pendingLoss": true,
+      "pendingLossSec": 26.90021111111111,
+      "pendingNoDetection": false,
+      "recoveryEvents": [],
+      "lockRetentionPercent": 1.4510155294937048,
+      "postAcquisitionLossPercent": 98.53659726343689,
+      "trackingContinuityPercent": 1.4634027365631113,
+      "longestLockSec": 0.4000000000000001,
+      "processingMs": {
+       "samples": 827,
+       "mean": 0.7665451958887386,
+       "p95": 0.8308340000003227,
+       "max": 29.602125000000115
+      },
+      "processingFps": 1304.5545198944103,
+      "wallSeconds": 7.388311583999999,
+      "wallThroughputFps": 111.93355756556572,
+      "nis": {
+       "samples": 812,
+       "mean": 232.82754020472564,
+       "p95": 1112.1916084510665,
+       "max": 3627.6907095992947,
+       "withinNis95Percent": 36.45320197044335
+      },
+      "innovationPx": {
+       "samples": 812,
+       "mean": 26.873882608248255,
+       "p95": 89.07067133368852,
+       "max": 192.4404710378773
+      },
+      "boresightOffsetPx": {
+       "samples": 813,
+       "mean": 75.65405733626667,
+       "max": 166.79849710730986,
+       "rmse": 83.93862876273133
+      },
+      "decisions": {
+       "ACCEPT_STATISTICAL": 366,
+       "REJECT_STATISTICAL": 447,
+       "NO_DETECTION": 14
+      },
+      "rejections": {
+       "evidence": 5,
+       "no_candidates": 6,
+       "core_area": 3
+      },
+      "stateSeconds": {
+       "ACQUIRING": 0.23334444444444444,
+       "TRACKING": 0.4000000000000001,
+       "DEGRADED": 15.366944444444467,
+       "REACQUIRING": 11.566611111111087
+      },
+      "trackerResets": 0
+     },
+     "trace_sha256": "20b0822623e3f1fac736b7408c3e74c67b8f5b83875ffa5c8ebe8a150befa925",
+     "ps": [
+      {
+       "id": "B2-01",
+       "requirement": "Evaluator MP4 input around30FPS",
+       "measured": "30.000 FPS source (827 frames, avc1) read from the MP4 sample table",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Container stts/ctts; \"around 30\" read as ±1 FPS (this tool's tolerance)."
+      },
+      {
+       "id": "B2-02",
+       "requirement": "Bypass PTZ/virtual-camera source",
+       "measured": "827/827 frames taken straight from the MP4; 0 camera commands applied to pixels",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "CONTROL INPUT: OBSERVATION ONLY — the advisory gimbal model never moves recorded pixels (VideoTracker)."
+      },
+      {
+       "id": "PS-16",
+       "requirement": "Acquisition <=2 sec",
+       "measured": "0.233 s (frame 7)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "First TRACKING sample, source time from frame 0; includes any beacon-absent lead-in."
+      },
+      {
+       "id": "PS-17",
+       "requirement": "Tracking error <=10 px",
+       "measured": "scored once reference labels are loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "NO_GROUND_TRUTH. Boresight offset (distance to frame centre) is NOT tracking error and is never graded as such. Load a reference file to score."
+      },
+      {
+       "id": "PS-18",
+       "requirement": "Target loss <5%",
+       "measured": "98.54% of time after first lock not TRACKING (1 loss events)",
+       "tag": "CALCULATED",
+       "status": "FAIL",
+       "evidence": "Time-weighted from measured per-frame states (PerformanceLog.postAcquisitionLossPercent). Beacon-off time counts as loss."
+      },
+      {
+       "id": "PS-19",
+       "requirement": "Reacquisition <=1 sec",
+       "measured": "0 completed (max —, 0 over 1 s); 1 unresolved at end (26.900 s)",
+       "tag": "MEASURED",
+       "status": "FAIL",
+       "evidence": "Loss of TRACKING -> next TRACKING, source time (PerformanceLog.recoveryEvents). Detector outage = first missed detection -> detection return."
+      },
+      {
+       "id": "PS-20",
+       "requirement": "Processing >=20 FPS",
+       "measured": "1304.6 FPS core (detector + Kalman + state machine, mean 0.77 ms/frame); end-to-end 111.9 FPS incl. decode",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Node offline · BrowserFrameTracker. Core clock only is graded; end-to-end depends on ffmpeg rgb24 (BT.709 limited->full), every frame."
+      },
+      {
+       "id": "B2-03",
+       "requirement": "Centroiding error and RMSE against evaluator references",
+       "measured": "no evaluator reference loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Load the evaluator reference (frame, x, y in source px) after the run; it is never sent to the tracker."
+      },
+      {
+       "id": "B2-04",
+       "requirement": "Acquisition/reacquisition/lock retention/FPS evidence",
+       "measured": "acquisition 0.233 s, 0 reacquisitions (max —), lock retention 1.5%, 1304.6 FPS",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Computed for this run and exported in the report / CSV."
+      },
+      {
+       "id": "B2-05",
+       "requirement": "Full-screen MP4 coordinates retained for comparison",
+       "measured": "827 per-frame centroids exported in full-frame source px (1920×1080)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "x = (u+0.5)·W/320 − 0.5, y = (v+0.5)·H/240 − 0.5. Detection runs at 320×240: sub-pixel centroid, but on that grid."
+      },
+      {
+       "id": "DEL-05",
+       "requirement": "Automatic report duration/FPS/acquisition/mean/max error/retention/processing time",
+       "measured": "duration, FPS, acquisition, retention, processing time present; mean/max error NOT VERIFIED",
+       "tag": "MEASURED",
+       "status": "PENDING",
+       "evidence": "Report is generated automatically; its error fields fill in from reference labels."
+      }
+     ],
+     "explanations": [
+      {
+       "title": "Loss at 0.633 s — not recovered",
+       "status": "UNRECOVERED AT END",
+       "frames": [
+        19,
+        826
+       ],
+       "why": "From frame 19 to the end: 447× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 14× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s unresolved: the video ended first.",
+       "feasible": "Unknown. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "The video ended while not tracking; counted as a pending loss, never as a success."
+      }
+     ],
+     "replay": {
+      "runs": 2,
+      "identical": true,
+      "second_trace_sha256": "20b0822623e3f1fac736b7408c3e74c67b8f5b83875ffa5c8ebe8a150befa925"
+     }
+    },
+    "cgt": {
+     "policy": "cgt",
+     "execution": "Node offline · PolicyFrameTracker (VideoTracker policy 'cgt')",
+     "decode": "ffmpeg rgb24 (BT.709 limited->full), every frame",
+     "metrics": {
+      "frames": 827,
+      "durationSec": 27.566899999999997,
+      "detectionRatePercent": 98.30713422007256,
+      "acceptedRatePercent": 96.6142684401451,
+      "missingDetectionFrames": 14,
+      "acquisitionTimeSec": 0.23333333333333334,
+      "acquisitionFrame": 7,
+      "lossEvents": 5,
+      "completedReacquisitions": 5,
+      "reacquisitionTimesSec": [
+       0.1333333333333333,
+       0.5,
+       0.36666666666666714,
+       0.0666777777777785,
+       0.09995555555555313
+      ],
+      "meanReacquisitionSec": 0.2333266666666664,
+      "maxReacquisitionSec": 0.5,
+      "pendingLoss": false,
+      "pendingLossSec": null,
+      "pendingNoDetection": null,
+      "recoveryEvents": [
+       {
+        "loss_at_s": 0.8000111111111111,
+        "missing_at_s": 0.8000111111111111,
+        "detected_return_at_s": 0.8666777777777778,
+        "locked_at_s": 0.9333444444444444,
+        "observed_outage_s": 0.06666666666666665,
+        "recovery_after_detection_s": 0.06666666666666665,
+        "total_reacquisition_s": 0.1333333333333333
+       },
+       {
+        "loss_at_s": 10.80011111111111,
+        "missing_at_s": 10.80011111111111,
+        "detected_return_at_s": 10.966788888888889,
+        "locked_at_s": 11.30011111111111,
+        "observed_outage_s": 0.16667777777777815,
+        "recovery_after_detection_s": 0.33332222222222185,
+        "total_reacquisition_s": 0.5
+       },
+       {
+        "loss_at_s": 12.666777777777778,
+        "missing_at_s": 12.666777777777778,
+        "detected_return_at_s": 12.700155555555556,
+        "locked_at_s": 13.033444444444445,
+        "observed_outage_s": 0.03337777777777795,
+        "recovery_after_detection_s": 0.3332888888888892,
+        "total_reacquisition_s": 0.36666666666666714
+       },
+       {
+        "loss_at_s": 13.433455555555556,
+        "missing_at_s": null,
+        "detected_return_at_s": 13.433455555555556,
+        "locked_at_s": 13.500133333333334,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.0666777777777785,
+        "total_reacquisition_s": 0.0666777777777785
+       },
+       {
+        "loss_at_s": 17.6002,
+        "missing_at_s": null,
+        "detected_return_at_s": 17.6002,
+        "locked_at_s": 17.700155555555554,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.09995555555555313,
+        "total_reacquisition_s": 0.09995555555555313
+       }
+      ],
+      "lockRetentionPercent": 94.92132472881124,
+      "postAcquisitionLossPercent": 4.268339281794463,
+      "trackingContinuityPercent": 95.73166071820553,
+      "longestLockSec": 9.866755555555553,
+      "processingMs": {
+       "samples": 827,
+       "mean": 0.6580189721886616,
+       "p95": 0.7832910000033735,
+       "max": 3.3629169999985606
+      },
+      "processingFps": 1519.7130208478072,
+      "wallSeconds": 7.5883372080000004,
+      "wallThroughputFps": 108.98303242614676,
+      "nis": {
+       "samples": 812,
+       "mean": 8.966062255945255,
+       "p95": 27.469090421183022,
+       "max": 414.5309509659672,
+       "withinNis95Percent": 48.152709359605915
+      },
+      "innovationPx": {
+       "samples": 812,
+       "mean": 14.109498937216364,
+       "p95": 30.433669288063797,
+       "max": 379.32937923980967
+      },
+      "boresightOffsetPx": {
+       "samples": 813,
+       "mean": 75.65405733626667,
+       "max": 166.79849710730986,
+       "rmse": 83.93862876273133
+      },
+      "decisions": {
+       "ACCEPT_STATISTICAL": 623,
+       "ACCEPT_MANEUVER": 142,
+       "NO_DETECTION": 14,
+       "ACCEPT_NOISE_ADAPT": 34,
+       "REJECT_IMPLAUSIBLE": 14
+      },
+      "rejections": {
+       "evidence": 5,
+       "no_candidates": 6,
+       "core_area": 3
+      },
+      "stateSeconds": {
+       "ACQUIRING": 0.23334444444444444,
+       "TRACKING": 26.166866666666664,
+       "DEGRADED": 0.5334111111111116,
+       "REACQUIRING": 0.633277777777779
+      },
+      "trackerResets": 0
+     },
+     "trace_sha256": "c30c7edad72f727d746a72152c4b48c2bfedbd6b0a18617df3c75adc84e01efc",
+     "ps": [
+      {
+       "id": "B2-01",
+       "requirement": "Evaluator MP4 input around30FPS",
+       "measured": "30.000 FPS source (827 frames, avc1) read from the MP4 sample table",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Container stts/ctts; \"around 30\" read as ±1 FPS (this tool's tolerance)."
+      },
+      {
+       "id": "B2-02",
+       "requirement": "Bypass PTZ/virtual-camera source",
+       "measured": "827/827 frames taken straight from the MP4; 0 camera commands applied to pixels",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "CONTROL INPUT: OBSERVATION ONLY — the advisory gimbal model never moves recorded pixels (VideoTracker)."
+      },
+      {
+       "id": "PS-16",
+       "requirement": "Acquisition <=2 sec",
+       "measured": "0.233 s (frame 7)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "First TRACKING sample, source time from frame 0; includes any beacon-absent lead-in."
+      },
+      {
+       "id": "PS-17",
+       "requirement": "Tracking error <=10 px",
+       "measured": "scored once reference labels are loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "NO_GROUND_TRUTH. Boresight offset (distance to frame centre) is NOT tracking error and is never graded as such. Load a reference file to score."
+      },
+      {
+       "id": "PS-18",
+       "requirement": "Target loss <5%",
+       "measured": "4.27% of time after first lock not TRACKING (5 loss events)",
+       "tag": "CALCULATED",
+       "status": "PASS",
+       "evidence": "Time-weighted from measured per-frame states (PerformanceLog.postAcquisitionLossPercent). Beacon-off time counts as loss."
+      },
+      {
+       "id": "PS-19",
+       "requirement": "Reacquisition <=1 sec",
+       "measured": "5 completed (max 0.500 s, 0 over 1 s)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Loss of TRACKING -> next TRACKING, source time (PerformanceLog.recoveryEvents). Detector outage = first missed detection -> detection return."
+      },
+      {
+       "id": "PS-20",
+       "requirement": "Processing >=20 FPS",
+       "measured": "1519.7 FPS core (detector + Kalman + state machine, mean 0.66 ms/frame); end-to-end 109.0 FPS incl. decode",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Node offline · PolicyFrameTracker (VideoTracker policy 'cgt'). Core clock only is graded; end-to-end depends on ffmpeg rgb24 (BT.709 limited->full), every frame."
+      },
+      {
+       "id": "B2-03",
+       "requirement": "Centroiding error and RMSE against evaluator references",
+       "measured": "no evaluator reference loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Load the evaluator reference (frame, x, y in source px) after the run; it is never sent to the tracker."
+      },
+      {
+       "id": "B2-04",
+       "requirement": "Acquisition/reacquisition/lock retention/FPS evidence",
+       "measured": "acquisition 0.233 s, 5 reacquisitions (max 0.500 s), lock retention 94.9%, 1519.7 FPS",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Computed for this run and exported in the report / CSV."
+      },
+      {
+       "id": "B2-05",
+       "requirement": "Full-screen MP4 coordinates retained for comparison",
+       "measured": "827 per-frame centroids exported in full-frame source px (1920×1080)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "x = (u+0.5)·W/320 − 0.5, y = (v+0.5)·H/240 − 0.5. Detection runs at 320×240: sub-pixel centroid, but on that grid."
+      },
+      {
+       "id": "DEL-05",
+       "requirement": "Automatic report duration/FPS/acquisition/mean/max error/retention/processing time",
+       "measured": "duration, FPS, acquisition, retention, processing time present; mean/max error NOT VERIFIED",
+       "tag": "MEASURED",
+       "status": "PENDING",
+       "evidence": "Report is generated automatically; its error fields fill in from reference labels."
+      }
+     ],
+     "explanations": [
+      {
+       "title": "Loss 1 at 0.800 s",
+       "frames": [
+        24,
+        28
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 24: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.133 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.067 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 0.933 s (frame 28)."
+      },
+      {
+       "title": "Loss 2 at 10.800 s",
+       "frames": [
+        324,
+        339
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 324: 5× NO_DETECTION (no candidate passed the detector); 3× REJECT_IMPLAUSIBLE (a candidate would have needed a physically impossible jump).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "physical-motion gate; PS-19 reacquisition <=1 s: measured 0.500 s total, 0.333 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.167 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 11.300 s (frame 339)."
+      },
+      {
+       "title": "Loss 3 at 12.667 s",
+       "frames": [
+        380,
+        391
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 380: 3× REJECT_IMPLAUSIBLE (a candidate would have needed a physically impossible jump); 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "physical-motion gate; PS-19 reacquisition <=1 s: measured 0.367 s total, 0.333 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 13.033 s (frame 391)."
+      },
+      {
+       "title": "Loss 4 at 13.433 s",
+       "frames": [
+        403,
+        405
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 403: 1× REJECT_IMPLAUSIBLE (a candidate would have needed a physically impossible jump).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "physical-motion gate; PS-19 reacquisition <=1 s: measured 0.067 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 13.500 s (frame 405)."
+      },
+      {
+       "title": "Loss 5 at 17.600 s",
+       "frames": [
+        528,
+        531
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 528: 1× REJECT_IMPLAUSIBLE (a candidate would have needed a physically impossible jump).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "physical-motion gate; PS-19 reacquisition <=1 s: measured 0.100 s total, 0.100 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 17.700 s (frame 531)."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rv_20260920_065047",
+   "name": "Tiled wall — intermittent beacon",
+   "condition": "Textured grey tile wall; the laser is switched off and on several times (real disappearance / reacquisition events).",
+   "profile": "green_laser",
+   "analysis_size": [
+    320,
+    240
+   ],
+   "labels": [
+    "REAL_VIDEO",
+    "NO_GROUND_TRUTH"
+   ],
+   "ground_truth": false,
+   "ground_truth_note": "No frozen labels exist for this recording (it is not in datasets/real-recordings.json); no accuracy claim is made.",
+   "dataset_status": "Real phone recording from the 2026-09-20 session (phone_a). Not part of the dataset manifest; not in the sealed split.",
+   "original": {
+    "filename": "20260920_065047.mp4",
+    "bytes": 164408019,
+    "sha256": "f74ed38386ae3d3a85d96337cfae472f62d3a20bedc3d83380db14360f2f0433"
+   },
+   "copy": {
+    "path": "public/benchmark/20260920_065047_h264_1080p.mp4",
+    "url": "/benchmark/20260920_065047_h264_1080p.mp4",
+    "bytes": 11382244,
+    "sha256": "ed6ca1ba0d710d9bbe5f497020d9e3aab26071d621a7c058c4406c6ddd9a2503",
+    "transcode_command": "ffmpeg -nostdin -v error -y -i <original 20260920_065047.mp4> -map 0:v:0 -an -sn -dn -vf scale=1920:1080:flags=area -fps_mode passthrough -enc_time_base:v demux -c:v libx264 -preset medium -crf 24 -g 15 -keyint_min 15 -sc_threshold 0 -bf 0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart public/benchmark/20260920_065047_h264_1080p.mp4"
+   },
+   "container": {
+    "codec": "avc1",
+    "width": 1920,
+    "height": 1080,
+    "rotationDeg": 0,
+    "timescale": 90000,
+    "frameCount": 668,
+    "durationSec": 22.26792222222222,
+    "fps": 29.998308478613733,
+    "minIntervalSec": 0.03326666666666611,
+    "maxIntervalSec": 0.03340000000000032,
+    "variableFrameRate": false,
+    "bFrames": false
+   },
+   "trace": {
+    "path": "public/benchmark/rv_20260920_065047.trace.json",
+    "url": "/benchmark/rv_20260920_065047.trace.json",
+    "bytes": 64951,
+    "sha256": "a7cc414bb7a3c1271cd709d8ae6429c21c96e7ad09073584787b12185c4ada75"
+   },
+   "arms": {
+    "baseline": {
+     "policy": "baseline",
+     "execution": "Node offline · BrowserFrameTracker",
+     "decode": "ffmpeg rgb24 (BT.709 limited->full), every frame",
+     "metrics": {
+      "frames": 668,
+      "durationSec": 22.267944444444442,
+      "detectionRatePercent": 67.51497005988024,
+      "acceptedRatePercent": 27.54491017964072,
+      "missingDetectionFrames": 217,
+      "acquisitionTimeSec": null,
+      "acquisitionFrame": null,
+      "lossEvents": 0,
+      "completedReacquisitions": 0,
+      "reacquisitionTimesSec": [],
+      "meanReacquisitionSec": null,
+      "maxReacquisitionSec": null,
+      "pendingLoss": false,
+      "pendingLossSec": null,
+      "pendingNoDetection": null,
+      "recoveryEvents": [],
+      "lockRetentionPercent": 0,
+      "postAcquisitionLossPercent": null,
+      "trackingContinuityPercent": null,
+      "longestLockSec": 0,
+      "processingMs": {
+       "samples": 668,
+       "mean": 0.6308884251497485,
+       "p95": 0.7718329999988782,
+       "max": 0.9486249999972642
+      },
+      "processingFps": 1585.0663289037814,
+      "wallSeconds": 6.212337542000001,
+      "wallThroughputFps": 107.52796278113117,
+      "nis": {
+       "samples": 450,
+       "mean": 166.10984631604484,
+       "p95": 715.1800606648943,
+       "max": 3139.3211226790954,
+       "withinNis95Percent": 30
+      },
+      "innovationPx": {
+       "samples": 450,
+       "mean": 55.02934989764298,
+       "p95": 226.73814153214812,
+       "max": 522.1704453375295
+      },
+      "boresightOffsetPx": {
+       "samples": 451,
+       "mean": 64.78933141806196,
+       "max": 148.9640932671156,
+       "rmse": 71.67381796126027
+      },
+      "decisions": {
+       "ACCEPT_STATISTICAL": 184,
+       "NO_DETECTION": 217,
+       "REJECT_STATISTICAL": 267
+      },
+      "rejections": {
+       "no_candidates": 194,
+       "core_area": 2,
+       "contrast": 19,
+       "evidence": 2
+      },
+      "stateSeconds": {
+       "ACQUIRING": 6.133622222222209,
+       "DEGRADED": 16.134322222222234
+      },
+      "trackerResets": 0
+     },
+     "trace_sha256": "18028674aa44c33d4b762096d57bb4447e35a77add19f17f5189e6cc6e1bb433",
+     "ps": [
+      {
+       "id": "B2-01",
+       "requirement": "Evaluator MP4 input around30FPS",
+       "measured": "29.998 FPS source (668 frames, avc1) read from the MP4 sample table",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Container stts/ctts; \"around 30\" read as ±1 FPS (this tool's tolerance)."
+      },
+      {
+       "id": "B2-02",
+       "requirement": "Bypass PTZ/virtual-camera source",
+       "measured": "668/668 frames taken straight from the MP4; 0 camera commands applied to pixels",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "CONTROL INPUT: OBSERVATION ONLY — the advisory gimbal model never moves recorded pixels (VideoTracker)."
+      },
+      {
+       "id": "PS-16",
+       "requirement": "Acquisition <=2 sec",
+       "measured": "no lock in 22.27 s",
+       "tag": "MEASURED",
+       "status": "FAIL",
+       "evidence": "First TRACKING sample, source time from frame 0 (PerformanceLog.acquisitionTimeSec)."
+      },
+      {
+       "id": "PS-17",
+       "requirement": "Tracking error <=10 px",
+       "measured": "scored once reference labels are loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "NO_GROUND_TRUTH. Boresight offset (distance to frame centre) is NOT tracking error and is never graded as such. Load a reference file to score."
+      },
+      {
+       "id": "PS-18",
+       "requirement": "Target loss <5%",
+       "measured": "no lock, so post-lock loss is undefined",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "See PS-16."
+      },
+      {
+       "id": "PS-19",
+       "requirement": "Reacquisition <=1 sec",
+       "measured": "no loss occurred",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Requirement not exercised by this video. Loss of TRACKING -> next TRACKING, source time (PerformanceLog.recoveryEvents). Detector outage = first missed detection -> detection return."
+      },
+      {
+       "id": "PS-20",
+       "requirement": "Processing >=20 FPS",
+       "measured": "1585.1 FPS core (detector + Kalman + state machine, mean 0.63 ms/frame); end-to-end 107.5 FPS incl. decode",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Node offline · BrowserFrameTracker. Core clock only is graded; end-to-end depends on ffmpeg rgb24 (BT.709 limited->full), every frame."
+      },
+      {
+       "id": "B2-03",
+       "requirement": "Centroiding error and RMSE against evaluator references",
+       "measured": "no evaluator reference loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Load the evaluator reference (frame, x, y in source px) after the run; it is never sent to the tracker."
+      },
+      {
+       "id": "B2-04",
+       "requirement": "Acquisition/reacquisition/lock retention/FPS evidence",
+       "measured": "acquisition —, 0 reacquisitions (max —), lock retention 0.0%, 1585.1 FPS",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Computed for this run and exported in the report / CSV."
+      },
+      {
+       "id": "B2-05",
+       "requirement": "Full-screen MP4 coordinates retained for comparison",
+       "measured": "668 per-frame centroids exported in full-frame source px (1920×1080)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "x = (u+0.5)·W/320 − 0.5, y = (v+0.5)·H/240 − 0.5. Detection runs at 320×240: sub-pixel centroid, but on that grid."
+      },
+      {
+       "id": "DEL-05",
+       "requirement": "Automatic report duration/FPS/acquisition/mean/max error/retention/processing time",
+       "measured": "duration, FPS, acquisition, retention, processing time present; mean/max error NOT VERIFIED",
+       "tag": "MEASURED",
+       "status": "PENDING",
+       "evidence": "Report is generated automatically; its error fields fill in from reference labels."
+      }
+     ],
+     "explanations": [
+      {
+       "title": "Never acquired",
+       "status": "NO LOCK",
+       "frames": [
+        0,
+        667
+       ],
+       "why": "No lock in 668 frames: 267× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 217× NO_DETECTION (no candidate passed the detector). Dominant detector rejection: no_candidates.",
+       "did": "The tracker confirmed a candidate over the lock dwell (ACQUIRING), then coasted on the Kalman prediction (DEGRADED).",
+       "expected": "8 consecutive accepted detections above the acquisition SNR floor.",
+       "limit": "per-axis NIS gate (25); PS-16 acquisition <=2 s never met.",
+       "feasible": "Unknown. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Run ended without lock. Check that the target profile (green laser vs grayscale beacon) matches the video."
+      }
+     ],
+     "replay": {
+      "runs": 2,
+      "identical": true,
+      "second_trace_sha256": "18028674aa44c33d4b762096d57bb4447e35a77add19f17f5189e6cc6e1bb433"
+     }
+    },
+    "cgt": {
+     "policy": "cgt",
+     "execution": "Node offline · PolicyFrameTracker (VideoTracker policy 'cgt')",
+     "decode": "ffmpeg rgb24 (BT.709 limited->full), every frame",
+     "metrics": {
+      "frames": 668,
+      "durationSec": 22.267944444444442,
+      "detectionRatePercent": 67.51497005988024,
+      "acceptedRatePercent": 66.61676646706587,
+      "missingDetectionFrames": 217,
+      "acquisitionTimeSec": 0.43335555555555555,
+      "acquisitionFrame": 13,
+      "lossEvents": 46,
+      "completedReacquisitions": 45,
+      "reacquisitionTimesSec": [
+       0.06666666666666665,
+       0.06667777777777784,
+       0.06666666666666643,
+       0.0999888888888889,
+       0.06666666666666687,
+       0.06666666666666643,
+       0.06666666666666732,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.13334444444444404,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.2666777777777778,
+       0.09999999999999964,
+       0.06667777777777673,
+       0.06666666666666643,
+       0.0666666666666682,
+       0.0666777777777785,
+       0.06672222222222146,
+       0.06666666666666643,
+       0.0666777777777785,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.09999999999999964,
+       0.0666888888888888,
+       0.09999999999999964,
+       0.06667777777777673,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.09997777777777728,
+       0.06666666666666643,
+       0.10000000000000142,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.09999999999999787,
+       0.09998888888888757,
+       0.06666666666666643,
+       0.06668888888888702,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.06666666666666643,
+       0.10000000000000142,
+       0.09999999999999787
+      ],
+      "meanReacquisitionSec": 0.08000296296296273,
+      "maxReacquisitionSec": 0.2666777777777778,
+      "pendingLoss": true,
+      "pendingLossSec": 0.03331111111111085,
+      "pendingNoDetection": true,
+      "recoveryEvents": [
+       {
+        "loss_at_s": 1.3000777777777779,
+        "missing_at_s": 1.3000777777777779,
+        "detected_return_at_s": 1.333411111111111,
+        "locked_at_s": 1.3667444444444445,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.03333333333333344,
+        "total_reacquisition_s": 0.06666666666666665
+       },
+       {
+        "loss_at_s": 1.900111111111111,
+        "missing_at_s": 1.900111111111111,
+        "detected_return_at_s": 1.9334444444444445,
+        "locked_at_s": 1.966788888888889,
+        "observed_outage_s": 0.03333333333333344,
+        "recovery_after_detection_s": 0.0333444444444444,
+        "total_reacquisition_s": 0.06667777777777784
+       },
+       {
+        "loss_at_s": 2.4668111111111113,
+        "missing_at_s": 2.4668111111111113,
+        "detected_return_at_s": 2.5001444444444445,
+        "locked_at_s": 2.5334777777777777,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 2.733511111111111,
+        "missing_at_s": 2.733511111111111,
+        "detected_return_at_s": 2.7668333333333335,
+        "locked_at_s": 2.8335,
+        "observed_outage_s": 0.033322222222222475,
+        "recovery_after_detection_s": 0.06666666666666643,
+        "total_reacquisition_s": 0.0999888888888889
+       },
+       {
+        "loss_at_s": 3.0001777777777776,
+        "missing_at_s": 3.0001777777777776,
+        "detected_return_at_s": 3.0335,
+        "locked_at_s": 3.0668444444444445,
+        "observed_outage_s": 0.033322222222222475,
+        "recovery_after_detection_s": 0.0333444444444444,
+        "total_reacquisition_s": 0.06666666666666687
+       },
+       {
+        "loss_at_s": 3.766888888888889,
+        "missing_at_s": 3.766888888888889,
+        "detected_return_at_s": 3.800222222222222,
+        "locked_at_s": 3.8335555555555554,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 4.000233333333333,
+        "missing_at_s": 4.000233333333333,
+        "detected_return_at_s": 4.033566666666666,
+        "locked_at_s": 4.0669,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.0333333333333341,
+        "total_reacquisition_s": 0.06666666666666732
+       },
+       {
+        "loss_at_s": 4.733611111111111,
+        "missing_at_s": 4.733611111111111,
+        "detected_return_at_s": 4.766944444444444,
+        "locked_at_s": 4.800277777777778,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 4.966955555555556,
+        "missing_at_s": 4.966955555555556,
+        "detected_return_at_s": 5.000288888888889,
+        "locked_at_s": 5.033622222222222,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 5.667,
+        "missing_at_s": 5.667,
+        "detected_return_at_s": 5.700333333333333,
+        "locked_at_s": 5.733666666666666,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 5.900344444444444,
+        "missing_at_s": 5.900344444444444,
+        "detected_return_at_s": 5.933677777777778,
+        "locked_at_s": 5.967011111111111,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 6.867066666666667,
+        "missing_at_s": 6.867066666666667,
+        "detected_return_at_s": 6.967066666666667,
+        "locked_at_s": 7.000411111111111,
+        "observed_outage_s": 0.09999999999999964,
+        "recovery_after_detection_s": 0.0333444444444444,
+        "total_reacquisition_s": 0.13334444444444404
+       },
+       {
+        "loss_at_s": 8.6005,
+        "missing_at_s": 8.6005,
+        "detected_return_at_s": 8.633833333333333,
+        "locked_at_s": 8.667166666666667,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 8.800511111111112,
+        "missing_at_s": 8.800511111111112,
+        "detected_return_at_s": 8.833844444444445,
+        "locked_at_s": 8.867177777777778,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 9.000522222222223,
+        "missing_at_s": 9.000522222222223,
+        "detected_return_at_s": 9.233866666666666,
+        "locked_at_s": 9.2672,
+        "observed_outage_s": 0.2333444444444428,
+        "recovery_after_detection_s": 0.03333333333333499,
+        "total_reacquisition_s": 0.2666777777777778
+       },
+       {
+        "loss_at_s": 10.433944444444444,
+        "missing_at_s": 10.433944444444444,
+        "detected_return_at_s": 10.467277777777777,
+        "locked_at_s": 10.533944444444444,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.06666666666666643,
+        "total_reacquisition_s": 0.09999999999999964
+       },
+       {
+        "loss_at_s": 11.033977777777778,
+        "missing_at_s": 11.033977777777778,
+        "detected_return_at_s": 11.067322222222222,
+        "locked_at_s": 11.100655555555555,
+        "observed_outage_s": 0.03334444444444351,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06667777777777673
+       },
+       {
+        "loss_at_s": 12.0007,
+        "missing_at_s": 12.0007,
+        "detected_return_at_s": 12.034033333333333,
+        "locked_at_s": 12.067366666666667,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 12.600733333333332,
+        "missing_at_s": 12.600733333333332,
+        "detected_return_at_s": 12.634055555555555,
+        "locked_at_s": 12.6674,
+        "observed_outage_s": 0.03332222222222292,
+        "recovery_after_detection_s": 0.03334444444444529,
+        "total_reacquisition_s": 0.0666666666666682
+       },
+       {
+        "loss_at_s": 13.167433333333333,
+        "missing_at_s": 13.167433333333333,
+        "detected_return_at_s": 13.200755555555556,
+        "locked_at_s": 13.234111111111112,
+        "observed_outage_s": 0.03332222222222292,
+        "recovery_after_detection_s": 0.03335555555555558,
+        "total_reacquisition_s": 0.0666777777777785
+       },
+       {
+        "loss_at_s": 13.367444444444445,
+        "missing_at_s": 13.367444444444445,
+        "detected_return_at_s": 13.400777777777778,
+        "locked_at_s": 13.434166666666666,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033388888888888246,
+        "total_reacquisition_s": 0.06672222222222146
+       },
+       {
+        "loss_at_s": 13.567455555555556,
+        "missing_at_s": 13.567455555555556,
+        "detected_return_at_s": 13.60078888888889,
+        "locked_at_s": 13.634122222222222,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 13.767455555555555,
+        "missing_at_s": 13.767455555555555,
+        "detected_return_at_s": 13.800788888888889,
+        "locked_at_s": 13.834133333333334,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.03334444444444529,
+        "total_reacquisition_s": 0.0666777777777785
+       },
+       {
+        "loss_at_s": 14.134155555555555,
+        "missing_at_s": 14.134155555555555,
+        "detected_return_at_s": 14.167488888888888,
+        "locked_at_s": 14.200822222222222,
+        "observed_outage_s": 0.033333333333333215,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 14.334166666666667,
+        "missing_at_s": 14.334166666666667,
+        "detected_return_at_s": 14.36748888888889,
+        "locked_at_s": 14.400833333333333,
+        "observed_outage_s": 0.03332222222222292,
+        "recovery_after_detection_s": 0.03334444444444351,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 14.500844444444445,
+        "missing_at_s": 14.500844444444445,
+        "detected_return_at_s": 14.5675,
+        "locked_at_s": 14.600844444444444,
+        "observed_outage_s": 0.06665555555555613,
+        "recovery_after_detection_s": 0.03334444444444351,
+        "total_reacquisition_s": 0.09999999999999964
+       },
+       {
+        "loss_at_s": 15.100866666666667,
+        "missing_at_s": 15.100866666666667,
+        "detected_return_at_s": 15.134211111111112,
+        "locked_at_s": 15.167555555555555,
+        "observed_outage_s": 0.03334444444444529,
+        "recovery_after_detection_s": 0.03334444444444351,
+        "total_reacquisition_s": 0.0666888888888888
+       },
+       {
+        "loss_at_s": 15.80091111111111,
+        "missing_at_s": 15.80091111111111,
+        "detected_return_at_s": 15.867577777777777,
+        "locked_at_s": 15.90091111111111,
+        "observed_outage_s": 0.06666666666666643,
+        "recovery_after_detection_s": 0.033333333333333215,
+        "total_reacquisition_s": 0.09999999999999964
+       },
+       {
+        "loss_at_s": 16.034255555555557,
+        "missing_at_s": null,
+        "detected_return_at_s": 16.034255555555557,
+        "locked_at_s": 16.100933333333334,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.06667777777777673,
+        "total_reacquisition_s": 0.06667777777777673
+       },
+       {
+        "loss_at_s": 16.200944444444445,
+        "missing_at_s": 16.200944444444445,
+        "detected_return_at_s": 16.234266666666667,
+        "locked_at_s": 16.267611111111112,
+        "observed_outage_s": 0.03332222222222114,
+        "recovery_after_detection_s": 0.03334444444444529,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 16.567622222222223,
+        "missing_at_s": 16.567622222222223,
+        "detected_return_at_s": 16.600955555555554,
+        "locked_at_s": 16.63428888888889,
+        "observed_outage_s": 0.03333333333333144,
+        "recovery_after_detection_s": 0.03333333333333499,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 16.767666666666667,
+        "missing_at_s": 16.767666666666667,
+        "detected_return_at_s": 16.800966666666667,
+        "locked_at_s": 16.867644444444444,
+        "observed_outage_s": 0.03330000000000055,
+        "recovery_after_detection_s": 0.06667777777777673,
+        "total_reacquisition_s": 0.09997777777777728
+       },
+       {
+        "loss_at_s": 17.334333333333333,
+        "missing_at_s": 17.334333333333333,
+        "detected_return_at_s": 17.36766666666667,
+        "locked_at_s": 17.401,
+        "observed_outage_s": 0.03333333333333499,
+        "recovery_after_detection_s": 0.03333333333333144,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 17.501022222222222,
+        "missing_at_s": 17.501022222222222,
+        "detected_return_at_s": 17.534344444444443,
+        "locked_at_s": 17.601022222222223,
+        "observed_outage_s": 0.03332222222222114,
+        "recovery_after_detection_s": 0.06667777777778028,
+        "total_reacquisition_s": 0.10000000000000142
+       },
+       {
+        "loss_at_s": 17.8677,
+        "missing_at_s": 17.8677,
+        "detected_return_at_s": 17.901033333333334,
+        "locked_at_s": 17.934366666666666,
+        "observed_outage_s": 0.03333333333333499,
+        "recovery_after_detection_s": 0.03333333333333144,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 18.067711111111112,
+        "missing_at_s": 18.067711111111112,
+        "detected_return_at_s": 18.101044444444444,
+        "locked_at_s": 18.13437777777778,
+        "observed_outage_s": 0.03333333333333144,
+        "recovery_after_detection_s": 0.03333333333333499,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 18.934433333333335,
+        "missing_at_s": 18.934433333333335,
+        "detected_return_at_s": 19.0011,
+        "locked_at_s": 19.034433333333332,
+        "observed_outage_s": 0.06666666666666643,
+        "recovery_after_detection_s": 0.03333333333333144,
+        "total_reacquisition_s": 0.09999999999999787
+       },
+       {
+        "loss_at_s": 19.867833333333333,
+        "missing_at_s": 19.867833333333333,
+        "detected_return_at_s": 19.901144444444444,
+        "locked_at_s": 19.96782222222222,
+        "observed_outage_s": 0.03331111111111085,
+        "recovery_after_detection_s": 0.06667777777777673,
+        "total_reacquisition_s": 0.09998888888888757
+       },
+       {
+        "loss_at_s": 20.201166666666666,
+        "missing_at_s": 20.201166666666666,
+        "detected_return_at_s": 20.2345,
+        "locked_at_s": 20.267833333333332,
+        "observed_outage_s": 0.03333333333333499,
+        "recovery_after_detection_s": 0.03333333333333144,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 20.40117777777778,
+        "missing_at_s": 20.40117777777778,
+        "detected_return_at_s": 20.43451111111111,
+        "locked_at_s": 20.467866666666666,
+        "observed_outage_s": 0.03333333333333144,
+        "recovery_after_detection_s": 0.03335555555555558,
+        "total_reacquisition_s": 0.06668888888888702
+       },
+       {
+        "loss_at_s": 20.567855555555557,
+        "missing_at_s": 20.567855555555557,
+        "detected_return_at_s": 20.60118888888889,
+        "locked_at_s": 20.634522222222223,
+        "observed_outage_s": 0.03333333333333144,
+        "recovery_after_detection_s": 0.03333333333333499,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 20.734533333333335,
+        "missing_at_s": 20.734533333333335,
+        "detected_return_at_s": 20.767866666666666,
+        "locked_at_s": 20.8012,
+        "observed_outage_s": 0.03333333333333144,
+        "recovery_after_detection_s": 0.03333333333333499,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 20.934544444444445,
+        "missing_at_s": 20.934544444444445,
+        "detected_return_at_s": 20.967877777777776,
+        "locked_at_s": 21.00121111111111,
+        "observed_outage_s": 0.03333333333333144,
+        "recovery_after_detection_s": 0.03333333333333499,
+        "total_reacquisition_s": 0.06666666666666643
+       },
+       {
+        "loss_at_s": 21.46791111111111,
+        "missing_at_s": 21.46791111111111,
+        "detected_return_at_s": 21.50123333333333,
+        "locked_at_s": 21.567911111111112,
+        "observed_outage_s": 0.03332222222222114,
+        "recovery_after_detection_s": 0.06667777777778028,
+        "total_reacquisition_s": 0.10000000000000142
+       },
+       {
+        "loss_at_s": 21.967933333333335,
+        "missing_at_s": 21.967933333333335,
+        "detected_return_at_s": 22.03461111111111,
+        "locked_at_s": 22.067933333333333,
+        "observed_outage_s": 0.06667777777777673,
+        "recovery_after_detection_s": 0.03332222222222114,
+        "total_reacquisition_s": 0.09999999999999787
+       }
+      ],
+      "lockRetentionPercent": 81.58753364951609,
+      "postAcquisitionLossPercent": 16.793181867912985,
+      "trackingContinuityPercent": 83.20681813208702,
+      "longestLockSec": 1.6000888888888882,
+      "processingMs": {
+       "samples": 668,
+       "mean": 0.6568098562873568,
+       "p95": 0.8321250000008149,
+       "max": 2.6716249999954016
+      },
+      "processingFps": 1522.510648138776,
+      "wallSeconds": 6.436223417000001,
+      "wallThroughputFps": 103.7875717980223,
+      "nis": {
+       "samples": 450,
+       "mean": 3.3341165640494994,
+       "p95": 11.424094304797869,
+       "max": 88.24826836728334,
+       "withinNis95Percent": 79.55555555555556
+      },
+      "innovationPx": {
+       "samples": 450,
+       "mean": 14.337821335145227,
+       "p95": 44.3059738401949,
+       "max": 99.51538823759468
+      },
+      "boresightOffsetPx": {
+       "samples": 451,
+       "mean": 64.78933141806196,
+       "max": 148.9640932671156,
+       "rmse": 71.67381796126027
+      },
+      "decisions": {
+       "ACCEPT_STATISTICAL": 397,
+       "NO_DETECTION": 217,
+       "ACCEPT_MANEUVER": 23,
+       "ACCEPT_NOISE_ADAPT": 25,
+       "REJECT_IMPLAUSIBLE": 6
+      },
+      "rejections": {
+       "no_candidates": 194,
+       "core_area": 2,
+       "contrast": 19,
+       "evidence": 2
+      },
+      "stateSeconds": {
+       "ACQUIRING": 0.36668888888888884,
+       "DEGRADED": 1.966844444444459,
+       "TRACKING": 18.167866666666658,
+       "REACQUIRING": 1.7665444444444394
+      },
+      "trackerResets": 0
+     },
+     "trace_sha256": "4ff7d07361d3e524ac7699585537545ecd8c172d11e26cd6b6dcacbec5abf09f",
+     "ps": [
+      {
+       "id": "B2-01",
+       "requirement": "Evaluator MP4 input around30FPS",
+       "measured": "29.998 FPS source (668 frames, avc1) read from the MP4 sample table",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Container stts/ctts; \"around 30\" read as ±1 FPS (this tool's tolerance)."
+      },
+      {
+       "id": "B2-02",
+       "requirement": "Bypass PTZ/virtual-camera source",
+       "measured": "668/668 frames taken straight from the MP4; 0 camera commands applied to pixels",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "CONTROL INPUT: OBSERVATION ONLY — the advisory gimbal model never moves recorded pixels (VideoTracker)."
+      },
+      {
+       "id": "PS-16",
+       "requirement": "Acquisition <=2 sec",
+       "measured": "0.433 s (frame 13)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "First TRACKING sample, source time from frame 0; includes any beacon-absent lead-in."
+      },
+      {
+       "id": "PS-17",
+       "requirement": "Tracking error <=10 px",
+       "measured": "scored once reference labels are loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "NO_GROUND_TRUTH. Boresight offset (distance to frame centre) is NOT tracking error and is never graded as such. Load a reference file to score."
+      },
+      {
+       "id": "PS-18",
+       "requirement": "Target loss <5%",
+       "measured": "16.79% of time after first lock not TRACKING (46 loss events)",
+       "tag": "CALCULATED",
+       "status": "FAIL",
+       "evidence": "Time-weighted from measured per-frame states (PerformanceLog.postAcquisitionLossPercent). Beacon-off time counts as loss."
+      },
+      {
+       "id": "PS-19",
+       "requirement": "Reacquisition <=1 sec",
+       "measured": "45 completed (max 0.267 s, 0 over 1 s); 1 unresolved at end (0.033 s)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Loss of TRACKING -> next TRACKING, source time (PerformanceLog.recoveryEvents). Detector outage = first missed detection -> detection return."
+      },
+      {
+       "id": "PS-20",
+       "requirement": "Processing >=20 FPS",
+       "measured": "1522.5 FPS core (detector + Kalman + state machine, mean 0.66 ms/frame); end-to-end 103.8 FPS incl. decode",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Node offline · PolicyFrameTracker (VideoTracker policy 'cgt'). Core clock only is graded; end-to-end depends on ffmpeg rgb24 (BT.709 limited->full), every frame."
+      },
+      {
+       "id": "B2-03",
+       "requirement": "Centroiding error and RMSE against evaluator references",
+       "measured": "no evaluator reference loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Load the evaluator reference (frame, x, y in source px) after the run; it is never sent to the tracker."
+      },
+      {
+       "id": "B2-04",
+       "requirement": "Acquisition/reacquisition/lock retention/FPS evidence",
+       "measured": "acquisition 0.433 s, 45 reacquisitions (max 0.267 s), lock retention 81.6%, 1522.5 FPS",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Computed for this run and exported in the report / CSV."
+      },
+      {
+       "id": "B2-05",
+       "requirement": "Full-screen MP4 coordinates retained for comparison",
+       "measured": "668 per-frame centroids exported in full-frame source px (1920×1080)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "x = (u+0.5)·W/320 − 0.5, y = (v+0.5)·H/240 − 0.5. Detection runs at 320×240: sub-pixel centroid, but on that grid."
+      },
+      {
+       "id": "DEL-05",
+       "requirement": "Automatic report duration/FPS/acquisition/mean/max error/retention/processing time",
+       "measured": "duration, FPS, acquisition, retention, processing time present; mean/max error NOT VERIFIED",
+       "tag": "MEASURED",
+       "status": "PENDING",
+       "evidence": "Report is generated automatically; its error fields fill in from reference labels."
+      }
+     ],
+     "explanations": [
+      {
+       "title": "Loss 1 at 1.300 s",
+       "frames": [
+        39,
+        41
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 39: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 1.367 s (frame 41)."
+      },
+      {
+       "title": "Loss 2 at 1.900 s",
+       "frames": [
+        57,
+        59
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 57: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 1.967 s (frame 59)."
+      },
+      {
+       "title": "Loss 3 at 2.467 s",
+       "frames": [
+        74,
+        76
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 74: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 2.533 s (frame 76)."
+      },
+      {
+       "title": "Loss 4 at 2.734 s",
+       "frames": [
+        82,
+        85
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 82: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 2.833 s (frame 85)."
+      },
+      {
+       "title": "Loss 5 at 3.000 s",
+       "frames": [
+        90,
+        92
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 90: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 3.067 s (frame 92)."
+      },
+      {
+       "title": "Loss 6 at 3.767 s",
+       "frames": [
+        113,
+        115
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 113: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 3.834 s (frame 115)."
+      },
+      {
+       "title": "Loss 7 at 4.000 s",
+       "frames": [
+        120,
+        122
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 120: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 4.067 s (frame 122)."
+      },
+      {
+       "title": "Loss 8 at 4.734 s",
+       "frames": [
+        142,
+        144
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 142: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 4.800 s (frame 144)."
+      },
+      {
+       "title": "Loss 9 at 4.967 s",
+       "frames": [
+        149,
+        151
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 149: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 5.034 s (frame 151)."
+      },
+      {
+       "title": "Loss 10 at 5.667 s",
+       "frames": [
+        170,
+        172
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 170: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 5.734 s (frame 172)."
+      },
+      {
+       "title": "Loss 11 at 5.900 s",
+       "frames": [
+        177,
+        179
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 177: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 5.967 s (frame 179)."
+      },
+      {
+       "title": "Loss 12 at 6.867 s",
+       "frames": [
+        206,
+        210
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 206: 3× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.133 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.100 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 7.000 s (frame 210)."
+      },
+      {
+       "title": "Loss 13 at 8.601 s",
+       "frames": [
+        258,
+        260
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 258: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 8.667 s (frame 260)."
+      },
+      {
+       "title": "Loss 14 at 8.801 s",
+       "frames": [
+        264,
+        266
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 264: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 8.867 s (frame 266)."
+      },
+      {
+       "title": "Loss 15 at 9.001 s",
+       "frames": [
+        270,
+        278
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 270: 5× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.267 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.233 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 9.267 s (frame 278)."
+      },
+      {
+       "title": "Loss 16 at 10.434 s",
+       "frames": [
+        313,
+        316
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 313: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 10.534 s (frame 316)."
+      },
+      {
+       "title": "Loss 17 at 11.034 s",
+       "frames": [
+        331,
+        333
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 331: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 11.101 s (frame 333)."
+      },
+      {
+       "title": "Loss 18 at 12.001 s",
+       "frames": [
+        360,
+        362
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 360: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 12.067 s (frame 362)."
+      },
+      {
+       "title": "Loss 19 at 12.601 s",
+       "frames": [
+        378,
+        380
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 378: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 12.667 s (frame 380)."
+      },
+      {
+       "title": "Loss 20 at 13.167 s",
+       "frames": [
+        395,
+        397
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 395: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 13.234 s (frame 397)."
+      },
+      {
+       "title": "Loss 21 at 13.367 s",
+       "frames": [
+        401,
+        403
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 401: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 13.434 s (frame 403)."
+      },
+      {
+       "title": "Loss 22 at 13.567 s",
+       "frames": [
+        407,
+        409
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 407: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 13.634 s (frame 409)."
+      },
+      {
+       "title": "Loss 23 at 13.767 s",
+       "frames": [
+        413,
+        415
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 413: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 13.834 s (frame 415)."
+      },
+      {
+       "title": "Loss 24 at 14.134 s",
+       "frames": [
+        424,
+        426
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 424: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 14.201 s (frame 426)."
+      },
+      {
+       "title": "Loss 25 at 14.334 s",
+       "frames": [
+        430,
+        432
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 430: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 14.401 s (frame 432)."
+      },
+      {
+       "title": "Loss 26 at 14.501 s",
+       "frames": [
+        435,
+        438
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 435: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.067 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 14.601 s (frame 438)."
+      },
+      {
+       "title": "Loss 27 at 15.101 s",
+       "frames": [
+        453,
+        455
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 453: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 15.168 s (frame 455)."
+      },
+      {
+       "title": "Loss 28 at 15.801 s",
+       "frames": [
+        474,
+        477
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 474: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.067 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 15.901 s (frame 477)."
+      },
+      {
+       "title": "Loss 29 at 16.034 s",
+       "frames": [
+        481,
+        483
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 481: 1× REJECT_IMPLAUSIBLE (a candidate would have needed a physically impossible jump).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "physical-motion gate; PS-19 reacquisition <=1 s: measured 0.067 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 16.101 s (frame 483)."
+      },
+      {
+       "title": "Loss 30 at 16.201 s",
+       "frames": [
+        486,
+        488
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 486: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 16.268 s (frame 488)."
+      },
+      {
+       "title": "Loss 31 at 16.568 s",
+       "frames": [
+        497,
+        499
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 497: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 16.634 s (frame 499)."
+      },
+      {
+       "title": "Loss 32 at 16.768 s",
+       "frames": [
+        503,
+        506
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 503: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 16.868 s (frame 506)."
+      },
+      {
+       "title": "Loss 33 at 17.334 s",
+       "frames": [
+        520,
+        522
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 520: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 17.401 s (frame 522)."
+      },
+      {
+       "title": "Loss 34 at 17.501 s",
+       "frames": [
+        525,
+        528
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 525: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 17.601 s (frame 528)."
+      },
+      {
+       "title": "Loss 35 at 17.868 s",
+       "frames": [
+        536,
+        538
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 536: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 17.934 s (frame 538)."
+      },
+      {
+       "title": "Loss 36 at 18.068 s",
+       "frames": [
+        542,
+        544
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 542: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 18.134 s (frame 544)."
+      },
+      {
+       "title": "Loss 37 at 18.934 s",
+       "frames": [
+        568,
+        571
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 568: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.067 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 19.034 s (frame 571)."
+      },
+      {
+       "title": "Loss 38 at 19.868 s",
+       "frames": [
+        596,
+        599
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 596: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 19.968 s (frame 599)."
+      },
+      {
+       "title": "Loss 39 at 20.201 s",
+       "frames": [
+        606,
+        608
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 606: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 20.268 s (frame 608)."
+      },
+      {
+       "title": "Loss 40 at 20.401 s",
+       "frames": [
+        612,
+        614
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 612: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 20.468 s (frame 614)."
+      },
+      {
+       "title": "Loss 41 at 20.568 s",
+       "frames": [
+        617,
+        619
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 617: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 20.635 s (frame 619)."
+      },
+      {
+       "title": "Loss 42 at 20.735 s",
+       "frames": [
+        622,
+        624
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 622: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 20.801 s (frame 624)."
+      },
+      {
+       "title": "Loss 43 at 20.935 s",
+       "frames": [
+        628,
+        630
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 628: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.067 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 21.001 s (frame 630)."
+      },
+      {
+       "title": "Loss 44 at 21.468 s",
+       "frames": [
+        644,
+        647
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 644: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.067 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.033 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 21.568 s (frame 647)."
+      },
+      {
+       "title": "Loss 45 at 21.968 s",
+       "frames": [
+        659,
+        662
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 659: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.100 s total, 0.033 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.067 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 22.068 s (frame 662)."
+      },
+      {
+       "title": "Loss at 22.201 s — not recovered",
+       "status": "UNRECOVERED AT END",
+       "frames": [
+        666,
+        667
+       ],
+       "why": "From frame 666 to the end: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s unresolved: the video ended first.",
+       "feasible": "Unknown. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "The video ended while not tracking; counted as a pending loss, never as a success."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rv_20260920_063934",
+   "name": "Dim magenta wall — 24 FPS, motion blur",
+   "condition": "Dim magenta-lit wall, visible beam streak through the air, fast sweeps smear the spot; phone delivered ~24 FPS (below the 30 FPS target).",
+   "profile": "green_laser",
+   "analysis_size": [
+    320,
+    240
+   ],
+   "labels": [
+    "REAL_VIDEO",
+    "NO_GROUND_TRUTH"
+   ],
+   "ground_truth": false,
+   "ground_truth_note": "No frozen labels exist for this recording (it is not in datasets/real-recordings.json); no accuracy claim is made.",
+   "dataset_status": "Real phone recording from the 2026-09-20 session (phone_a). Not part of the dataset manifest; not in the sealed split.",
+   "original": {
+    "filename": "20260920_063934.mp4",
+    "bytes": 272466808,
+    "sha256": "12d7975365ce087a592bfa211e72974f89482e0c8c4c479639e59be5a6b3df18"
+   },
+   "copy": {
+    "path": "public/benchmark/20260920_063934_h264_1080p.mp4",
+    "url": "/benchmark/20260920_063934_h264_1080p.mp4",
+    "bytes": 17284130,
+    "sha256": "75bfc6b888a7e3ec932a0133e281d219e0cd6689ea7a6e708a8ad80c1c53404f",
+    "transcode_command": "ffmpeg -nostdin -v error -y -i <original 20260920_063934.mp4> -map 0:v:0 -an -sn -dn -vf scale=1920:1080:flags=area -fps_mode passthrough -enc_time_base:v demux -c:v libx264 -preset medium -crf 24 -g 15 -keyint_min 15 -sc_threshold 0 -bf 0 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -movflags +faststart public/benchmark/20260920_063934_h264_1080p.mp4"
+   },
+   "container": {
+    "codec": "avc1",
+    "width": 1920,
+    "height": 1080,
+    "rotationDeg": 0,
+    "timescale": 90000,
+    "frameCount": 898,
+    "durationSec": 37.40672222222222,
+    "fps": 24.006380314886957,
+    "minIntervalSec": 0.04152222222222335,
+    "maxIntervalSec": 0.04178888888888821,
+    "variableFrameRate": false,
+    "bFrames": false
+   },
+   "trace": {
+    "path": "public/benchmark/rv_20260920_063934.trace.json",
+    "url": "/benchmark/rv_20260920_063934.trace.json",
+    "bytes": 96153,
+    "sha256": "559a7d72e2e4d271ee038e9b214cac5109597882629a5e8b7ceb26f83fd16aff"
+   },
+   "arms": {
+    "baseline": {
+     "policy": "baseline",
+     "execution": "Node offline · BrowserFrameTracker",
+     "decode": "ffmpeg rgb24 (BT.709 limited->full), every frame",
+     "metrics": {
+      "frames": 898,
+      "durationSec": 37.3984,
+      "detectionRatePercent": 94.43207126948775,
+      "acceptedRatePercent": 51.89309576837417,
+      "missingDetectionFrames": 50,
+      "acquisitionTimeSec": 3.3324444444444445,
+      "acquisitionFrame": 80,
+      "lossEvents": 12,
+      "completedReacquisitions": 11,
+      "reacquisitionTimesSec": [
+       2.2077444444444443,
+       15.995744444444444,
+       0.5415222222222198,
+       0.6248333333333349,
+       0.5415222222222233,
+       0.4582222222222221,
+       2.1244444444444426,
+       0.4582111111111118,
+       0.4582111111111118,
+       3.0825111111111134,
+       3.499077777777778
+      ],
+      "meanReacquisitionSec": 2.726549494949495,
+      "maxReacquisitionSec": 15.995744444444444,
+      "pendingLoss": true,
+      "pendingLossSec": 0.04165555555555045,
+      "pendingNoDetection": true,
+      "recoveryEvents": [
+       {
+        "loss_at_s": 3.3741,
+        "missing_at_s": 4.332177777777778,
+        "detected_return_at_s": 4.457144444444444,
+        "locked_at_s": 5.581844444444444,
+        "observed_outage_s": 0.12496666666666645,
+        "recovery_after_detection_s": 1.1246999999999998,
+        "total_reacquisition_s": 2.2077444444444443
+       },
+       {
+        "loss_at_s": 5.706822222222222,
+        "missing_at_s": 5.748477777777778,
+        "detected_return_at_s": 19.244888888888887,
+        "locked_at_s": 21.702566666666666,
+        "observed_outage_s": 13.49641111111111,
+        "recovery_after_detection_s": 2.4576777777777785,
+        "total_reacquisition_s": 15.995744444444444
+       },
+       {
+        "loss_at_s": 22.035811111111112,
+        "missing_at_s": null,
+        "detected_return_at_s": 22.035811111111112,
+        "locked_at_s": 22.577333333333332,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.5415222222222198,
+        "total_reacquisition_s": 0.5415222222222198
+       },
+       {
+        "loss_at_s": 22.743955555555555,
+        "missing_at_s": null,
+        "detected_return_at_s": 22.743955555555555,
+        "locked_at_s": 23.36878888888889,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.6248333333333349,
+        "total_reacquisition_s": 0.6248333333333349
+       },
+       {
+        "loss_at_s": 23.61872222222222,
+        "missing_at_s": null,
+        "detected_return_at_s": 23.61872222222222,
+        "locked_at_s": 24.160244444444444,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.5415222222222233,
+        "total_reacquisition_s": 0.5415222222222233
+       },
+       {
+        "loss_at_s": 24.41017777777778,
+        "missing_at_s": null,
+        "detected_return_at_s": 24.41017777777778,
+        "locked_at_s": 24.8684,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.4582222222222221,
+        "total_reacquisition_s": 0.4582222222222221
+       },
+       {
+        "loss_at_s": 24.910044444444445,
+        "missing_at_s": null,
+        "detected_return_at_s": 24.910044444444445,
+        "locked_at_s": 27.034488888888887,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 2.1244444444444426,
+        "total_reacquisition_s": 2.1244444444444426
+       },
+       {
+        "loss_at_s": 27.700977777777776,
+        "missing_at_s": null,
+        "detected_return_at_s": 27.700977777777776,
+        "locked_at_s": 28.159188888888888,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.4582111111111118,
+        "total_reacquisition_s": 0.4582111111111118
+       },
+       {
+        "loss_at_s": 29.158922222222223,
+        "missing_at_s": null,
+        "detected_return_at_s": 29.158922222222223,
+        "locked_at_s": 29.617133333333335,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.4582111111111118,
+        "total_reacquisition_s": 0.4582111111111118
+       },
+       {
+        "loss_at_s": 30.075344444444443,
+        "missing_at_s": 30.616866666666667,
+        "detected_return_at_s": 32.61633333333333,
+        "locked_at_s": 33.15785555555556,
+        "observed_outage_s": 1.9994666666666632,
+        "recovery_after_detection_s": 0.5415222222222269,
+        "total_reacquisition_s": 3.0825111111111134
+       },
+       {
+        "loss_at_s": 33.40778888888889,
+        "missing_at_s": 34.57414444444444,
+        "detected_return_at_s": 34.6158,
+        "locked_at_s": 36.906866666666666,
+        "observed_outage_s": 0.041655555555557555,
+        "recovery_after_detection_s": 2.2910666666666657,
+        "total_reacquisition_s": 3.499077777777778
+       }
+      ],
+      "lockRetentionPercent": 10.692673721038572,
+      "postAcquisitionLossPercent": 88.26418528696007,
+      "trackingContinuityPercent": 11.735814713039929,
+      "longestLockSec": 0.9997333333333316,
+      "processingMs": {
+       "samples": 898,
+       "mean": 0.565703353006819,
+       "p95": 0.6522499999991851,
+       "max": 2.089917000004789
+      },
+      "processingFps": 1767.7109295619575,
+      "wallSeconds": 8.244169457999996,
+      "wallThroughputFps": 108.92546600053164,
+      "nis": {
+       "samples": 847,
+       "mean": 124.44902501994464,
+       "p95": 636.9480683622651,
+       "max": 3125.229212753621,
+       "withinNis95Percent": 39.43329397874852
+      },
+      "innovationPx": {
+       "samples": 847,
+       "mean": 28.09218561994552,
+       "p95": 103.6700009574554,
+       "max": 315.0196440614925
+      },
+      "boresightOffsetPx": {
+       "samples": 848,
+       "mean": 79.21593285247563,
+       "max": 175.76875445257366,
+       "rmse": 87.68891714767302
+      },
+      "decisions": {
+       "ACCEPT_STATISTICAL": 466,
+       "NO_DETECTION": 50,
+       "REJECT_STATISTICAL": 382
+      },
+      "rejections": {
+       "no_candidates": 13,
+       "contrast": 1,
+       "core_shape": 36
+      },
+      "stateSeconds": {
+       "ACQUIRING": 1.5746444444444445,
+       "DEGRADED": 17.99540000000004,
+       "TRACKING": 3.9988888888888896,
+       "REACQUIRING": 13.829466666666626
+      },
+      "trackerResets": 0
+     },
+     "trace_sha256": "7d9d0ce402db9e6bbf2363566eff0af072e604db165d2edded4cde14883cac35",
+     "ps": [
+      {
+       "id": "B2-01",
+       "requirement": "Evaluator MP4 input around30FPS",
+       "measured": "24.006 FPS source (898 frames, avc1) read from the MP4 sample table",
+       "tag": "MEASURED",
+       "status": "FAIL",
+       "evidence": "Container stts/ctts; \"around 30\" read as ±1 FPS (this tool's tolerance)."
+      },
+      {
+       "id": "B2-02",
+       "requirement": "Bypass PTZ/virtual-camera source",
+       "measured": "898/898 frames taken straight from the MP4; 0 camera commands applied to pixels",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "CONTROL INPUT: OBSERVATION ONLY — the advisory gimbal model never moves recorded pixels (VideoTracker)."
+      },
+      {
+       "id": "PS-16",
+       "requirement": "Acquisition <=2 sec",
+       "measured": "3.332 s (frame 80)",
+       "tag": "MEASURED",
+       "status": "FAIL",
+       "evidence": "First TRACKING sample, source time from frame 0; includes any beacon-absent lead-in."
+      },
+      {
+       "id": "PS-17",
+       "requirement": "Tracking error <=10 px",
+       "measured": "scored once reference labels are loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "NO_GROUND_TRUTH. Boresight offset (distance to frame centre) is NOT tracking error and is never graded as such. Load a reference file to score."
+      },
+      {
+       "id": "PS-18",
+       "requirement": "Target loss <5%",
+       "measured": "88.26% of time after first lock not TRACKING (12 loss events)",
+       "tag": "CALCULATED",
+       "status": "FAIL",
+       "evidence": "Time-weighted from measured per-frame states (PerformanceLog.postAcquisitionLossPercent). Beacon-off time counts as loss."
+      },
+      {
+       "id": "PS-19",
+       "requirement": "Reacquisition <=1 sec",
+       "measured": "11 completed (max 15.996 s, 5 over 1 s); 1 unresolved at end (0.042 s)",
+       "tag": "MEASURED",
+       "status": "FAIL",
+       "evidence": "Loss of TRACKING -> next TRACKING, source time (PerformanceLog.recoveryEvents). Detector outage = first missed detection -> detection return."
+      },
+      {
+       "id": "PS-20",
+       "requirement": "Processing >=20 FPS",
+       "measured": "1767.7 FPS core (detector + Kalman + state machine, mean 0.57 ms/frame); end-to-end 108.9 FPS incl. decode",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Node offline · BrowserFrameTracker. Core clock only is graded; end-to-end depends on ffmpeg rgb24 (BT.709 limited->full), every frame."
+      },
+      {
+       "id": "B2-03",
+       "requirement": "Centroiding error and RMSE against evaluator references",
+       "measured": "no evaluator reference loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Load the evaluator reference (frame, x, y in source px) after the run; it is never sent to the tracker."
+      },
+      {
+       "id": "B2-04",
+       "requirement": "Acquisition/reacquisition/lock retention/FPS evidence",
+       "measured": "acquisition 3.332 s, 11 reacquisitions (max 15.996 s), lock retention 10.7%, 1767.7 FPS",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Computed for this run and exported in the report / CSV."
+      },
+      {
+       "id": "B2-05",
+       "requirement": "Full-screen MP4 coordinates retained for comparison",
+       "measured": "898 per-frame centroids exported in full-frame source px (1920×1080)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "x = (u+0.5)·W/320 − 0.5, y = (v+0.5)·H/240 − 0.5. Detection runs at 320×240: sub-pixel centroid, but on that grid."
+      },
+      {
+       "id": "DEL-05",
+       "requirement": "Automatic report duration/FPS/acquisition/mean/max error/retention/processing time",
+       "measured": "duration, FPS, acquisition, retention, processing time present; mean/max error NOT VERIFIED",
+       "tag": "MEASURED",
+       "status": "PENDING",
+       "evidence": "Report is generated automatically; its error fields fill in from reference labels."
+      }
+     ],
+     "explanations": [
+      {
+       "title": "Late acquisition",
+       "status": "ACQUIRED LATE",
+       "frames": [
+        0,
+        80
+       ],
+       "why": "First lock at 3.332 s (frame 80). Frames before it: 30× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 12× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker confirmed a candidate over the lock dwell (ACQUIRING), then coasted on the Kalman prediction (DEGRADED).",
+       "expected": "8 consecutive accepted detections.",
+       "limit": "per-axis NIS gate (25); PS-16 acquisition <=2 s.",
+       "feasible": "Time is counted from the first video frame; if the beacon appeared later, part of it is beacon-absent time. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Locked at 3.332 s and continued tracking."
+      },
+      {
+       "title": "Loss 1 at 3.374 s",
+       "frames": [
+        81,
+        134
+       ],
+       "status": "RECOVERED LATE",
+       "why": "Lock dropped at frame 81: 26× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 3× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 2.208 s total, 1.125 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.125 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 5.582 s (frame 134)."
+      },
+      {
+       "title": "Loss 2 at 5.707 s",
+       "frames": [
+        137,
+        521
+       ],
+       "status": "RECOVERED — DETECTOR OUTAGE >1 s",
+       "why": "Lock dropped at frame 137: 193× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 26× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 15.996 s total, 2.458 s after detections returned.",
+       "feasible": "Infeasible under the assumption that the 13.496 s with no detection was beacon absence: no tracker relocks on a beacon it cannot see. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 21.703 s (frame 521)."
+      },
+      {
+       "title": "Loss 3 at 22.036 s",
+       "frames": [
+        529,
+        542
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 529: 5× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 0.542 s total, 0.542 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 22.577 s (frame 542)."
+      },
+      {
+       "title": "Loss 4 at 22.744 s",
+       "frames": [
+        546,
+        561
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 546: 7× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 0.625 s total, 0.625 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 23.369 s (frame 561)."
+      },
+      {
+       "title": "Loss 5 at 23.619 s",
+       "frames": [
+        567,
+        580
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 567: 6× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 0.542 s total, 0.542 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 24.160 s (frame 580)."
+      },
+      {
+       "title": "Loss 6 at 24.410 s",
+       "frames": [
+        586,
+        597
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 586: 4× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 0.458 s total, 0.458 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 24.868 s (frame 597)."
+      },
+      {
+       "title": "Loss 7 at 24.910 s",
+       "frames": [
+        598,
+        649
+       ],
+       "status": "RECOVERED LATE",
+       "why": "Lock dropped at frame 598: 28× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 2.124 s total, 2.124 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 27.034 s (frame 649)."
+      },
+      {
+       "title": "Loss 8 at 27.701 s",
+       "frames": [
+        665,
+        676
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 665: 4× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 0.458 s total, 0.458 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 28.159 s (frame 676)."
+      },
+      {
+       "title": "Loss 9 at 29.159 s",
+       "frames": [
+        700,
+        711
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 700: 4× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 0.458 s total, 0.458 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 29.617 s (frame 711)."
+      },
+      {
+       "title": "Loss 10 at 30.075 s",
+       "frames": [
+        722,
+        796
+       ],
+       "status": "RECOVERED — DETECTOR OUTAGE >1 s",
+       "why": "Lock dropped at frame 722: 33× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 6× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 3.083 s total, 0.542 s after detections returned.",
+       "feasible": "Infeasible under the assumption that the 1.999 s with no detection was beacon absence: no tracker relocks on a beacon it cannot see. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 33.158 s (frame 796)."
+      },
+      {
+       "title": "Loss 11 at 33.408 s",
+       "frames": [
+        802,
+        886
+       ],
+       "status": "RECOVERED LATE",
+       "why": "Lock dropped at frame 802: 42× REJECT_STATISTICAL (a candidate fell outside the Kalman innovation (NIS) gate); 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 8 consecutive frames: the estimator was reset on a strong returning candidate, so a fresh lock dwell applied (2 frames otherwise).",
+       "limit": "per-axis NIS gate (25); PS-19 reacquisition <=1 s: measured 3.499 s total, 2.291 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 36.907 s (frame 886)."
+      },
+      {
+       "title": "Loss at 37.323 s — not recovered",
+       "status": "UNRECOVERED AT END",
+       "frames": [
+        896,
+        897
+       ],
+       "why": "From frame 896 to the end: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s unresolved: the video ended first.",
+       "feasible": "Unknown. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "The video ended while not tracking; counted as a pending loss, never as a success."
+      }
+     ],
+     "replay": {
+      "runs": 2,
+      "identical": true,
+      "second_trace_sha256": "7d9d0ce402db9e6bbf2363566eff0af072e604db165d2edded4cde14883cac35"
+     }
+    },
+    "cgt": {
+     "policy": "cgt",
+     "execution": "Node offline · PolicyFrameTracker (VideoTracker policy 'cgt')",
+     "decode": "ffmpeg rgb24 (BT.709 limited->full), every frame",
+     "metrics": {
+      "frames": 898,
+      "durationSec": 37.3984,
+      "detectionRatePercent": 94.43207126948775,
+      "acceptedRatePercent": 93.98663697104676,
+      "missingDetectionFrames": 50,
+      "acquisitionTimeSec": 0.8747666666666667,
+      "acquisitionFrame": 21,
+      "lossEvents": 12,
+      "completedReacquisitions": 11,
+      "reacquisitionTimesSec": [
+       0.12495555555555526,
+       0.12496666666666645,
+       0.08331111111111067,
+       0.08333333333333393,
+       0.08329999999999949,
+       0.08331111111111156,
+       0.1666444444444437,
+       0.08331111111111156,
+       0.08331111111111156,
+       0.08331111111111511,
+       0.083311111111108
+      ],
+      "meanReacquisitionSec": 0.09846060606060612,
+      "maxReacquisitionSec": 0.1666444444444437,
+      "pendingLoss": true,
+      "pendingLossSec": 0,
+      "pendingNoDetection": true,
+      "recoveryEvents": [
+       {
+        "loss_at_s": 4.373844444444445,
+        "missing_at_s": 4.373844444444445,
+        "detected_return_at_s": 4.457144444444444,
+        "locked_at_s": 4.4988,
+        "observed_outage_s": 0.08329999999999949,
+        "recovery_after_detection_s": 0.04165555555555578,
+        "total_reacquisition_s": 0.12495555555555526
+       },
+       {
+        "loss_at_s": 5.790133333333333,
+        "missing_at_s": 5.790133333333333,
+        "detected_return_at_s": 5.873444444444444,
+        "locked_at_s": 5.9151,
+        "observed_outage_s": 0.08331111111111067,
+        "recovery_after_detection_s": 0.04165555555555578,
+        "total_reacquisition_s": 0.12496666666666645
+       },
+       {
+        "loss_at_s": 6.165033333333334,
+        "missing_at_s": 6.165033333333334,
+        "detected_return_at_s": 6.206677777777778,
+        "locked_at_s": 6.248344444444444,
+        "observed_outage_s": 0.041644444444444595,
+        "recovery_after_detection_s": 0.041666666666666075,
+        "total_reacquisition_s": 0.08331111111111067
+       },
+       {
+        "loss_at_s": 7.206422222222222,
+        "missing_at_s": 7.206422222222222,
+        "detected_return_at_s": 7.248077777777778,
+        "locked_at_s": 7.289755555555556,
+        "observed_outage_s": 0.04165555555555578,
+        "recovery_after_detection_s": 0.04167777777777815,
+        "total_reacquisition_s": 0.08333333333333393
+       },
+       {
+        "loss_at_s": 14.621122222222223,
+        "missing_at_s": 14.621122222222223,
+        "detected_return_at_s": 14.662766666666666,
+        "locked_at_s": 14.704422222222222,
+        "observed_outage_s": 0.04164444444444371,
+        "recovery_after_detection_s": 0.04165555555555578,
+        "total_reacquisition_s": 0.08329999999999949
+       },
+       {
+        "loss_at_s": 15.037666666666667,
+        "missing_at_s": 15.037666666666667,
+        "detected_return_at_s": 15.079333333333333,
+        "locked_at_s": 15.120977777777778,
+        "observed_outage_s": 0.041666666666666075,
+        "recovery_after_detection_s": 0.04164444444444548,
+        "total_reacquisition_s": 0.08331111111111156
+       },
+       {
+        "loss_at_s": 18.703355555555557,
+        "missing_at_s": 18.703355555555557,
+        "detected_return_at_s": 18.828333333333333,
+        "locked_at_s": 18.87,
+        "observed_outage_s": 0.12497777777777586,
+        "recovery_after_detection_s": 0.04166666666666785,
+        "total_reacquisition_s": 0.1666444444444437
+       },
+       {
+        "loss_at_s": 20.994422222222223,
+        "missing_at_s": null,
+        "detected_return_at_s": 20.994422222222223,
+        "locked_at_s": 21.077733333333335,
+        "observed_outage_s": null,
+        "recovery_after_detection_s": 0.08331111111111156,
+        "total_reacquisition_s": 0.08331111111111156
+       },
+       {
+        "loss_at_s": 30.65852222222222,
+        "missing_at_s": 30.65852222222222,
+        "detected_return_at_s": 30.70017777777778,
+        "locked_at_s": 30.741833333333332,
+        "observed_outage_s": 0.041655555555557555,
+        "recovery_after_detection_s": 0.041655555555554,
+        "total_reacquisition_s": 0.08331111111111156
+       },
+       {
+        "loss_at_s": 32.32474444444444,
+        "missing_at_s": 32.32474444444444,
+        "detected_return_at_s": 32.3664,
+        "locked_at_s": 32.408055555555556,
+        "observed_outage_s": 0.041655555555557555,
+        "recovery_after_detection_s": 0.041655555555557555,
+        "total_reacquisition_s": 0.08331111111111511
+       },
+       {
+        "loss_at_s": 32.57467777777778,
+        "missing_at_s": 32.57467777777778,
+        "detected_return_at_s": 32.61633333333333,
+        "locked_at_s": 32.65798888888889,
+        "observed_outage_s": 0.04165555555555045,
+        "recovery_after_detection_s": 0.041655555555557555,
+        "total_reacquisition_s": 0.083311111111108
+       }
+      ],
+      "lockRetentionPercent": 94.67588631242694,
+      "postAcquisitionLossPercent": 3.0786440851175287,
+      "trackingContinuityPercent": 96.92135591488247,
+      "longestLockSec": 9.58077777777778,
+      "processingMs": {
+       "samples": 898,
+       "mean": 0.5423370534519769,
+       "p95": 0.5829170000070008,
+       "max": 0.6511250000039581
+      },
+      "processingFps": 1843.8718019264902,
+      "wallSeconds": 7.927187915999995,
+      "wallThroughputFps": 113.28102847007122,
+      "nis": {
+       "samples": 847,
+       "mean": 3.572981302441788,
+       "p95": 14.735162527579973,
+       "max": 51.80098559233283,
+       "withinNis95Percent": 74.4982290436836
+      },
+      "innovationPx": {
+       "samples": 847,
+       "mean": 11.878597323475507,
+       "p95": 40.0522156819859,
+       "max": 106.68910865186801
+      },
+      "boresightOffsetPx": {
+       "samples": 848,
+       "mean": 79.21593285247563,
+       "max": 175.76875445257366,
+       "rmse": 87.68891714767302
+      },
+      "decisions": {
+       "ACCEPT_STATISTICAL": 753,
+       "NO_DETECTION": 50,
+       "ACCEPT_MANEUVER": 68,
+       "ACCEPT_NOISE_ADAPT": 23,
+       "REJECT_IMPLAUSIBLE": 4
+      },
+      "rejections": {
+       "no_candidates": 13,
+       "contrast": 1,
+       "core_shape": 36
+      },
+      "stateSeconds": {
+       "ACQUIRING": 0.3665777777777778,
+       "DEGRADED": 1.1663444444444373,
+       "TRACKING": 35.40726666666668,
+       "REACQUIRING": 0.4582111111111047
+      },
+      "trackerResets": 0
+     },
+     "trace_sha256": "4e23afb3e25661918d69e2d8d3da42171ebc863834e5f9cc4b5a30e8802f0ea6",
+     "ps": [
+      {
+       "id": "B2-01",
+       "requirement": "Evaluator MP4 input around30FPS",
+       "measured": "24.006 FPS source (898 frames, avc1) read from the MP4 sample table",
+       "tag": "MEASURED",
+       "status": "FAIL",
+       "evidence": "Container stts/ctts; \"around 30\" read as ±1 FPS (this tool's tolerance)."
+      },
+      {
+       "id": "B2-02",
+       "requirement": "Bypass PTZ/virtual-camera source",
+       "measured": "898/898 frames taken straight from the MP4; 0 camera commands applied to pixels",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "CONTROL INPUT: OBSERVATION ONLY — the advisory gimbal model never moves recorded pixels (VideoTracker)."
+      },
+      {
+       "id": "PS-16",
+       "requirement": "Acquisition <=2 sec",
+       "measured": "0.875 s (frame 21)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "First TRACKING sample, source time from frame 0; includes any beacon-absent lead-in."
+      },
+      {
+       "id": "PS-17",
+       "requirement": "Tracking error <=10 px",
+       "measured": "scored once reference labels are loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "NO_GROUND_TRUTH. Boresight offset (distance to frame centre) is NOT tracking error and is never graded as such. Load a reference file to score."
+      },
+      {
+       "id": "PS-18",
+       "requirement": "Target loss <5%",
+       "measured": "3.08% of time after first lock not TRACKING (12 loss events)",
+       "tag": "CALCULATED",
+       "status": "PASS",
+       "evidence": "Time-weighted from measured per-frame states (PerformanceLog.postAcquisitionLossPercent). Beacon-off time counts as loss."
+      },
+      {
+       "id": "PS-19",
+       "requirement": "Reacquisition <=1 sec",
+       "measured": "11 completed (max 0.167 s, 0 over 1 s); 1 unresolved at end (0.000 s)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Loss of TRACKING -> next TRACKING, source time (PerformanceLog.recoveryEvents). Detector outage = first missed detection -> detection return."
+      },
+      {
+       "id": "PS-20",
+       "requirement": "Processing >=20 FPS",
+       "measured": "1843.9 FPS core (detector + Kalman + state machine, mean 0.54 ms/frame); end-to-end 113.3 FPS incl. decode",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Node offline · PolicyFrameTracker (VideoTracker policy 'cgt'). Core clock only is graded; end-to-end depends on ffmpeg rgb24 (BT.709 limited->full), every frame."
+      },
+      {
+       "id": "B2-03",
+       "requirement": "Centroiding error and RMSE against evaluator references",
+       "measured": "no evaluator reference loaded",
+       "tag": "NOT VERIFIED",
+       "status": "NOT VERIFIED",
+       "evidence": "Load the evaluator reference (frame, x, y in source px) after the run; it is never sent to the tracker."
+      },
+      {
+       "id": "B2-04",
+       "requirement": "Acquisition/reacquisition/lock retention/FPS evidence",
+       "measured": "acquisition 0.875 s, 11 reacquisitions (max 0.167 s), lock retention 94.7%, 1843.9 FPS",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "Computed for this run and exported in the report / CSV."
+      },
+      {
+       "id": "B2-05",
+       "requirement": "Full-screen MP4 coordinates retained for comparison",
+       "measured": "898 per-frame centroids exported in full-frame source px (1920×1080)",
+       "tag": "MEASURED",
+       "status": "PASS",
+       "evidence": "x = (u+0.5)·W/320 − 0.5, y = (v+0.5)·H/240 − 0.5. Detection runs at 320×240: sub-pixel centroid, but on that grid."
+      },
+      {
+       "id": "DEL-05",
+       "requirement": "Automatic report duration/FPS/acquisition/mean/max error/retention/processing time",
+       "measured": "duration, FPS, acquisition, retention, processing time present; mean/max error NOT VERIFIED",
+       "tag": "MEASURED",
+       "status": "PENDING",
+       "evidence": "Report is generated automatically; its error fields fill in from reference labels."
+      }
+     ],
+     "explanations": [
+      {
+       "title": "Loss 1 at 4.374 s",
+       "frames": [
+        105,
+        108
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 105: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.125 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.083 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 4.499 s (frame 108)."
+      },
+      {
+       "title": "Loss 2 at 5.790 s",
+       "frames": [
+        139,
+        142
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 139: 2× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.125 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.083 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 5.915 s (frame 142)."
+      },
+      {
+       "title": "Loss 3 at 6.165 s",
+       "frames": [
+        148,
+        150
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 148: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 6.248 s (frame 150)."
+      },
+      {
+       "title": "Loss 4 at 7.206 s",
+       "frames": [
+        173,
+        175
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 173: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 7.290 s (frame 175)."
+      },
+      {
+       "title": "Loss 5 at 14.621 s",
+       "frames": [
+        351,
+        353
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 351: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 14.704 s (frame 353)."
+      },
+      {
+       "title": "Loss 6 at 15.038 s",
+       "frames": [
+        361,
+        363
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 361: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 15.121 s (frame 363)."
+      },
+      {
+       "title": "Loss 7 at 18.703 s",
+       "frames": [
+        449,
+        453
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 449: 3× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.167 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.125 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 18.870 s (frame 453)."
+      },
+      {
+       "title": "Loss 8 at 20.994 s",
+       "frames": [
+        504,
+        506
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 504: 1× REJECT_IMPLAUSIBLE (a candidate would have needed a physically impossible jump).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "physical-motion gate; PS-19 reacquisition <=1 s: measured 0.083 s total, 0.083 s after detections returned.",
+       "feasible": "Feasible: the detector outage was not observed (rejections, not misses), so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 21.078 s (frame 506)."
+      },
+      {
+       "title": "Loss 9 at 30.659 s",
+       "frames": [
+        736,
+        738
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 736: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 30.742 s (frame 738)."
+      },
+      {
+       "title": "Loss 10 at 32.325 s",
+       "frames": [
+        776,
+        778
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 776: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 32.408 s (frame 778)."
+      },
+      {
+       "title": "Loss 11 at 32.575 s",
+       "frames": [
+        782,
+        784
+       ],
+       "status": "RECOVERED WITHIN 1 s",
+       "why": "Lock dropped at frame 782: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED), then confirmed a returning candidate over the reacquisition dwell (REACQUIRING).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s: measured 0.083 s total, 0.042 s after detections returned.",
+       "feasible": "Feasible: the detector outage was only 0.042 s, so the delay is tracker-side. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "Relocked at 32.658 s (frame 784)."
+      },
+      {
+       "title": "Loss at 37.365 s — not recovered",
+       "status": "UNRECOVERED AT END",
+       "frames": [
+        897,
+        897
+       ],
+       "why": "From frame 897 to the end: 1× NO_DETECTION (no candidate passed the detector).",
+       "did": "The tracker coasted on the Kalman prediction (DEGRADED).",
+       "expected": "Accepted detections for 2 consecutive frames inside the innovation gate.",
+       "limit": "PS-19 reacquisition <=1 s unresolved: the video ended first.",
+       "feasible": "Unknown. Beacon visibility in these frames is confirmed once reference labels are loaded.",
+       "next": "The video ended while not tracking; counted as a pending loss, never as a success."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

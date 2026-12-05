@@ -1,0 +1,72 @@
+[
+  {
+    "file": "D954SW-v2.2.pdf",
+    "url": "https://www.hiteccs.com/public/uploads/data_sheet/HRC_D954SW_Specsheetv2.2_102-1729877827.pdf",
+    "accessed": "2026-09-27",
+    "sha256": "a5fd045a17c4c90d916982c04a5a2928f84286cabece4ab269f8ad60a9fd8926",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "STS3215.pdf",
+    "url": "https://www.feetechrc.com/Data/feetechrc/upload/file/20200611/6372749961523760249976542.pdf",
+    "accessed": "2026-09-27",
+    "sha256": "eeac0fb6b73bf2215974d8f73fb7db0f09d59a59f5affff99aa89fee64948286",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "st3215-hs.html",
+    "url": "https://www.waveshare.com/wiki/ST3215-HS_Servo_Motor",
+    "accessed": "2026-09-27",
+    "sha256": "5a3f6f9f21744a2ed304c20f28416ad01ccc98fb6fdc7bf9a2d162fde4ec2a49",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "st3215-hs-product.html",
+    "url": "https://www.waveshare.com/st3215-hs-servo-motor.htm",
+    "accessed": "2026-09-27",
+    "sha256": "b45775a21decbd82c71559dd8503a63fcc87941e496d9e9a3364bc0220aab25b",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "ST3215-HS-size.jpg",
+    "url": "https://www.waveshare.com/img/devkit/accessories/ST3215-HS-Servo-Motor/ST3215-HS-Servo-Motor-details-size.jpg",
+    "accessed": "2026-09-27",
+    "sha256": "0046e85e871b091a9bb640747821fb246e1105c2f7724a4413de0f326de9b7c9",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "xc430-w150.html",
+    "url": "https://emanual.robotis.com/docs/en/dxl/x/xc430-w150/",
+    "accessed": "2026-09-27",
+    "sha256": "c7173a09b5d4abdad6c18b0be02d422d7af9f9cc7687a5cd6fa63e09220fc868",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "xc430-t150bb.html",
+    "url": "https://emanual.robotis.com/docs/en/dxl/x/xc430-t150bb/",
+    "accessed": "2026-09-27",
+    "sha256": "9e865531de2bce4a76b07413dba3047440f1af01f740d7b4f9f8f555b60ca2cc",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "xm430-w210.html",
+    "url": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w210/",
+    "accessed": "2026-09-27",
+    "sha256": "78adf2f040510eff30cd898bc3bb45b7d0b92e1d41e4365c8b702f0ede496f89",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "xm430-curve.jpg",
+    "url": "https://emanual.robotis.com/assets/images/dxl/x/xm430_w210_performance_graph.jpg",
+    "accessed": "2026-09-27",
+    "sha256": "d9d1d0741fa464387b0539b2d0be96aae4186d9de656797ef7e9a028031db215",
+    "status": "downloaded and inspected relevant contents"
+  },
+  {
+    "file": "x430-download.html",
+    "url": "https://www.robotis.com/service/download.php?no=157",
+    "accessed": "2026-09-27",
+    "sha256": "010a48a8ebe76af206ed505ea0b050b46b2812ed94544e43a3a151f91cdc8958",
+    "status": "downloaded; HTML says 404, not a drawing"
+  }
+]

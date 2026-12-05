@@ -1,0 +1,231 @@
+{
+ "version": "phase4a-disturbance-1",
+ "campaign_prefix": "phase4a-disturbance",
+ "description": "Phase 4A controlled disturbance campaign: one disturbance family at a time, target starting in view (scene centre) so tracking under disturbance is measured separately from acquisition.",
+ "base": {
+  "profile": "PS26169_COMPLIANCE",
+  "duration_s": 15,
+  "realtime": false,
+  "detector_smear_tolerance_px": 24,
+  "target": {
+   "initial_location": {
+    "mode": "position",
+    "x_px": 999.5,
+    "y_px": 999.5
+   }
+  }
+ },
+ "base_note": "PS defaults otherwise (640x480, 4x3 deg, 5 deg/s, 10 px square); smear tolerance 24 px = the confirm-v2 setting",
+ "pre_run_feasibility": true,
+ "pre_registration": {
+  "protocol": "docs/phase4a/DISTURBANCE_CAMPAIGN.md",
+  "units": {
+   "noise": "gaussian.sigma in DN (8-bit grey levels); salt_pepper.probability = fraction of pixels set to 0/255; poisson.photons_per_dn photo-electrons per DN; read noise 3.2 DN always added",
+   "jitter": "jitter_px_per_frame: per-axis uniform excursion in [-J, +J] equivalent image px each frame (PS row 23)",
+   "platform": "platform_motion.amplitude_px_per_frame: peak per-frame image displacement, px, 0.5 Hz, pattern linear (PS row 25)",
+   "vibration": "vibration level 0-1: 4 modal sinusoids 7.3/13.9/22.7/41.1 Hz, peak 0.075 deg x level on the main mode (12 px x level at the PS IFOV) + OU noise",
+   "turbulence": "turbulence level 0-1: AoA OU sigma 0.05 deg x level (8 px x level), tau 0.28 s; log-normal scintillation sigma_chi 0.42 x level; read noise x (1 + 0.5 level)"
+  },
+  "written": "2026-10-02, before the first run"
+ },
+ "seed_sets": {
+  "dist": {
+   "start": 85000,
+   "count": {
+    "default": 10
+   }
+  }
+ },
+ "arms": {
+  "default": [
+   [
+    "baseline",
+    {}
+   ],
+   [
+    "cgt",
+    {
+     "tracker_policy": "cgt"
+    }
+   ]
+  ]
+ },
+ "strata": [
+  {
+   "name": "nominal",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "none",
+     "patch": {}
+    }
+   ]
+  },
+  {
+   "name": "noise",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "gauss10",
+     "patch": {
+      "noise": {
+       "type": "gaussian",
+       "sigma": 10
+      }
+     }
+    },
+    {
+     "id": "gauss20",
+     "patch": {
+      "noise": {
+       "type": "gaussian",
+       "sigma": 20
+      }
+     }
+    },
+    {
+     "id": "sp10-roi",
+     "patch": {
+      "noise": {
+       "type": "salt_pepper",
+       "probability": 0.1
+      },
+      "preprocess": "median3_roi"
+     }
+    },
+    {
+     "id": "poisson1",
+     "patch": {
+      "noise": {
+       "type": "poisson",
+       "photons_per_dn": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "jitter",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "J5",
+     "patch": {
+      "jitter_px_per_frame": 5
+     }
+    },
+    {
+     "id": "J10",
+     "patch": {
+      "jitter_px_per_frame": 10
+     }
+    },
+    {
+     "id": "J20",
+     "patch": {
+      "jitter_px_per_frame": 20
+     }
+    }
+   ]
+  },
+  {
+   "name": "platform",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "linear5",
+     "patch": {
+      "platform_motion": {
+       "pattern": "linear",
+       "amplitude_px_per_frame": 5
+      }
+     }
+    },
+    {
+     "id": "linear10",
+     "patch": {
+      "platform_motion": {
+       "pattern": "linear",
+       "amplitude_px_per_frame": 10
+      }
+     }
+    },
+    {
+     "id": "linear20",
+     "patch": {
+      "platform_motion": {
+       "pattern": "linear",
+       "amplitude_px_per_frame": 20
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "vibration",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "v0.25",
+     "patch": {
+      "vibration": 0.25
+     }
+    },
+    {
+     "id": "v0.5",
+     "patch": {
+      "vibration": 0.5
+     }
+    },
+    {
+     "id": "v1.0",
+     "patch": {
+      "vibration": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "turbulence",
+   "motions": [
+    "linear",
+    "figure8"
+   ],
+   "cases": [
+    {
+     "id": "t0.25",
+     "patch": {
+      "turbulence": 0.25
+     }
+    },
+    {
+     "id": "t0.5",
+     "patch": {
+      "turbulence": 0.5
+     }
+    },
+    {
+     "id": "t1.0",
+     "patch": {
+      "turbulence": 1.0
+     }
+    }
+   ]
+  }
+ ]
+}

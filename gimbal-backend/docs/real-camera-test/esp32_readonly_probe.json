@@ -1,0 +1,14 @@
+{
+ "port": "/dev/cu.usbserial-5A770550981",
+ "open_s": 2.03,
+ "error": "TimeoutError: ESP32 response timed out",
+ "wire": {
+  "frames_written": 1,
+  "replies_read": 1,
+  "moves": 0,
+  "by_command": {
+   "HELLO": 1
+  },
+  "last_move_centideg": null
+ }
+}

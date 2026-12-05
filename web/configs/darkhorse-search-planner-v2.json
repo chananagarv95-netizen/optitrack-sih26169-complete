@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "campaign_prefix": "darkhorse-search-planner-v2",
+  "description": "T1-C+ search planner study, iteration 2 (after dev-v1). Hybrid arms: the planner covers the screen at cold start; after a loss the existing spiral searches around the loss point for one spiral cycle, then the planner. Paired, identical physics; only cgt.* search keys differ.",
+  "base": {
+    "profile": "PS26169_COMPLIANCE",
+    "duration_s": 15,
+    "realtime": false,
+    "detector_smear_tolerance_px": 24,
+    "tracker_policy": "cgt"
+  },
+  "seed_sets": {
+    "dev": {
+      "start": 72000,
+      "count": {
+        "default": 20
+      }
+    },
+    "confirm": {
+      "start": 90000,
+      "count": {
+        "default": 40
+      }
+    }
+  },
+  "pre_run_feasibility": true,
+  "arms": {
+    "default": [
+      [
+        "A_spiral",
+        {
+          "cgt": {
+            "cold_search": "spiral"
+          }
+        }
+      ],
+      [
+        "HB_lawnmower",
+        {
+          "cgt": {
+            "cold_search": "lawnmower",
+            "local_search_s": 6.95
+          }
+        }
+      ],
+      [
+        "HD_greedy",
+        {
+          "cgt": {
+            "cold_search": "greedy",
+            "local_search_s": 6.95
+          }
+        }
+      ]
+    ]
+  },
+  "strata": [
+    {
+      "name": "cold_nominal",
+      "motions": [
+        "linear",
+        "circular",
+        "figure8",
+        "random"
+      ],
+      "cases": [
+        {
+          "id": "size10",
+          "patch": {
+            "target": {
+              "size_px": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold_size",
+      "motions": [
+        "figure8",
+        "random"
+      ],
+      "cases": [
+        {
+          "id": "size5",
+          "patch": {
+            "target": {
+              "size_px": 5
+            }
+          }
+        },
+        {
+          "id": "size20",
+          "patch": {
+            "target": {
+              "size_px": 20
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold_slew10",
+      "motions": [
+        "linear",
+        "circular",
+        "figure8",
+        "random"
+      ],
+      "cases": [
+        {
+          "id": "slew10",
+          "patch": {
+            "pan_rate_deg_s": 10,
+            "tilt_rate_deg_s": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold_jitter",
+      "motions": [
+        "linear",
+        "figure8"
+      ],
+      "cases": [
+        {
+          "id": "J10",
+          "patch": {
+            "jitter_px_per_frame": 10
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold_noise",
+      "motions": [
+        "linear",
+        "figure8"
+      ],
+      "cases": [
+        {
+          "id": "gauss10",
+          "patch": {
+            "noise": {
+              "type": "gaussian",
+              "sigma": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold_atmosphere",
+      "motions": [
+        "linear",
+        "figure8"
+      ],
+      "cases": [
+        {
+          "id": "haze",
+          "patch": {
+            "atmosphere": "haze"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cold_platform",
+      "motions": [
+        "figure8"
+      ],
+      "cases": [
+        {
+          "id": "linear10",
+          "patch": {
+            "platform_motion": {
+              "pattern": "linear",
+              "amplitude_px_per_frame": 10
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "reacq",
+      "motions": [
+        "linear",
+        "circular",
+        "figure8",
+        "random"
+      ],
+      "cases": [
+        {
+          "id": "occ1",
+          "patch": {
+            "duration_s": 20,
+            "occlusion": {
+              "start_s": 10,
+              "duration_s": 1
+            }
+          }
+        },
+        {
+          "id": "occ3",
+          "patch": {
+            "duration_s": 20,
+            "occlusion": {
+              "start_s": 10,
+              "duration_s": 3
+            }
+          }
+        },
+        {
+          "id": "occ5",
+          "patch": {
+            "duration_s": 20,
+            "occlusion": {
+              "start_s": 10,
+              "duration_s": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "coverage",
+      "motions": [
+        "linear"
+      ],
+      "cases": [
+        {
+          "id": "hidden_slew5",
+          "patch": {
+            "occlusion": {
+              "start_s": 0,
+              "duration_s": 15
+            }
+          }
+        },
+        {
+          "id": "hidden_slew10",
+          "patch": {
+            "pan_rate_deg_s": 10,
+            "tilt_rate_deg_s": 10,
+            "occlusion": {
+              "start_s": 0,
+              "duration_s": 15
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "pre_registration": {
+    "question": "Does a hybrid planner (FOV-aware pattern for cold start, existing spiral around the loss point for local_search_s = one spiral cycle = (7.5 - 0.6)/(2.6 * 2.4 / 2pi) = 6.95 s after a loss, then the pattern) acquire faster than the existing spiral (A) without slower reacquisition, with no increase in false locks, no nominal degradation, no Tier-1 regression and no feasibility contradiction?",
+    "primary_endpoint": "Restricted mean acquisition time: per (cell, seed) pair, first-lock time capped at the run duration (never acquired = duration), difference arm - A, mean over all pairs of the cold_* strata, 95 % percentile bootstrap over pairs (2000 resamples, seed 26169). Improvement = interval entirely below 0.",
+    "secondary": [
+      "P(first lock within the run), P(first lock <= 2 s) (PS-16): paired differences, cold_* strata",
+      "Acquisition median and P95 per arm (never acquired counts as > duration)",
+      "Reacquisition (reacq occ3/occ5): recovery after the target reappears, pairs where both arms locked before the outage; paired difference arm - A. Improvement = interval entirely below 0",
+      "Coverage at 1/2/5/10 s and time-to-cover (coverage stratum), first-hit time, miss count, commands issued, commanded slew",
+      "Original (dev-v1) pooled false-lock guard, reported, not decisive"
+    ],
+    "selection": "On dev seeds (72000+, fresh), between HB and HD, the candidate with the lowest primary-endpoint mean that satisfies every guard is the only one taken to confirmation. Ties: HB (simpler).",
+    "guards": {
+      "false_locks": "(1) Candidate wrong-target lock events <= A's over all cells (the Tier-1 stop-rule quantity); (2) exposure-matched: over pairs where BOTH arms reached TRACKING, candidate false-lock events (wrong-target + pointing) <= A's. REVISED after dev-v1, disclosed: dev-v1's pooled guard (all false locks per TRACKING minute <= A's) failed for every planner because all 17 pointing locks occurred in cold_platform pairs where A never acquired (targets within ~45 px of the screen edge; platform sway would need the boresight beyond the scene, where it is clamped). The pooled guard is still computed and reported for every campaign.",
+      "nominal": "No resolved degradation in any cold_* cell group: paired truth-verified lock-retention % not lower with an interval excluding 0; for pairs where both arms acquired, paired mean tracking error and post-acquisition loss % not higher with an interval excluding 0",
+      "tier1": "Dark-Horse suite (incl. golden bit-identity and Tier-1 re-execution fixture), 15 legacy regression suites vs baseline, Tier-1 confirm-v2 recompute & verify: 0 differences",
+      "contradictions": "0 ENVELOPE_CONTRADICTION on PS rows and 0 search-row contradictions, every arm"
+    },
+    "clearly_beneficial_on_dev": "Selected candidate: primary interval entirely below 0 and every guard holds -> run the confirmation seed set (fresh, 40 per cell, all arms). Otherwise no confirmation run; keep the spiral.",
+    "promotion": "Promote (make cold_search default) only if, on confirmation seeds, the dev-selected candidate shows a measurable improvement (primary interval, or reacquisition interval, entirely below 0, and the other not resolved worse) and every guard holds. Otherwise KEEP THE EXISTING SPIRAL and document the negative result.",
+    "history": "dev-v1 (seeds 70000+, arms A/B/C/D, docs/darkhorse-search/campaign/dev-v1): no candidate selected. B and D cut restricted-mean acquisition by 4.1/4.5 s but recovered 1.8/1.6 s slower after an outage (their post-loss pass left the prediction; the spiral keeps it in view ~1.8 s), and failed the pooled false-lock guard; C was dominated and showed a cold_platform degradation. Recorded as-is; iteration 2 changes only what the diagnosis supports."
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "utc": "2026-10-04T10:50:42Z",
+ "frame_size": [
+  1280,
+  720
+ ],
+ "orientation": {
+  "rotation": 0,
+  "flip_h": false,
+  "flip_v": false
+ },
+ "label": "MEASURED (phone camera, phase correlation; raw frames)",
+ "results": [
+  {
+   "pose_deg": [
+    6.0,
+    0.0
+   ],
+   "dx_px": -269.4,
+   "dy_px": -86.1,
+   "response": 0.0
+  },
+  {
+   "pose_deg": [
+    -6.0,
+    0.0
+   ],
+   "dx_px": -3.0,
+   "dy_px": 87.5,
+   "response": 0.091
+  }
+ ]
+}

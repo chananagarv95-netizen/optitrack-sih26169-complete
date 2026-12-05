@@ -1,0 +1,25 @@
+{
+  "SPUSBHostDataType" : [
+    {
+      "_items" : [
+        {
+          "_name" : "realme P3 5G",
+          "USBDeviceKeyLinkSpeed" : "480 Mb/s",
+          "USBDeviceKeyProductID" : "0x2764",
+          "USBDeviceKeySerialNumber" : "PHONE-SERIAL-REDACTED",
+          "USBDeviceKeyVendorID" : "0x22d9",
+          "USBDeviceKeyVendorName" : "realme",
+          "USBKeyLocationID" : "0x00100000"
+        },
+        {
+          "_name" : "USB Keyboard",
+          "USBDeviceKeyProductID" : "0x0101",
+          "USBDeviceKeyVendorID" : "0x046d",
+          "USBKeyLocationID" : "0x00200000"
+        }
+      ],
+      "_name" : "USB 3.1 Bus",
+      "Driver" : "AppleT8112USBXHCI"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+test-stop exit 0
+test-timeout exit 0

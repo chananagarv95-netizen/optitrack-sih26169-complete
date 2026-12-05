@@ -1,0 +1,29 @@
+{
+  "SPUSBHostDataType" : [
+    {
+      "_items" : [
+        {
+          "_name" : "realme P3 5G",
+          "USBDeviceKeyLinkSpeed" : "480 Mb/s",
+          "USBDeviceKeyProductID" : "0x2769",
+          "USBDeviceKeyProductVersion" : "0x0601",
+          "USBDeviceKeySerialNumber" : "PHONE-SERIAL-REDACTED",
+          "USBDeviceKeyVendorID" : "0x22d9",
+          "USBDeviceKeyVendorName" : "realme",
+          "USBKeyHardwareType" : "Removable",
+          "USBKeyLocationID" : "0x00100000"
+        }
+      ],
+      "_name" : "USB 3.1 Bus",
+      "Driver" : "AppleT8112USBXHCI",
+      "USBKeyHardwareType" : "Built-in",
+      "USBKeyLocationID" : "0x00000000"
+    },
+    {
+      "_name" : "USB 3.1 Bus",
+      "Driver" : "AppleT8112USBXHCI",
+      "USBKeyHardwareType" : "Built-in",
+      "USBKeyLocationID" : "0x01000000"
+    }
+  ]
+}

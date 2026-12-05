@@ -1,0 +1,25 @@
+=== tilt servo -> phone pitch (accelerometer) 2026-09-30 04:05:53
+before port open: a=(4.66,-0.72,-8.58) pitch +61.5 deg (n=50)
+board: ENABLED servo [90, 90] ATTACHED ATTACHED
+after boot (servo [90, 90]): pitch +61.2 deg
+tilt servo  90 (firmware [90, 90]): pitch  +61.1 deg  a=(+4.71,-0.76,-8.55) n=50
+tilt servo  85 (firmware [90, 85]): pitch  +57.6 deg  a=(+5.22,-0.76,-8.23) n=50
+tilt servo  80 (firmware [90, 80]): pitch  +52.7 deg  a=(+5.91,-0.78,-7.75) n=50
+tilt servo  75 (firmware [90, 75]): pitch  +48.7 deg  a=(+6.44,-0.78,-7.32) n=50
+tilt servo  70 (firmware [90, 70]): pitch  +43.6 deg  a=(+7.06,-0.79,-6.73) n=50
+tilt servo  75 (firmware [90, 75]): pitch  +47.5 deg  a=(+6.59,-0.78,-7.19) n=50
+tilt servo  80 (firmware [90, 80]): pitch  +50.8 deg  a=(+6.16,-0.78,-7.56) n=50
+tilt servo  85 (firmware [90, 85]): pitch  +56.3 deg  a=(+5.41,-0.77,-8.12) n=50
+tilt servo  90 (firmware [90, 90]): pitch  +60.9 deg  a=(+4.74,-0.76,-8.52) n=50
+tilt servo  95 (firmware [90, 95]): pitch  +64.2 deg  a=(+4.24,-0.75,-8.78) n=50
+tilt servo 100 (firmware [90, 100]): pitch  +69.6 deg  a=(+3.40,-0.74,-9.15) n=50
+tilt servo 105 (firmware [90, 105]): pitch  +73.8 deg  a=(+2.72,-0.73,-9.38) n=50
+tilt servo 110 (firmware [90, 110]): pitch  +79.2 deg  a=(+1.84,-0.73,-9.61) n=50
+tilt servo 105 (firmware [90, 105]): pitch  +74.7 deg  a=(+2.57,-0.73,-9.43) n=50
+tilt servo 100 (firmware [90, 100]): pitch  +70.1 deg  a=(+3.32,-0.74,-9.17) n=50
+tilt servo  95 (firmware [90, 95]): pitch  +65.5 deg  a=(+4.03,-0.75,-8.86) n=50
+tilt servo  90 (firmware [90, 90]): pitch  +61.9 deg  a=(+4.54,-0.76,-8.52) n=4
+fit: pitch = +0.88 deg/servo-deg * servo -18.2;  LEVEL (pitch 0) at servo 20.7; spread of pitch +43.6..+79.2
+parked at tilt servo 70: pitch +43.6 deg (holding, STOP)
+04:07:31 reopen: board ENABLED servo [90, 90] (boot HOME)
+holding at servo [90, 90] - neutral for re-seating the phone

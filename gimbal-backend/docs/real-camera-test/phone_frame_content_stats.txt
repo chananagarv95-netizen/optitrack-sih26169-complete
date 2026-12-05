@@ -1,0 +1,5 @@
+recorded phone video .build/real-camera-test/phone_1280x720.mkv: 151 frames 1280x720 (sidecar 151 frames, source PHONE_SCRCPY, label PHONE CAMERA, camera PHONE-SERIAL-REDACTED:0)
+grey mean per frame: min 73.1 max 74.8; grey std per frame: min 22.1 max 22.4 (a blank/black feed has std ~0)
+mean abs difference between consecutive frames: min 0.02 median 0.04 max 0.63 grey levels (0 = frozen/repeated frames)
+capture timestamp spacing: median 33.32 ms, min 33.32, max 66.64 ms; frame ids 0..150
+snapshot for visual check (not in git): .build/real-camera-test/phone_frame75.png

@@ -1,0 +1,671 @@
+{
+ "kind": "optitrack-final-gimbal-configuration/1",
+ "generated_utc": "2026-10-04T09:43:17Z",
+ "generator": "make_final_config.py (snapshot of the authoritative stores; do not edit by hand)",
+ "hardware": {
+  "esp32": {
+   "board": {
+    "value": "same board as the cardboard rig",
+    "status": "OPERATOR"
+   },
+   "usb_bridge": {
+    "value": "WCH CH9102 (VID 0x1A86, PID 0x55D4, 'USB Single Serial', serial 5A77055098)",
+    "status": "MEASURED",
+    "method": "macOS ioreg USB descriptor, 2026-10-04 03:46 IST"
+   },
+   "serial_port": {
+    "value": "/dev/cu.usbserial-5A770550981",
+    "status": "MEASURED",
+    "method": "/dev listing"
+   },
+   "chip": {
+    "value": "ESP32-D0WD-V3 revision v3.1, 40 MHz crystal, MAC MAC-REDACTED, flash 4 MB (mfr 0x5e dev 0x4016, 3.3 V)",
+    "status": "MEASURED",
+    "method": "esptool 5.1.0 flash-id, S1/esptool_flash_id.txt"
+   },
+   "firmware_now": {
+    "value": "Codex OpticalTracker release (unchanged binaries, app sha256 b1b1745f...), protocol v1; DISABLED BOOT, pwm False, config DEFAULT, 3/3 resets",
+    "status": "MEASURED",
+    "evidence": "S2/flash.log, S2/firmware_identity_after_flash_{1,2,3}.json",
+    "flashed_utc": "2026-10-03T23:40Z (operator-approved)"
+   },
+   "firmware_before": {
+    "value": "SIH OPTITRACK - CARDBOARD GIMBAL TEST",
+    "status": "MEASURED",
+    "evidence": "S2/firmware_identity.json; full flash backup S1/flash_backup_cardboard_firmware.bin sha256 98f21ff72cdb5a52e2eafe5c482668eeeb8d8380e2e4baca564da30e4406cc08"
+   }
+  },
+  "pan_servo": {
+   "unit": {
+    "value": "same physical servo as the cardboard rig",
+    "status": "OPERATOR"
+   },
+   "model": {
+    "value": null,
+    "status": "UNKNOWN",
+    "note": "the cardboard pan label was never read (CARDBOARD_RIG_TEST.md: 'the pan servo is not visible')"
+   }
+  },
+  "tilt_servo": {
+   "unit": {
+    "value": "same physical servo as the cardboard rig",
+    "status": "OPERATOR"
+   },
+   "model": {
+    "value": "TowerPro MG995",
+    "status": "HISTORICAL",
+    "source": "docs/CARDBOARD_RIG_TEST.md: read off the tilt label in a photo of the cardboard rig"
+   }
+  },
+  "servo_supply": {
+   "value": "Zebronics Power Adapter, model ZEB MA522, input 100-240 VAC 50/60 Hz 0.5 A, output 5.0 V DC 2.1 A (IS 13252 / IEC 60950-1, R-71004103)",
+   "status": "OPERATOR (label photos S1/supply_label_{1,2}.jpeg)",
+   "assessment": "5.0 V suits the servos; 2.1 A is below the 3 A guideline (HARDWARE_BRINGUP.md) - acceptable for slow one-axis calibration only, voltage under load to be checked. The housing appears cracked near the lower pin in both photos - inspect before use.",
+   "not_used": "9 V battery (Nippo): rejected - above the servos' supply voltage and cannot deliver servo current.",
+   "blocker": "no multimeter: the polarity / continuity of a hand-cut USB cable cannot be verified"
+  },
+  "servo_power_source": {
+   "value": "FROM THE ESP32 BOARD (servo red + wires on an ESP32 5V / VIN / 3V3 pin; no separate supply)",
+   "status": "OPERATOR",
+   "source": "operator answer 2026-10-04",
+   "verdict": "WIRING INCONSISTENT - violates the brief ('do not power servos from the ESP32 regulator') and HARDWARE_BRINGUP.md (separate 5-6 V, >= 3 A supply; common ground). No servo motion and no port opening until changed.",
+   "note": "The cardboard rig was wired the same way, so ALL cardboard hardware evidence (serial timeout, session drops, 0-2 % TRACK, backlash, latency) was collected with ESP32-powered servos. Power instability (cause M) is a candidate for those cardboard failures; not established."
+  }
+ },
+ "firmware": {
+  "identity": "CODEX OpticalTracker",
+  "protocol_version": 1,
+  "config_source": "DEFAULT",
+  "watchdog_ms": {
+   "value": 500,
+   "unit": "ms",
+   "source": "evidence/final-gimbal/S2/firmware_identity_after_flash_3.json",
+   "date": "2026-10-04",
+   "method": "firmware STATUS",
+   "uncertainty": null,
+   "status": "MEASURED"
+  },
+  "source": "evidence/final-gimbal/S2/firmware_identity_after_flash_3.json"
+ },
+ "gpio": {
+  "pan": 18,
+  "tilt": 19,
+  "source": "operator 2026-10-04 + Codex BoardConfig.h (compile-time)"
+ },
+ "camera": {
+  "orientation": {
+   "value": {
+    "rotation": 0,
+    "flip_h": false,
+    "flip_v": false
+   },
+   "unit": null,
+   "source": "config/camera_source.json",
+   "date": "2026-09-30",
+   "method": "camera_diagnostic.py --rotate R --save (operator: upright image)",
+   "uncertainty": null,
+   "status": "CONFIGURED - not yet observed (S7)"
+  },
+  "camera_orientation_label": null,
+  "image_width": {
+   "value": null,
+   "unit": "px",
+   "source": null,
+   "date": null,
+   "method": "calibrate.py (camera reported)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "image_height": {
+   "value": null,
+   "unit": "px",
+   "source": null,
+   "date": null,
+   "method": "calibrate.py (camera reported)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "px_per_deg_pan": {
+   "value": null,
+   "unit": "px/deg",
+   "source": null,
+   "date": null,
+   "method": "calibrate.py step test",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "px_per_deg_tilt": {
+   "value": null,
+   "unit": "px/deg",
+   "source": null,
+   "date": null,
+   "method": "calibrate.py step test",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "bore_centre_px": {
+   "value": null,
+   "unit": "px",
+   "source": null,
+   "date": null,
+   "method": "calibrate.py key o on the boresight target",
+   "uncertainty": null,
+   "status": "PENDING"
+  }
+ },
+ "pan": {
+  "zero_neutral_us": {
+   "value": 1500,
+   "unit": "us",
+   "source": "evidence/final-gimbal/S2/firmware_identity_after_flash_3.json",
+   "date": "2026-10-04",
+   "method": "firmware CAL record (neutral_us)",
+   "uncertainty": null,
+   "status": "DEFAULT (not calibrated)"
+  },
+  "us_per_deg": {
+   "value": 10.0,
+   "unit": "us/deg",
+   "source": "evidence/final-gimbal/S2/firmware_identity_after_flash_3.json",
+   "date": "2026-10-04",
+   "method": "firmware CAL record",
+   "uncertainty": null,
+   "status": "DEFAULT"
+  },
+  "safe_min": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "servo_setup.py limit-find (operator-confirmed contact - max(3 deg, 10 %))",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "safe_max": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "servo_setup.py limit-find",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "firmware_window_deg": [
+   -10.0,
+   10.0
+  ],
+  "sign_firmware_direction": {
+   "value": null,
+   "unit": null,
+   "source": null,
+   "date": null,
+   "method": "direction_test.py, observer human",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "scale_real_per_commanded": {
+   "value": null,
+   "unit": "deg/deg",
+   "source": null,
+   "date": null,
+   "method": "T5 screen-truth sweeps A+B, linear fit",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "offset_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "T5 linear fit offset",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "boresight_offset_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "aim point vs image centre / px-per-deg (+ = target right / up of centre)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "backlash_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "characterize: return to 0 from +step vs -step",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "backlash_directional_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "repeat: mean after +A minus mean after -A, per amplitude",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "deadzone_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "deadzone: first visible motion, same direction vs after reversal",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "repeatability_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "repeat: returns to 0 from +/-A (relative image position)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "response_time_s": {
+   "value": null,
+   "unit": "s",
+   "source": null,
+   "date": null,
+   "method": "characterize: command -> first visible motion (includes camera latency)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "settle_time_s": {
+   "value": null,
+   "unit": "s",
+   "source": null,
+   "date": null,
+   "method": "characterize: settle to 1 px",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "safe_slew_deg_s": {
+   "value": null,
+   "unit": "deg/s",
+   "source": null,
+   "date": null,
+   "method": "highest tested rate: overshoot <= 0.5 deg and settle <= 2.0 s",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "pointing_residual_rms_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "T5 residual after linear fit",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "pointing_residual_max_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "T5 max residual",
+   "uncertainty": null,
+   "status": "PENDING"
+  }
+ },
+ "tilt": {
+  "zero_neutral_us": {
+   "value": 1500,
+   "unit": "us",
+   "source": "evidence/final-gimbal/S2/firmware_identity_after_flash_3.json",
+   "date": "2026-10-04",
+   "method": "firmware CAL record (neutral_us)",
+   "uncertainty": null,
+   "status": "DEFAULT (not calibrated)"
+  },
+  "us_per_deg": {
+   "value": 10.0,
+   "unit": "us/deg",
+   "source": "evidence/final-gimbal/S2/firmware_identity_after_flash_3.json",
+   "date": "2026-10-04",
+   "method": "firmware CAL record",
+   "uncertainty": null,
+   "status": "DEFAULT"
+  },
+  "safe_min": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "servo_setup.py limit-find (operator-confirmed contact - max(3 deg, 10 %))",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "safe_max": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "servo_setup.py limit-find",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "firmware_window_deg": [
+   -10.0,
+   10.0
+  ],
+  "sign_firmware_direction": {
+   "value": null,
+   "unit": null,
+   "source": null,
+   "date": null,
+   "method": "direction_test.py, observer human",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "scale_real_per_commanded": {
+   "value": null,
+   "unit": "deg/deg",
+   "source": null,
+   "date": null,
+   "method": "T5 screen-truth sweeps A+B, linear fit",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "offset_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "T5 linear fit offset",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "boresight_offset_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "aim point vs image centre / px-per-deg (+ = target right / up of centre)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "backlash_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "characterize: return to 0 from +step vs -step",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "backlash_directional_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "repeat: mean after +A minus mean after -A, per amplitude",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "deadzone_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "deadzone: first visible motion, same direction vs after reversal",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "repeatability_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "repeat: returns to 0 from +/-A (relative image position)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "response_time_s": {
+   "value": null,
+   "unit": "s",
+   "source": null,
+   "date": null,
+   "method": "characterize: command -> first visible motion (includes camera latency)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "settle_time_s": {
+   "value": null,
+   "unit": "s",
+   "source": null,
+   "date": null,
+   "method": "characterize: settle to 1 px",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "safe_slew_deg_s": {
+   "value": null,
+   "unit": "deg/s",
+   "source": null,
+   "date": null,
+   "method": "highest tested rate: overshoot <= 0.5 deg and settle <= 2.0 s",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "pointing_residual_rms_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "T5 residual after linear fit",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "pointing_residual_max_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "T5 max residual",
+   "uncertainty": null,
+   "status": "PENDING"
+  }
+ },
+ "timing": {
+  "tau_camera_ms": {
+   "value": null,
+   "unit": "ms",
+   "source": null,
+   "date": null,
+   "method": "photon -> capture: needs T4 (screen counter), not measured",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "tau_transport_ms": {
+   "value": 111.0,
+   "unit": "ms",
+   "source": "evidence/final-gimbal/S11/latency.json",
+   "date": "2026-10-04",
+   "method": "capture -> host median, scrcpy (phone encode + USB + decode), S14 run phone-20261004-151207",
+   "uncertainty": null,
+   "status": "MEASURED"
+  },
+  "tau_processing_ms": {
+   "value": 3.8,
+   "unit": "ms",
+   "source": "evidence/final-gimbal/S11/latency.json",
+   "date": "2026-10-04",
+   "method": "detector p50 per frame, same run",
+   "uncertainty": null,
+   "status": "MEASURED"
+  },
+  "tau_command_ms": {
+   "value": 27.0,
+   "unit": "ms",
+   "source": "evidence/final-gimbal/S11/latency.json",
+   "date": "2026-10-04",
+   "method": "serial MOVE round trip p50 (Codex firmware), same run; S3R gave 25.6 ms",
+   "uncertainty": null,
+   "status": "MEASURED"
+  },
+  "tau_servo_ms": {
+   "value": null,
+   "unit": "ms",
+   "source": null,
+   "date": null,
+   "method": "needs servo power (S10/S11)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "total_ms": {
+   "value": null,
+   "unit": "ms",
+   "source": null,
+   "date": null,
+   "method": "needs tau_camera and tau_servo",
+   "uncertainty": null,
+   "status": "PENDING"
+  }
+ },
+ "pointing": {
+  "rms_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "fixed target at safe poses: expected vs actual image centre (POINTING error, not tracking error)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "p95_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "fixed target at safe poses: expected vs actual image centre (POINTING error, not tracking error)",
+   "uncertainty": null,
+   "status": "PENDING"
+  },
+  "max_deg": {
+   "value": null,
+   "unit": "deg",
+   "source": null,
+   "date": null,
+   "method": "fixed target at safe poses: expected vs actual image centre (POINTING error, not tracking error)",
+   "uncertainty": null,
+   "status": "PENDING"
+  }
+ },
+ "serial": {
+  "rtt_ms_p50_at_30hz": {
+   "value": 25.58,
+   "unit": "ms",
+   "source": "evidence/final-gimbal/S3R/command_rate.json",
+   "date": "2026-10-04",
+   "method": "command-rate, servos unplugged",
+   "uncertainty": null,
+   "status": "MEASURED"
+  },
+  "safe_command_rate_hz": {
+   "value": 30.0,
+   "unit": "Hz",
+   "source": "evidence/final-gimbal/S3R/command_rate.json",
+   "date": "2026-10-04",
+   "method": "highest rate with p95 RTT < period, 0 failures",
+   "uncertainty": null,
+   "status": "MEASURED"
+  }
+ },
+ "consistency_checks": [
+  {
+   "check": "pan limits straddle 0 and stay inside the commissioning cap",
+   "result": "PENDING",
+   "detail": "None..None"
+  },
+  {
+   "check": "pan firmware window equals the calibrated limits",
+   "result": "PENDING",
+   "detail": "window [-10.0, 10.0]"
+  },
+  {
+   "check": "pan limits >= +/-15 deg (H5 B4)",
+   "result": "PENDING",
+   "detail": ""
+  },
+  {
+   "check": "pan |gain - 1| <= 0.05 (H5 G1)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "pan residual RMS <= 0.6 deg (H5 G2)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "pan backlash <= 1.0 deg (H5 K1)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "pan sign verified by a human",
+   "result": "PENDING",
+   "detail": ""
+  },
+  {
+   "check": "tilt limits straddle 0 and stay inside the commissioning cap",
+   "result": "PENDING",
+   "detail": "None..None"
+  },
+  {
+   "check": "tilt firmware window equals the calibrated limits",
+   "result": "PENDING",
+   "detail": "window [-10.0, 10.0]"
+  },
+  {
+   "check": "tilt limits >= +/-15 deg (H5 B4)",
+   "result": "PENDING",
+   "detail": ""
+  },
+  {
+   "check": "tilt |gain - 1| <= 0.05 (H5 G1)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "tilt residual RMS <= 0.6 deg (H5 G2)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "tilt backlash <= 1.0 deg (H5 K1)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "tilt sign verified by a human",
+   "result": "PENDING",
+   "detail": ""
+  },
+  {
+   "check": "px/deg pan vs tilt within 5 % (H5 P2)",
+   "result": "PENDING",
+   "detail": "None / None"
+  },
+  {
+   "check": "camera orientation observed (not just configured)",
+   "result": "PENDING",
+   "detail": "None"
+  },
+  {
+   "check": "firmware calibration saved to NVS",
+   "result": "FAIL",
+   "detail": "DEFAULT"
+  },
+  {
+   "check": "firmware identity is Codex",
+   "result": "PASS",
+   "detail": "CODEX OpticalTracker"
+  }
+ ]
+}

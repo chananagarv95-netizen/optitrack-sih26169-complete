@@ -1,0 +1,1155 @@
+{
+ "slicer": "PrusaSlicer-2.9.6 based on Slic3r (with GUI support)",
+ "bed_mm": [
+  220.0,
+  220.0
+ ],
+ "edge_margin_required_mm": 1.0,
+ "all_extrusion_inside_bed": true,
+ "all_3mf_reslice_ok": true,
+ "parts": {
+  "01_BASE": {
+   "profile": "STRUCTURAL",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     15.822,
+     204.155
+    ],
+    "y": [
+     30.826,
+     189.175
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "10h 56m 37s",
+   "filament_g": 119.84,
+   "support_blocks": 25,
+   "has_support": true,
+   "prusaslicer_info": "[01_BASE.stl]\nsize_x = 179.998764\nsize_y = 149.993835\nsize_z = 56.599998\nmin_x = -89.999382\nmin_y = -74.996918\nmin_z = 0.000000\nmax_x = 89.999382\nmax_y = 74.996918\nmax_z = 56.599998\nnumber_of_facets = 9136\nmanifold = yes\nnumber_of_parts =  1\nvolume = 130714.898438",
+   "support_g": 0.1
+  },
+  "02_PAN_DECK": {
+   "profile": "STRUCTURAL",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     15.321,
+     204.679
+    ],
+    "y": [
+     42.321,
+     177.677
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "5h 33m 1s",
+   "filament_g": 66.74,
+   "support_blocks": 9,
+   "has_support": true,
+   "prusaslicer_info": "[02_PAN_DECK.stl]\nsize_x = 181.000000\nsize_y = 127.000000\nsize_z = 12.000000\nmin_x = -90.500000\nmin_y = -63.500000\nmin_z = 0.000000\nmax_x = 90.500000\nmax_y = 63.500000\nmax_z = 12.000000\nnumber_of_facets = 7712\nmanifold = yes\nnumber_of_parts =  1\nvolume = 77791.796875",
+   "support_g": 0.38
+  },
+  "03_TILT_CARRIER": {
+   "profile": "STRUCTURAL",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     73.747,
+     146.253
+    ],
+    "y": [
+     44.676,
+     175.324
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "5h 6m 9s",
+   "filament_g": 58.59,
+   "support_blocks": 515,
+   "has_support": true,
+   "prusaslicer_info": "[03_TILT_CARRIER.stl]\nsize_x = 60.000000\nsize_y = 115.000000\nsize_z = 48.000000\nmin_x = -30.000000\nmin_y = -57.500000\nmin_z = 0.000000\nmax_x = 30.000000\nmax_y = 57.500000\nmax_z = 48.000000\nnumber_of_facets = 8932\nmanifold = yes\nnumber_of_parts =  1\nvolume = 60088.796875",
+   "support_g": 3.9
+  },
+  "04_TILT_SERVO_UPRIGHT": {
+   "profile": "STRUCTURAL",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     38.862,
+     177.179
+    ],
+    "y": [
+     79.821,
+     140.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "3h 24m 11s",
+   "filament_g": 43.59,
+   "support_blocks": 119,
+   "has_support": true,
+   "prusaslicer_info": "[04_TILT_SERVO_UPRIGHT.stl]\nsize_x = 126.000000\nsize_y = 52.000000\nsize_z = 19.800003\nmin_x = -63.000000\nmin_y = -26.000000\nmin_z = 0.000000\nmax_x = 63.000000\nmax_y = 26.000000\nmax_z = 19.800003\nnumber_of_facets = 4684\nmanifold = yes\nnumber_of_parts =  1\nvolume = 40639.269531",
+   "support_g": 0.57
+  },
+  "05_PASSIVE_UPRIGHT": {
+   "profile": "STRUCTURAL_BRIM",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     88.821,
+     131.179
+    ],
+    "y": [
+     73.821,
+     146.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "4h 24m 58s",
+   "filament_g": 52.35,
+   "support_blocks": 374,
+   "has_support": true,
+   "prusaslicer_info": "[05_PASSIVE_UPRIGHT.stl]\nsize_x = 22.000000\nsize_y = 52.000000\nsize_z = 124.000000\nmin_x = -11.000000\nmin_y = -26.000000\nmin_z = 0.000000\nmax_x = 11.000000\nmax_y = 26.000000\nmax_z = 124.000000\nnumber_of_facets = 3504\nmanifold = yes\nnumber_of_parts =  1\nvolume = 45794.933594",
+   "support_g": 1.86
+  },
+  "06_BUSHING_CARTRIDGE": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     92.821,
+     127.179
+    ],
+    "y": [
+     87.821,
+     132.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "21m 36s",
+   "filament_g": 4.09,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[06_BUSHING_CARTRIDGE.stl]\nsize_x = 26.000000\nsize_y = 36.000000\nsize_z = 9.000000\nmin_x = -13.000000\nmin_y = -18.000000\nmin_z = 0.000000\nmax_x = 13.000000\nmax_y = 18.000000\nmax_z = 9.000000\nnumber_of_facets = 2040\nmanifold = yes\nnumber_of_parts =  1\nvolume = 3178.253906"
+  },
+  "07_TRUNNION": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     85.321,
+     134.658
+    ],
+    "y": [
+     90.827,
+     129.173
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "34m 9s",
+   "filament_g": 6.29,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[07_TRUNNION.stl]\nsize_x = 41.000000\nsize_y = 29.991426\nsize_z = 20.000000\nmin_x = -20.500000\nmin_y = -14.995713\nmin_z = 0.000000\nmax_x = 20.500000\nmax_y = 14.995713\nmax_z = 20.000000\nnumber_of_facets = 3516\nmanifold = yes\nnumber_of_parts =  1\nvolume = 4898.014648"
+  },
+  "08A_HORN_ADAPTER_PAN": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     83.821,
+     136.179
+    ],
+    "y": [
+     83.821,
+     136.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "43m 56s",
+   "filament_g": 8.94,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[08A_HORN_ADAPTER_PAN.stl]\nsize_x = 44.000000\nsize_y = 44.000000\nsize_z = 4.000000\nmin_x = -22.000000\nmin_y = -22.000000\nmin_z = 0.000000\nmax_x = 22.000000\nmax_y = 22.000000\nmax_z = 4.000000\nnumber_of_facets = 4616\nmanifold = yes\nnumber_of_parts =  1\nvolume = 6948.778320"
+  },
+  "08B_HORN_ADAPTER_TILT": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     83.821,
+     136.179
+    ],
+    "y": [
+     83.821,
+     136.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "43m 58s",
+   "filament_g": 8.94,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[08B_HORN_ADAPTER_TILT.stl]\nsize_x = 44.000000\nsize_y = 44.000000\nsize_z = 4.000000\nmin_x = -22.000000\nmin_y = -22.000000\nmin_z = 0.000000\nmax_x = 22.000000\nmax_y = 22.000000\nmax_z = 4.000000\nnumber_of_facets = 4616\nmanifold = yes\nnumber_of_parts =  1\nvolume = 6948.789062"
+  },
+  "09_CLAMP_ADAPTER": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     94.097,
+     128.81
+    ],
+    "y": [
+     94.097,
+     128.81
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "1h 8m 58s",
+   "filament_g": 12.9,
+   "support_blocks": 241,
+   "has_support": true,
+   "prusaslicer_info": "[09_CLAMP_ADAPTER.stl]\nsize_x = 22.000000\nsize_y = 19.000000\nsize_z = 40.000000\nmin_x = -11.000000\nmin_y = -9.500000\nmin_z = 0.000000\nmax_x = 11.000000\nmax_y = 9.500000\nmax_z = 40.000000\nnumber_of_facets = 3232\nmanifold = yes\nnumber_of_parts =  1\nvolume = 8976.168945",
+   "support_g": 1.35
+  },
+  "10_CLAMP_BACKING_PLATE": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     96.321,
+     123.679
+    ],
+    "y": [
+     85.821,
+     134.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "22m 11s",
+   "filament_g": 4.74,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[10_CLAMP_BACKING_PLATE.stl]\nsize_x = 19.000000\nsize_y = 40.000000\nsize_z = 5.000000\nmin_x = -9.500000\nmin_y = -20.000000\nmin_z = 0.000000\nmax_x = 9.500000\nmax_y = 20.000000\nmax_z = 5.000000\nnumber_of_facets = 1028\nmanifold = yes\nnumber_of_parts =  1\nvolume = 3675.129395"
+  },
+  "11_LASER_MOUNT": {
+   "profile": "STRUCTURAL",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     90.821,
+     129.179
+    ],
+    "y": [
+     92.821,
+     127.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "24m 59s",
+   "filament_g": 4.71,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[11_LASER_MOUNT.stl]\nsize_x = 30.000000\nsize_y = 26.000000\nsize_z = 11.000000\nmin_x = -15.000000\nmin_y = -13.000000\nmin_z = 0.000000\nmax_x = 15.000000\nmax_y = 13.000000\nmax_z = 11.000000\nnumber_of_facets = 1104\nmanifold = yes\nnumber_of_parts =  1\nvolume = 3987.267578"
+  },
+  "12_CLAMP_ANTIROTATION_SHIM": {
+   "profile": "INTERFACE_SOLID",
+   "ok": true,
+   "stderr_tail": "",
+   "extrusion_bounds": {
+    "x": [
+     96.071,
+     123.929
+    ],
+    "y": [
+     88.821,
+     131.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "time": "9m 42s",
+   "filament_g": 1.87,
+   "support_blocks": 0,
+   "has_support": false,
+   "prusaslicer_info": "[12_CLAMP_ANTIROTATION_SHIM.stl]\nsize_x = 19.500000\nsize_y = 34.000000\nsize_z = 6.000000\nmin_x = -9.750000\nmin_y = -17.000000\nmin_z = 0.000000\nmax_x = 9.750000\nmax_y = 17.000000\nmax_z = 6.000000\nnumber_of_facets = 26\nmanifold = yes\nnumber_of_parts =  1\nvolume = 1458.000000"
+  }
+ },
+ "plates": [
+  {
+   "name": "PROD_PLATE_1_INTERFACE_PARTS_100pct",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "06_BUSHING_CARTRIDGE",
+    "07_TRUNNION",
+    "08A_HORN_ADAPTER_PAN",
+    "08B_HORN_ADAPTER_TILT",
+    "09_CLAMP_ADAPTER",
+    "10_CLAMP_BACKING_PLATE",
+    "12_CLAMP_ANTIROTATION_SHIM"
+   ],
+   "3mf": "3MF/PROD_PLATE_1_INTERFACE_PARTS_100pct.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "4h 3m 7s",
+   "filament_g": 47.72,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     9.821,
+     202.679
+    ],
+    "y": [
+     9.821,
+     100.165
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PROD_PLATE_2_CARRIER_UPRIGHT_LASER",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "03_TILT_CARRIER",
+    "04_TILT_SERVO_UPRIGHT",
+    "11_LASER_MOUNT"
+   ],
+   "3mf": "3MF/PROD_PLATE_2_CARRIER_UPRIGHT_LASER.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "8h 57m 4s",
+   "filament_g": 106.87,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     5.862,
+     182.179
+    ],
+    "y": [
+     6.176,
+     193.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PROD_PLATE_3_PASSIVE_UPRIGHT",
+   "profile": "STRUCTURAL_BRIM",
+   "parts": [
+    "05_PASSIVE_UPRIGHT"
+   ],
+   "3mf": "3MF/PROD_PLATE_3_PASSIVE_UPRIGHT.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "4h 24m 55s",
+   "filament_g": 52.35,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     3.821,
+     46.179
+    ],
+    "y": [
+     3.821,
+     76.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "6"
+   }
+  },
+  {
+   "name": "PROD_PLATE_4_PAN_DECK",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "02_PAN_DECK"
+   ],
+   "3mf": "3MF/PROD_PLATE_4_PAN_DECK.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "5h 33m 0s",
+   "filament_g": 66.74,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     9.821,
+     199.179
+    ],
+    "y": [
+     9.821,
+     145.177
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PROD_PLATE_5_BASE",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "01_BASE"
+   ],
+   "3mf": "3MF/PROD_PLATE_5_BASE.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "10h 56m 27s",
+   "filament_g": 119.83,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     9.821,
+     198.154
+    ],
+    "y": [
+     9.823,
+     168.172
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  }
+ ],
+ "single_part_3mf": [
+  {
+   "name": "PART_01_BASE",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "01_BASE"
+   ],
+   "3mf": "3MF/PARTS/PART_01_BASE.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "10h 56m 31s",
+   "filament_g": 119.82,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     15.822,
+     204.155
+    ],
+    "y": [
+     30.826,
+     189.175
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_02_PAN_DECK",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "02_PAN_DECK"
+   ],
+   "3mf": "3MF/PARTS/PART_02_PAN_DECK.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "5h 33m 5s",
+   "filament_g": 66.74,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     15.321,
+     204.679
+    ],
+    "y": [
+     42.321,
+     177.677
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_03_TILT_CARRIER",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "03_TILT_CARRIER"
+   ],
+   "3mf": "3MF/PARTS/PART_03_TILT_CARRIER.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "5h 6m 9s",
+   "filament_g": 58.59,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     73.747,
+     146.253
+    ],
+    "y": [
+     44.676,
+     175.324
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_04_TILT_SERVO_UPRIGHT",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "04_TILT_SERVO_UPRIGHT"
+   ],
+   "3mf": "3MF/PARTS/PART_04_TILT_SERVO_UPRIGHT.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "3h 24m 10s",
+   "filament_g": 43.59,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     38.862,
+     177.179
+    ],
+    "y": [
+     79.821,
+     140.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_05_PASSIVE_UPRIGHT",
+   "profile": "STRUCTURAL_BRIM",
+   "parts": [
+    "05_PASSIVE_UPRIGHT"
+   ],
+   "3mf": "3MF/PARTS/PART_05_PASSIVE_UPRIGHT.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "4h 24m 59s",
+   "filament_g": 52.35,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     88.821,
+     131.179
+    ],
+    "y": [
+     73.821,
+     146.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "6"
+   }
+  },
+  {
+   "name": "PART_06_BUSHING_CARTRIDGE",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "06_BUSHING_CARTRIDGE"
+   ],
+   "3mf": "3MF/PARTS/PART_06_BUSHING_CARTRIDGE.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "21m 36s",
+   "filament_g": 4.09,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     92.821,
+     127.179
+    ],
+    "y": [
+     87.821,
+     132.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_07_TRUNNION",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "07_TRUNNION"
+   ],
+   "3mf": "3MF/PARTS/PART_07_TRUNNION.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "34m 13s",
+   "filament_g": 6.29,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     85.321,
+     134.659
+    ],
+    "y": [
+     90.827,
+     129.173
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_08A_HORN_ADAPTER_PAN",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "08A_HORN_ADAPTER_PAN"
+   ],
+   "3mf": "3MF/PARTS/PART_08A_HORN_ADAPTER_PAN.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "43m 55s",
+   "filament_g": 8.94,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     83.821,
+     136.179
+    ],
+    "y": [
+     83.821,
+     136.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_08B_HORN_ADAPTER_TILT",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "08B_HORN_ADAPTER_TILT"
+   ],
+   "3mf": "3MF/PARTS/PART_08B_HORN_ADAPTER_TILT.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "43m 59s",
+   "filament_g": 8.94,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     83.821,
+     136.179
+    ],
+    "y": [
+     83.821,
+     136.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_09_CLAMP_ADAPTER",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "09_CLAMP_ADAPTER"
+   ],
+   "3mf": "3MF/PARTS/PART_09_CLAMP_ADAPTER.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "1h 8m 57s",
+   "filament_g": 12.9,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     94.097,
+     128.81
+    ],
+    "y": [
+     94.097,
+     128.81
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_10_CLAMP_BACKING_PLATE",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "10_CLAMP_BACKING_PLATE"
+   ],
+   "3mf": "3MF/PARTS/PART_10_CLAMP_BACKING_PLATE.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "22m 11s",
+   "filament_g": 4.74,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     96.321,
+     123.679
+    ],
+    "y": [
+     85.821,
+     134.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_11_LASER_MOUNT",
+   "profile": "STRUCTURAL",
+   "parts": [
+    "11_LASER_MOUNT"
+   ],
+   "3mf": "3MF/PARTS/PART_11_LASER_MOUNT.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "24m 59s",
+   "filament_g": 4.71,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     90.821,
+     129.179
+    ],
+    "y": [
+     92.821,
+     127.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "5",
+    "fill_density": "40%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  },
+  {
+   "name": "PART_12_CLAMP_ANTIROTATION_SHIM",
+   "profile": "INTERFACE_SOLID",
+   "parts": [
+    "12_CLAMP_ANTIROTATION_SHIM"
+   ],
+   "3mf": "3MF/PARTS/PART_12_CLAMP_ANTIROTATION_SHIM.3mf",
+   "3mf_written": true,
+   "zip_crc_ok": true,
+   "reslice_from_3mf_ok": true,
+   "reslice_errors": "",
+   "time": "9m 42s",
+   "filament_g": 1.87,
+   "config_embedded_by": "slice_production.py (profile text)",
+   "extrusion_bounds": {
+    "x": [
+     96.071,
+     123.929
+    ],
+    "y": [
+     88.821,
+     131.179
+    ],
+    "extreme_feature": {
+     "xmin": "Skirt/Brim",
+     "ymin": "Skirt/Brim",
+     "xmax": "Skirt/Brim",
+     "ymax": "Skirt/Brim"
+    },
+    "inside_bed": true
+   },
+   "gcode_settings_check": {
+    "filament_type": "PETG",
+    "layer_height": "0.2",
+    "nozzle_diameter": "0.4",
+    "perimeters": "6",
+    "fill_density": "100%",
+    "temperature": "240",
+    "support_material": "1",
+    "support_material_threshold": "45",
+    "brim_width": "0"
+   }
+  }
+ ]
+}

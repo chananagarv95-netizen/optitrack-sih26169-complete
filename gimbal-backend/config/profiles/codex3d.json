@@ -1,0 +1,24 @@
+{
+ "_about": "MEASURED 2026-10-04 on the final 3D gimbal (Codex firmware, NVS CAL pan [1800,1000,-2000,2000,3000,-1], tilt [1568,1000,-1200,1200,3000,1]); evidence/final-gimbal/S4/save_centre.json + nvs_save.json. Portrait frame (camera_source rotation 90). px/deg = dot shift per COMMANDED degree, step-to-step (backlash excluded): pan 17.7-19.0, tilt 16.3-18.7.",
+ "calibration": {
+  "image_width": 720,
+  "image_height": 1280,
+  "cx": 359.5,
+  "cy": 639.5,
+  "px_per_deg_pan": 18.5,
+  "px_per_deg_tilt": 17.0,
+  "pan_image_sign": 1,
+  "tilt_image_sign": 1
+ },
+ "detector": {
+  "colour": "red"
+ },
+ "_backlash": "MEASURED about 1.8 deg pan, 0.8-2.1 deg tilt on reversal (first step after a reversal); not compensated host-side yet.",
+ "serial": {
+  "async_move": true
+ },
+ "control": {
+  "command_rate_hz": 20
+ },
+ "_control": "command_rate_hz 15 -> 20 (firmware's recommended 10-20 Hz): SIMULATED with this rig's latency 0.13 s + backlash 1.8 deg, stationary error 5.5 -> 3.6 px, moving unchanged; lead (aim-ahead) tested in the same sim and REJECTED (slow target 4.6 -> 18.7 px). Real-hardware effect: see FINAL_GIMBAL_TRACKING_TUNING.md."
+}

@@ -1,0 +1,42 @@
+Phone timestamp clock evidence (realme RMX5070, Android 16), 2026-09-30
+
+1) camera static metadata: adb shell dumpsys media.camera | grep -A1 timestampSource  (all 4 cameras)
+      android.sensor.info.timestampSource (f0008): byte[1]
+        [REALTIME ]
+--
+
+2) dumpsys media.camera captured WHILE the scrcpy camera stream ran (02:19), stream to the encoder:
+    Stream[0]: Output
+      Consumer name: GraphicBufferSource
+      State: 4
+      Dims: 1280 x 720, format 0x7fa30c06, dataspace 0x102
+      Max size: 0
+      Combined usage: 0x10000010030322, max HAL buffers: 8
+      Dynamic Range Profile: 0x1
+      Color Space: -1
+      Stream use case: 0
+      Timestamp base: 0
+      Frames produced: 142, last timestamp: 171413687128297 ns
+      Total buffers: 24, currently dequeued: 6, currently cached: 0
+      DequeueBuffer latency histogram: (148) samples
+        5     10     15     20     25     30     35     40     45    inf (max ms)
+     100.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00   0.00 (%)
+    Camera3 Buffer Manager:
+      Total stream sets: 0
+    In-flight requests:
+      Frame 142 |  Timestamp: 171413720448297, metadata arrived: false, buffers left: 1
+   /proc/uptime read right after that dump: 171414.58 s  -> the camera-service 'last timestamp' 171413.687 s is CLOCK_BOOTTIME
+
+3) scrcpy PTS of the first frames of a 1280x720 stream (02:20, from the packet headers):
+   89934666422 us, 89934733062, 89934766382, 89934799702 ...  = 89934.67 s: NOT boottime (~171300 s at that time)
+
+4) adb shell 'dumpsys meminfo -c --checkin | head -2'  -> time,<uptimeMillis = CLOCK_MONOTONIC>,<elapsedRealtime = CLOCK_BOOTTIME>:
+172476.56 570003.72
+version,1
+time,91073255,172476629
+172476.80 570004.88
+   boottime - monotonic = 81403.374 s (time the phone spent suspended); 89934.67 + 81403.37 = 171338.04 s boottime -> the PTS is CLOCK_MONOTONIC
+
+5) conclusion used by camera/scrcpy.py: capture_host = pts + (elapsedRealtime - uptimeMillis) - (boottime - Mac monotonic),
+   the last term bounded by 80 'cat /proc/uptime' round trips over one adb shell (best RTT 12-22 ms, window 15-27 ms).
+   The source picks 'device-monotonic' only if the first frame's latency comes out in (−tol, 2 s); it did in every run.
