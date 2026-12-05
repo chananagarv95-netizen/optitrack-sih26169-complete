@@ -60,12 +60,26 @@ SIH26169 asks for this stage in software: a configurable virtual scene, moving b
 
 A **virtual pan-tilt camera** that finds, locks and holds a moving optical beacon through PS-grade noise, jitter and weather, plus a **real phone-camera gimbal** driven by the same tracking pipeline.
 
-```
-INPUT ──▶ DETECT ──▶ ESTIMATE ──▶ DECIDE ──▶ ACT ──┐
- ▲  virtual scene /   blur-aware   Adaptive      search ·   rate-limited
- │  MP4 / phone       beacon       Tracker       lock ·     pan-tilt /
- │  camera            detection    (Kalman)      reacquire  ESP32 servos
- └──────────────── camera moves → next frame · 30 Hz closed loop ──────┘
+```mermaid
+flowchart LR
+  IN["📥 <b>INPUT</b><br/>virtual scene<br/>MP4 recording<br/>phone camera"]
+  DET["🔍 <b>DETECT</b><br/>blur-aware<br/>beacon detection"]
+  EST["📐 <b>ESTIMATE</b><br/>Adaptive Tracker<br/>(Kalman filter)"]
+  DEC["🧭 <b>DECIDE</b><br/>search · lock<br/>reacquire"]
+  ACT["⚙️ <b>ACT</b><br/>rate-limited pan-tilt<br/>ESP32 servos"]
+  CAM["📷 <b>CAMERA MOVES</b><br/>new view of the scene"]
+
+  IN --> DET --> EST --> DEC --> ACT --> CAM
+  CAM -. "30 Hz closed loop" .-> IN
+
+  classDef input fill:#e8f1ff,stroke:#2f6fed,stroke-width:2px,color:#0b2a66
+  classDef stage fill:#eefbf3,stroke:#1f9d55,stroke-width:2px,color:#0a3d1f
+  classDef act fill:#fff4e5,stroke:#e08a00,stroke-width:2px,color:#5c3500
+  classDef loop fill:#f3ecff,stroke:#7c4dff,stroke-width:2px,color:#2c1a66
+  class IN input
+  class DET,EST,DEC stage
+  class ACT act
+  class CAM loop
 ```
 
 **The tracking method: Consistency-Governed Tracking (CGT, also called "Dark-Horse" in the code and "Adaptive Tracker" in the UI)**
