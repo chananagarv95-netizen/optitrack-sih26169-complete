@@ -219,6 +219,9 @@ Every transition carries a reason code and uses seconds-based dwell times (not f
 
 ## 🏗️ Architecture
 
+<p align="center"><img src="docs/pan-tilt-schematic.svg" alt="Animated schematic of the pan-tilt gimbal: side view showing tilt sweep and top view showing pan sweep, with the camera field of view" width="100%"></p>
+<p align="center"><sub>Schematic of the pan-tilt idea (illustrative angles, not a measured rig).</sub></p>
+
 ```mermaid
 flowchart LR
   subgraph IN[Inputs]

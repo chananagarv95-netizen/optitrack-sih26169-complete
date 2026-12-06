@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="'Courier New',Courier,ui-monospace,monospace">
+<style>.tilt{transform-origin:330px 300px;animation:tl 8s ease-in-out infinite}@keyframes tl{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(24deg)}}
+.pan{transform-origin:880px 270px;animation:pn 10s ease-in-out infinite}@keyframes pn{0%,100%{transform:rotate(-50deg)}50%{transform:rotate(50deg)}}
+.draw{stroke-dasharray:6 4;animation:dr 2s linear infinite}@keyframes dr{to{stroke-dashoffset:-20}}
+.blink{animation:bl 1.4s steps(1) infinite}@keyframes bl{50%{opacity:.2}}</style>
+<defs>
+<pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#14282f" stroke-width=".6"/></pattern>
+<pattern id="gr5" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#1b1f22" stroke-width="1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fe3ff"/></marker>
+</defs>
+<rect width="1200" height="660" fill="#050505"/><rect width="1200" height="660" fill="url(#gr)"/><rect width="1200" height="660" fill="url(#gr5)"/>
+<rect x="20" y="20" width="1160" height="620" fill="none" stroke="#eaf4ff" stroke-width="2.5"/><rect x="30" y="30" width="1140" height="600" fill="none" stroke="#eaf4ff" stroke-width="1"/>
+<text x="46" y="62" font-size="22" font-weight="700" fill="#eaf4ff" letter-spacing="3">OPTITRACK  PAN-TILT TRACKING SCHEMATIC</text>
+<text x="46" y="84" font-size="12" fill="#5fe3ff">detect - centroid - Kalman - PID - virtual gimbal</text>
+
+<!-- FIG 1 side view -->
+<text x="46" y="130" font-size="13" fill="#5fe3ff">FIG. 1  SIDE VIEW (TILT)</text>
+<line x1="150" y1="500" x2="560" y2="500" stroke="#eaf4ff" stroke-width="1.5"/>
+<g fill="none" stroke="#eaf4ff" stroke-width="1.8"><path d="M250 500v-20h160v20"/><rect x="305" y="340" width="50" height="140"/><circle cx="330" cy="300" r="30"/><circle cx="330" cy="300" r="6"/><path d="M300 300V340M360 300V340"/></g>
+<line x1="330" y1="150" x2="330" y2="520" stroke="#5fe3ff" stroke-width=".8" stroke-dasharray="14 3 2 3"/>
+<line x1="230" y1="300" x2="640" y2="300" stroke="#5fe3ff" stroke-width=".8" stroke-dasharray="14 3 2 3"/>
+<g class="tilt">
+<polygon points="395,300 640,225 640,375" fill="#5fe3ff" fill-opacity=".10" stroke="#5fe3ff" stroke-width="1.2" class="draw"/>
+<rect x="296" y="278" width="100" height="44" fill="#050505" stroke="#eaf4ff" stroke-width="2"/>
+<rect x="396" y="286" width="16" height="28" fill="#050505" stroke="#eaf4ff" stroke-width="2"/>
+<line x1="330" y1="300" x2="560" y2="300" stroke="#eaf4ff" stroke-width="1.2"/>
+</g>
+<path d="M512.7 218.7A200 200 0 0 1 512.7 381.3" fill="none" stroke="#5fe3ff" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="548" y="294" font-size="12" fill="#5fe3ff">+/-24 deg</text><text x="548" y="308" font-size="10" fill="#5fe3ff">sweep shown</text>
+<g stroke="#5fe3ff" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"><line x1="200" y1="300" x2="200" y2="500"/></g><text transform="translate(192.0,400.0) rotate(-90)" text-anchor="middle" font-size="12" fill="#5fe3ff">H</text><g stroke="#5fe3ff" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"><line x1="250" y1="525" x2="410" y2="525"/></g><text x="330.0" y="519.0" text-anchor="middle" font-size="12" fill="#5fe3ff">W</text>
+<text x="440" y="545" font-size="11" fill="#5fe3ff">FOV 4 x 3 deg (default)</text>
+<text x="440" y="560" font-size="11" fill="#5fe3ff">sensor 640 x 480 px</text>
+
+<!-- FIG 2 top view -->
+<text x="700" y="130" font-size="13" fill="#5fe3ff">FIG. 2  TOP VIEW (PAN)</text>
+<circle cx="880" cy="270" r="110" fill="none" stroke="#eaf4ff" stroke-width="1.5"/><circle cx="880" cy="270" r="30" fill="none" stroke="#eaf4ff" stroke-width="1.8"/><circle cx="880" cy="270" r="5" fill="#eaf4ff"/>
+<line x1="740" y1="270" x2="1040" y2="270" stroke="#5fe3ff" stroke-width=".8" stroke-dasharray="14 3 2 3"/><line x1="880" y1="140" x2="880" y2="400" stroke="#5fe3ff" stroke-width=".8" stroke-dasharray="14 3 2 3"/>
+<g class="pan"><polygon points="880,270 1040,215 1040,325" fill="#5fe3ff" fill-opacity=".10" stroke="#5fe3ff" stroke-width="1.2" class="draw"/><rect x="880" y="258" width="60" height="24" fill="#050505" stroke="#eaf4ff" stroke-width="2"/></g>
+<path d="M976.4 155.1A150 150 0 0 1 976.4 384.9" fill="none" stroke="#5fe3ff" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="990" y="268" font-size="12" fill="#5fe3ff">+/-50 deg</text><text x="990" y="282" font-size="10" fill="#5fe3ff">sweep shown</text>
+<g stroke="#5fe3ff" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"><line x1="770" y1="420" x2="990" y2="420"/></g><text x="880.0" y="414.0" text-anchor="middle" font-size="12" fill="#5fe3ff">D</text>
+<text x="700" y="450" font-size="11" fill="#5fe3ff">angles and sweeps are illustrative</text>
+
+<!-- notes -->
+<text x="46" y="552" font-size="12" font-weight="700" fill="#eaf4ff">NOTES</text>
+<g font-size="11" fill="#eaf4ff"><text x="46" y="570">1. Schematic of the idea, not a measured rig. Angles are illustrative.</text>
+<text x="46" y="586">2. Every number in this repo is labelled simulated, measured or not verified.</text>
+<text x="46" y="602">3. Real closed-loop tracking on the hardware is NOT VERIFIED.</text>
+<text x="46" y="618">4. Dimensions H, W, D are symbolic.</text></g>
+<!-- title block -->
+<rect x="760" y="472" width="400" height="26" fill="#5fe3ff" fill-opacity=".18" stroke="#eaf4ff" stroke-width="1.5"/><text x="768" y="490" font-size="12" font-weight="700" fill="#eaf4ff" letter-spacing="2">TITLE BLOCK</text>
+<rect x="760" y="498" width="110" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><rect x="870" y="498" width="290" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><text x="768" y="516" font-size="11" fill="#5fe3ff">PROJECT</text><text x="878" y="516" font-size="13" fill="#eaf4ff" font-weight="700">OPTITRACK FSOC TRACKER</text><rect x="760" y="524" width="110" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><rect x="870" y="524" width="290" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><text x="768" y="542" font-size="11" fill="#5fe3ff">PROGRAM</text><text x="878" y="542" font-size="13" fill="#eaf4ff" font-weight="700">SIH26169</text><rect x="760" y="550" width="110" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><rect x="870" y="550" width="290" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><text x="768" y="568" font-size="11" fill="#5fe3ff">SHEET</text><text x="878" y="568" font-size="13" fill="#eaf4ff" font-weight="700">1 OF 1</text><rect x="760" y="576" width="110" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><rect x="870" y="576" width="290" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><text x="768" y="594" font-size="11" fill="#5fe3ff">SCALE</text><text x="878" y="594" font-size="13" fill="#eaf4ff" font-weight="700">NTS (schematic)</text><rect x="760" y="602" width="110" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><rect x="870" y="602" width="290" height="26" fill="none" stroke="#eaf4ff" stroke-width="1"/><text x="768" y="620" font-size="11" fill="#5fe3ff">STATUS</text><text x="878" y="620" font-size="13" fill="#eaf4ff" font-weight="700">RESEARCH PROTOTYPE</text>
+<rect x="760" y="472" width="400" height="156" fill="none" stroke="#eaf4ff" stroke-width="2.5"/>
+</svg>
