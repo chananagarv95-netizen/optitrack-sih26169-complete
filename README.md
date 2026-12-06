@@ -347,6 +347,9 @@ Stated plainly, because a public repository should not over-claim.
 > [!NOTE]
 > **Excluded runs.** Three early runs on 23 Oct (22 %, 35 % and 20 % detection) were done with the servo power supply unplugged, so the gimbal could not move. The ESP32 runs from USB and still answered `ok`, so the software could not tell. This is an operator note, not recorded in the logs. These runs are not used for any result here.
 
+> [!NOTE]
+> **Observation (operator, not verified).** The gimbal followed the beacon well in the video of the 187 s run. The laser also reflected off the table, and the tracker followed the reflection too. This is a likely reason the tracker rarely reached the TRACK state (1 % in that run). It has not been tested yet. Planned check, after exams: repeat a run with the table covered by matte cloth or paper and compare the TRACK share.
+
 > [!WARNING]
 > **What is NOT verified**
 >
