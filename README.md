@@ -1,6 +1,9 @@
 <div align="center">
 
-# 🛰️ OptiTrack
+<img src="docs/banner.svg" alt="OptiTrack: a reticle with an uncertainty ellipse tracks a wandering laser beacon" width="100%">
+
+<sub>Illustration of the tracking idea, not a recording.</sub>
+
 
 ### AI-assisted virtual camera tracking for coarse alignment of mobile Free-Space Optical Communication (FSOC) terminals
 

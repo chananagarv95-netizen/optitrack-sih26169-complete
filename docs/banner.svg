@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="OptiTrack: a reticle with an uncertainty ellipse tracks a wandering laser beacon">
+<defs>
+  <radialGradient id="beam"><stop offset="0" stop-color="#ff2a2a"/><stop offset=".35" stop-color="#ff2a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/></radialGradient>
+  <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+  <clipPath id="r"><rect width="1200" height="400" rx="22"/></clipPath>
+  <path id="wander" d="M780 210 C 830 90 980 90 1010 195 C 1040 305 1140 315 1120 210 C 1100 105 1000 330 900 320 C 800 310 730 320 780 210 Z"/>
+</defs>
+<style>.t{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<g clip-path="url(#r)">
+  <rect width="1200" height="400" fill="#000"/><rect width="1200" height="400" fill="url(#g)"/>
+  <text x="64" y="132" class="t" font-size="92" font-weight="800" fill="#fff">OptiTrack</text>
+  <text x="68" y="176" class="t" font-size="25" fill="#ff8a8a">keeping the beam in view while everything moves</text>
+  <g class="t" font-size="18" fill="#e7e7ee">
+    <rect x="68" y="214" width="260" height="40" rx="20" fill="#0c0c10" stroke="#3a1a1a"/><text x="198" y="240" text-anchor="middle">SIH 2026 · SIH26169</text>
+    <rect x="340" y="214" width="300" height="40" rx="20" fill="#0c0c10" stroke="#3a1a1a"/><text x="490" y="240" text-anchor="middle">free-space optical comms</text>
+    <rect x="68" y="266" width="572" height="40" rx="20" fill="#0c0c10" stroke="#3a1a1a"/><text x="354" y="292" text-anchor="middle">every number labelled simulated, measured or not verified</text>
+  </g>
+
+  <!-- camera view frame -->
+  <g stroke="#ff4d4d" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85">
+    <path d="M700 40V70M700 40H730 M1150 40V70M1150 40H1120 M700 360V330M700 360H730 M1150 360V330M1150 360H1120"/>
+  </g>
+  <text x="716" y="62" class="m" font-size="13" fill="#ff7b7b">CAM · 30 Hz</text>
+
+  <!-- the beacon -->
+  <g>
+    <circle r="26" fill="url(#beam)"/><circle r="5" fill="#fff"/>
+    <animateMotion dur="9s" repeatCount="indefinite" rotate="0"><mpath href="#wander"/></animateMotion>
+  </g>
+
+  <!-- the tracker: lags behind, ellipse breathes -->
+  <g>
+    <ellipse rx="34" ry="22" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 5"><animate attributeName="rx" values="30;48;30" dur="3s" repeatCount="indefinite"/><animate attributeName="ry" values="20;30;20" dur="3s" repeatCount="indefinite"/></ellipse>
+    <circle r="16" fill="none" stroke="#ff4d4d" stroke-width="3"/>
+    <path d="M-26 0H-10M10 0H26M0 -26V-10M0 10V26" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round"/>
+    <text y="-36" class="m" font-size="13" fill="#ffd166" text-anchor="middle">TRACK</text>
+    <animateMotion dur="9s" begin="0.35s" repeatCount="indefinite" rotate="0"><mpath href="#wander"/></animateMotion>
+  </g>
+</g></svg>
