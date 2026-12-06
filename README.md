@@ -22,7 +22,7 @@
 > [!IMPORTANT]
 > **Status: a hackathon research prototype, not a finished product.**
 > The tracker is evaluated **in simulation** and on **three real handheld-laser recordings that have no ground truth**.
-> The hardware gimbal runs and has been driven live, but **controlled, closed-loop tracking accuracy on the real rig has not been verified**, and no
+> The 3D-printed gimbal has been run on real hardware in many recorded sessions (phone camera, ESP32, servos, hand-held laser). The beacon was detected in up to 98 % of frames and the gimbal moved on command, but **controlled, closed-loop tracking accuracy on the real rig has not been verified**, and no
 > hardware-in-the-loop test has been run. Every number below is labelled **SIMULATED**, **MEASURED** or **NOT VERIFIED**: please read the labels. See [Status and known limits](#-status-and-known-limits).
 
 ### 👋 New here? Start with this
@@ -330,6 +330,22 @@ Stated plainly, because a public repository should not over-claim.
 - The tracker, search, evidence layer and web app, **in simulation**; the hardware safety logic **against a software ESP32 emulator** (the unmodified firmware core compiled on the host).
 - The ESP32 firmware protocol and limits, **in software-only tests** (87 tests, with *assumed* servo-plant parameters).
 - Phone camera capture timing and the serial round trip on the real rig (transport ≈ 111–120 ms, serial RTT ≈ 25 ms).
+
+**Real-rig recordings of the 3D-printed gimbal (MEASURED, no ground truth)**
+
+12 recorded sessions (3 on 4 Oct, 9 on 23 Oct 2026), profile `codex3d`, hand-held red laser. Numbers come from each run's own `run.json`.
+
+| Quantity | Measured |
+|---|---|
+| Camera rate | about 30 fps |
+| Capture to host delay | about 120 ms (median) |
+| Beacon detected, best complete runs | 98 % (14 s), 92 % (187 s), 89 % (142 s) |
+| Backend processing rate | 14–29 fps (one run below the 20 fps target) |
+| Tracker in TRACK state | only 1–10 % of frames; most time is ACQUIRE or REACQUIRE |
+| Gimbal commands | 1,500 MOVE commands acknowledged by the ESP32 in the 142 s run |
+
+> [!NOTE]
+> **Excluded runs.** Three early runs on 23 Oct (22 %, 35 % and 20 % detection) were done with the servo power supply unplugged, so the gimbal could not move. The ESP32 runs from USB and still answered `ok`, so the software could not tell. This is an operator note, not recorded in the logs. These runs are not used for any result here.
 
 > [!WARNING]
 > **What is NOT verified**
