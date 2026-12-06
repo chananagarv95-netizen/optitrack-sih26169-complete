@@ -74,24 +74,55 @@ A **virtual pan-tilt camera** that finds, locks and holds a moving optical beaco
 
 ```mermaid
 flowchart LR
-  IN["📥 <b>INPUT</b><br/>virtual scene<br/>MP4 recording<br/>phone camera"]
-  DET["🔍 <b>DETECT</b><br/>blur-aware<br/>beacon detection"]
-  EST["📐 <b>ESTIMATE</b><br/>Adaptive Tracker<br/>(Kalman filter)"]
-  DEC["🧭 <b>DECIDE</b><br/>search · lock<br/>reacquire"]
-  ACT["⚙️ <b>ACT</b><br/>rate-limited pan-tilt<br/>ESP32 servos"]
-  CAM["📷 <b>CAMERA MOVES</b><br/>new view of the scene"]
+  subgraph SENSE["① SENSE"]
+    A1(["🎬 <b>Virtual scene</b><br/>beacons · motion · weather"])
+    A2(["🎞️ <b>MP4 recording</b><br/>PTZ bypassed"])
+    A3(["📱 <b>Phone camera</b><br/>USB · scrcpy · 30 fps"])
+  end
 
-  IN --> DET --> EST --> DEC --> ACT --> CAM
-  CAM -. "30 Hz closed loop" .-> IN
+  subgraph PERCEIVE["② PERCEIVE"]
+    B1{{"🔍 <b>Beacon detection</b><br/>blur-aware<br/>ROI + full-frame fallback"}}
+  end
 
-  classDef input fill:#e8f1ff,stroke:#2f6fed,stroke-width:2px,color:#0b2a66
-  classDef stage fill:#eefbf3,stroke:#1f9d55,stroke-width:2px,color:#0a3d1f
-  classDef act fill:#fff4e5,stroke:#e08a00,stroke-width:2px,color:#5c3500
-  classDef loop fill:#f3ecff,stroke:#7c4dff,stroke-width:2px,color:#2c1a66
-  class IN input
-  class DET,EST,DEC stage
-  class ACT act
-  class CAM loop
+  subgraph THINK["③ ESTIMATE AND DECIDE"]
+    C1["📐 <b>Adaptive Tracker</b><br/>2 gates · Kalman filter<br/>99 % uncertainty ellipse"]
+    C2["🧭 <b>State machine + search</b><br/>SEARCH → ACQUIRE → TRACK<br/>DEGRADED → REACQUIRE"]
+  end
+
+  subgraph ACT["④ ACT"]
+    D1["⚙️ <b>Rate-limited controller</b><br/>soft limits · HOLD on loss"]
+    D2(["🎥 <b>Virtual pan-tilt camera</b>"])
+    D3(["🦾 <b>ESP32 + servos</b><br/>real pan / tilt"])
+  end
+
+  A1 --> B1
+  A2 --> B1
+  A3 --> B1
+  B1 --> C1 --> C2 --> D1
+  D1 --> D2
+  D1 --> D3
+  C2 --> UI["🖥️ <b>Mission Control</b><br/>live graphs · 3D gimbal"]
+  C2 --> LOG[("📊 <b>Performance log</b><br/>JSON · CSV · NDJSON")]
+  LOOP{{"🔁 <b>Closed loop · 30 Hz</b><br/>the camera or gimbal moves,<br/>so the next frame is new"}}
+  D2 --> LOOP
+  D3 --> LOOP
+
+  classDef src fill:#e8f1ff,stroke:#2f6fed,stroke-width:2px,color:#0b2a66
+  classDef perc fill:#fff4e5,stroke:#e08a00,stroke-width:2px,color:#5c3500
+  classDef think fill:#eefbf3,stroke:#1f9d55,stroke-width:2px,color:#0a3d1f
+  classDef act fill:#f3ecff,stroke:#7c4dff,stroke-width:2px,color:#2c1a66
+  classDef out fill:#f5f5f5,stroke:#666,stroke-width:1.5px,color:#222
+  classDef loop fill:#fdecf4,stroke:#d6336c,stroke-width:2px,color:#5c0f2e
+  class A1,A2,A3 src
+  class B1 perc
+  class C1,C2 think
+  class D1,D2,D3 act
+  class UI,LOG out
+  class LOOP loop
+  style SENSE fill:#f4f8ff,stroke:#2f6fed,stroke-dasharray:4 3
+  style PERCEIVE fill:#fffaf0,stroke:#e08a00,stroke-dasharray:4 3
+  style THINK fill:#f6fdf9,stroke:#1f9d55,stroke-dasharray:4 3
+  style ACT fill:#faf7ff,stroke:#7c4dff,stroke-dasharray:4 3
 ```
 
 **The tracking method: Consistency-Governed Tracking (CGT, also called "Dark-Horse" in the code and "Adaptive Tracker" in the UI)**
@@ -195,7 +226,7 @@ sequenceDiagram
   Web->>L: /start
   L->>B: start demo_phone.py --web
   Note over B: reads phone frames over USB (scrcpy)
-  B-->>Op: prints dashboard link and per-run key (URL #fragment)
+  B-->>Op: prints the dashboard link and a per-run key (in the URL fragment)
   loop about 10 Hz
     Web->>B: GET /status?t=key (127.0.0.1:8765)
     B-->>Web: telemetry, original and tracked MJPEG frames
