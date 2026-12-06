@@ -1,39 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="OptiTrack: a reticle with an uncertainty ellipse tracks a wandering laser beacon">
-<defs>
-  <radialGradient id="beam"><stop offset="0" stop-color="#ff2a2a"/><stop offset=".35" stop-color="#ff2a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/></radialGradient>
-  <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
-  <clipPath id="r"><rect width="1200" height="400" rx="22"/></clipPath>
-  <path id="wander" d="M780 210 C 830 90 980 90 1010 195 C 1040 305 1140 315 1120 210 C 1100 105 1000 330 900 320 C 800 310 730 320 780 210 Z"/>
-</defs>
-<style>.t{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
-<g clip-path="url(#r)">
-  <rect width="1200" height="400" fill="#000"/><rect width="1200" height="400" fill="url(#g)"/>
-  <text x="64" y="132" class="t" font-size="92" font-weight="800" fill="#fff">OptiTrack</text>
-  <text x="68" y="176" class="t" font-size="25" fill="#ff8a8a">keeping the beam in view while everything moves</text>
-  <g class="t" font-size="18" fill="#e7e7ee">
-    <rect x="68" y="214" width="260" height="40" rx="20" fill="#0c0c10" stroke="#3a1a1a"/><text x="198" y="240" text-anchor="middle">SIH 2026 · SIH26169</text>
-    <rect x="340" y="214" width="300" height="40" rx="20" fill="#0c0c10" stroke="#3a1a1a"/><text x="490" y="240" text-anchor="middle">free-space optical comms</text>
-    <rect x="68" y="266" width="572" height="40" rx="20" fill="#0c0c10" stroke="#3a1a1a"/><text x="354" y="292" text-anchor="middle">every number labelled simulated, measured or not verified</text>
-  </g>
-
-  <!-- camera view frame -->
-  <g stroke="#ff4d4d" stroke-width="3" fill="none" stroke-linecap="round" opacity=".85">
-    <path d="M700 40V70M700 40H730 M1150 40V70M1150 40H1120 M700 360V330M700 360H730 M1150 360V330M1150 360H1120"/>
-  </g>
-  <text x="716" y="62" class="m" font-size="13" fill="#ff7b7b">CAM · 30 Hz</text>
-
-  <!-- the beacon -->
-  <g>
-    <circle r="26" fill="url(#beam)"/><circle r="5" fill="#fff"/>
-    <animateMotion dur="9s" repeatCount="indefinite" rotate="0"><mpath href="#wander"/></animateMotion>
-  </g>
-
-  <!-- the tracker: lags behind, ellipse breathes -->
-  <g>
-    <ellipse rx="34" ry="22" fill="none" stroke="#ffd166" stroke-width="2.5" stroke-dasharray="6 5"><animate attributeName="rx" values="30;48;30" dur="3s" repeatCount="indefinite"/><animate attributeName="ry" values="20;30;20" dur="3s" repeatCount="indefinite"/></ellipse>
-    <circle r="16" fill="none" stroke="#ff4d4d" stroke-width="3"/>
-    <path d="M-26 0H-10M10 0H26M0 -26V-10M0 10V26" stroke="#ff4d4d" stroke-width="3" stroke-linecap="round"/>
-    <text y="-36" class="m" font-size="13" fill="#ffd166" text-anchor="middle">TRACK</text>
-    <animateMotion dur="9s" begin="0.35s" repeatCount="indefinite" rotate="0"><mpath href="#wander"/></animateMotion>
-  </g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="OptiTrack: an oscilloscope-style screen shows a wandering beacon trace and a tracker estimate that follows it with a small lag; a state readout cycles SEARCH, ACQUIRE, TRACK, REACQUIRE. Illustration, not a recording.">
+<defs><filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="sc"><rect x="610" y="48" width="540" height="290" rx="10"/></clipPath>
+<radialGradient id="vg" cx="50%" cy="50%" r="70%"><stop offset="0" stop-color="#0c2414"/><stop offset="1" stop-color="#030a05"/></radialGradient></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="440" fill="#050505"/>
+<text x="56" y="150" font-size="84" font-weight="800" fill="#7cff9b" filter="url(#gl)">OptiTrack</text>
+<text x="60" y="188" font-size="16" fill="#d6ffe0">A phone camera on a gimbal follows a laser beacon</text><text x="60" y="212" font-size="16" fill="#d6ffe0">so moving devices keep their optical link aligned</text>
+<rect x="60" y="244" width="230" height="38" rx="19" fill="none" stroke="#7cff9b" stroke-opacity=".5"/><text x="175.0" y="269" font-size="15" fill="#7cff9b" text-anchor="middle">SIH 2026 · SIH26169</text>
+<rect x="300" y="244" width="270" height="38" rx="19" fill="none" stroke="#7cff9b" stroke-opacity=".5"/><text x="435.0" y="269" font-size="15" fill="#7cff9b" text-anchor="middle">free-space optical comms</text>
+<rect x="60" y="294" width="510" height="38" rx="19" fill="none" stroke="#7cff9b" stroke-opacity=".5"/><text x="315" y="319" font-size="15" fill="#7cff9b" text-anchor="middle">every number: simulated, measured or not verified</text>
+<text x="60" y="388" font-size="13" fill="#4d7a58">illustration of the tracking idea, not a recording</text>
+<rect x="598" y="36" width="564" height="374" rx="22" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+<rect x="610" y="48" width="540" height="290" rx="10" fill="url(#vg)"/>
+<line x1="664.0" y1="48" x2="664.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="718.0" y1="48" x2="718.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="772.0" y1="48" x2="772.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="826.0" y1="48" x2="826.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="880.0" y1="48" x2="880.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="934.0" y1="48" x2="934.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="988.0" y1="48" x2="988.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="1042.0" y1="48" x2="1042.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="1096.0" y1="48" x2="1096.0" y2="338" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="610" y1="96.33333333333334" x2="1150" y2="96.33333333333334" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="610" y1="144.66666666666669" x2="1150" y2="144.66666666666669" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="610" y1="193.0" x2="1150" y2="193.0" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="610" y1="241.33333333333334" x2="1150" y2="241.33333333333334" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="610" y1="289.66666666666663" x2="1150" y2="289.66666666666663" stroke="#7cff9b" stroke-opacity=".13"/>
+<line x1="610" y1="193.0" x2="1150" y2="193.0" stroke="#7cff9b" stroke-opacity=".3"/>
+<g clip-path="url(#sc)">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-540 0" dur="6s" repeatCount="indefinite"/><path d="M610.0 211.5 L616.0 218.4 L622.0 223.6 L628.0 227.1 L634.0 228.9 L640.0 229.1 L646.0 228.1 L652.0 226.2 L658.0 223.8 L664.0 221.5 L670.0 219.5 L676.0 218.4 L682.0 218.5 L688.0 219.9 L694.0 222.8 L700.0 227.1 L706.0 232.7 L712.0 239.3 L718.0 246.4 L724.0 253.7 L730.0 260.6 L736.0 266.7 L742.0 271.6 L748.0 274.9 L754.0 276.4 L760.0 275.9 L766.0 273.4 L772.0 269.0 L778.0 263.0 L784.0 255.8 L790.0 247.7 L796.0 239.3 L802.0 231.1 L808.0 223.4 L814.0 216.8 L820.0 211.4 L826.0 207.5 L832.0 205.1 L838.0 204.2 L844.0 204.5 L850.0 205.7 L856.0 207.5 L862.0 209.4 L868.0 211.0 L874.0 211.8 L880.0 211.5 L886.0 209.7 L892.0 206.4 L898.0 201.3 L904.0 194.7 L910.0 186.7 L916.0 177.7 L922.0 168.0 L928.0 158.1 L934.0 148.6 L940.0 139.8 L946.0 132.3 L952.0 126.3 L958.0 122.2 L964.0 120.0 L970.0 119.8 L976.0 121.3 L982.0 124.3 L988.0 128.5 L994.0 133.3 L1000.0 138.5 L1006.0 143.4 L1012.0 147.7 L1018.0 151.0 L1024.0 153.1 L1030.0 153.8 L1036.0 153.0 L1042.0 151.1 L1048.0 148.0 L1054.0 144.3 L1060.0 140.3 L1066.0 136.5 L1072.0 133.4 L1078.0 131.3 L1084.0 130.6 L1090.0 131.7 L1096.0 134.6 L1102.0 139.4 L1108.0 145.9 L1114.0 154.0 L1120.0 163.3 L1126.0 173.3 L1132.0 183.7 L1138.0 193.8 L1144.0 203.2 L1150.0 211.5 L1156.0 218.4 L1162.0 223.6 L1168.0 227.1 L1174.0 228.9 L1180.0 229.1 L1186.0 228.1 L1192.0 226.2 L1198.0 223.8 L1204.0 221.5 L1210.0 219.5 L1216.0 218.4 L1222.0 218.5 L1228.0 219.9 L1234.0 222.8 L1240.0 227.1 L1246.0 232.7 L1252.0 239.3 L1258.0 246.4 L1264.0 253.7 L1270.0 260.6 L1276.0 266.7 L1282.0 271.6 L1288.0 274.9 L1294.0 276.4 L1300.0 275.9 L1306.0 273.4 L1312.0 269.0 L1318.0 263.0 L1324.0 255.8 L1330.0 247.7 L1336.0 239.3 L1342.0 231.1 L1348.0 223.4 L1354.0 216.8 L1360.0 211.4 L1366.0 207.5 L1372.0 205.1 L1378.0 204.2 L1384.0 204.5 L1390.0 205.7 L1396.0 207.5 L1402.0 209.4 L1408.0 211.0 L1414.0 211.8 L1420.0 211.5 L1426.0 209.7 L1432.0 206.4 L1438.0 201.3 L1444.0 194.7 L1450.0 186.7 L1456.0 177.7 L1462.0 168.0 L1468.0 158.1 L1474.0 148.6 L1480.0 139.8 L1486.0 132.3 L1492.0 126.3 L1498.0 122.2 L1504.0 120.0 L1510.0 119.8 L1516.0 121.3 L1522.0 124.3 L1528.0 128.5 L1534.0 133.3 L1540.0 138.5 L1546.0 143.4 L1552.0 147.7 L1558.0 151.0 L1564.0 153.1 L1570.0 153.8 L1576.0 153.0 L1582.0 151.1 L1588.0 148.0 L1594.0 144.3 L1600.0 140.3 L1606.0 136.5 L1612.0 133.4 L1618.0 131.3 L1624.0 130.6 L1630.0 131.7 L1636.0 134.6 L1642.0 139.4 L1648.0 145.9 L1654.0 154.0 L1660.0 163.3 L1666.0 173.3 L1672.0 183.7 L1678.0 193.8 L1684.0 203.2 L1690.0 211.5" fill="none" stroke="#7cff9b" stroke-width="2.6" filter="url(#gl)"/><path d="M610.0 157.0 L616.0 166.6 L622.0 176.8 L628.0 187.1 L634.0 197.0 L640.0 206.1 L646.0 214.0 L652.0 220.3 L658.0 225.0 L664.0 227.9 L670.0 229.1 L676.0 228.9 L682.0 227.5 L688.0 225.4 L694.0 223.0 L700.0 220.7 L706.0 219.0 L712.0 218.3 L718.0 218.8 L724.0 220.7 L730.0 224.1 L736.0 228.9 L742.0 234.8 L748.0 241.6 L754.0 248.8 L760.0 256.0 L766.0 262.8 L772.0 268.5 L778.0 272.9 L784.0 275.6 L790.0 276.5 L796.0 275.3 L802.0 272.1 L808.0 267.2 L814.0 260.7 L820.0 253.2 L826.0 244.9 L832.0 236.6 L838.0 228.5 L844.0 221.1 L850.0 214.8 L856.0 209.9 L862.0 206.5 L868.0 204.6 L874.0 204.1 L880.0 204.8 L886.0 206.3 L892.0 208.2 L898.0 210.0 L904.0 211.4 L910.0 211.9 L916.0 211.1 L922.0 208.8 L928.0 204.9 L934.0 199.3 L940.0 192.2 L946.0 183.8 L952.0 174.5 L958.0 164.7 L964.0 154.9 L970.0 145.5 L976.0 137.2 L982.0 130.1 L988.0 124.8 L994.0 121.3 L1000.0 119.7 L1006.0 120.1 L1012.0 122.1 L1018.0 125.6 L1024.0 130.0 L1030.0 135.0 L1036.0 140.2 L1042.0 144.9 L1048.0 148.9 L1054.0 151.9 L1060.0 153.5 L1066.0 153.7 L1072.0 152.5 L1078.0 150.2 L1084.0 146.9 L1090.0 143.0 L1096.0 139.0 L1102.0 135.4 L1108.0 132.5 L1114.0 130.9 L1120.0 130.8 L1126.0 132.4 L1132.0 136.0 L1138.0 141.4 L1144.0 148.5 L1150.0 157.0 L1156.0 166.6 L1162.0 176.8 L1168.0 187.1 L1174.0 197.0 L1180.0 206.1 L1186.0 214.0 L1192.0 220.3 L1198.0 225.0 L1204.0 227.9 L1210.0 229.1 L1216.0 228.9 L1222.0 227.5 L1228.0 225.4 L1234.0 223.0 L1240.0 220.7 L1246.0 219.0 L1252.0 218.3 L1258.0 218.8 L1264.0 220.7 L1270.0 224.1 L1276.0 228.9 L1282.0 234.8 L1288.0 241.6 L1294.0 248.8 L1300.0 256.0 L1306.0 262.8 L1312.0 268.5 L1318.0 272.9 L1324.0 275.6 L1330.0 276.5 L1336.0 275.3 L1342.0 272.1 L1348.0 267.2 L1354.0 260.7 L1360.0 253.2 L1366.0 244.9 L1372.0 236.6 L1378.0 228.5 L1384.0 221.1 L1390.0 214.8 L1396.0 209.9 L1402.0 206.5 L1408.0 204.6 L1414.0 204.1 L1420.0 204.8 L1426.0 206.3 L1432.0 208.2 L1438.0 210.0 L1444.0 211.4 L1450.0 211.9 L1456.0 211.1 L1462.0 208.8 L1468.0 204.9 L1474.0 199.3 L1480.0 192.2 L1486.0 183.8 L1492.0 174.5 L1498.0 164.7 L1504.0 154.9 L1510.0 145.5 L1516.0 137.2 L1522.0 130.1 L1528.0 124.8 L1534.0 121.3 L1540.0 119.7 L1546.0 120.1 L1552.0 122.1 L1558.0 125.6 L1564.0 130.0 L1570.0 135.0 L1576.0 140.2 L1582.0 144.9 L1588.0 148.9 L1594.0 151.9 L1600.0 153.5 L1606.0 153.7 L1612.0 152.5 L1618.0 150.2 L1624.0 146.9 L1630.0 143.0 L1636.0 139.0 L1642.0 135.4 L1648.0 132.5 L1654.0 130.9 L1660.0 130.8 L1666.0 132.4 L1672.0 136.0 L1678.0 141.4 L1684.0 148.5 L1690.0 157.0" fill="none" stroke="#ffb454" stroke-width="2.6" stroke-dasharray="1 0" filter="url(#gl)" opacity=".95"/></g>
+<line x1="610" y1="48" x2="610" y2="338" stroke="#7cff9b" stroke-opacity=".5" stroke-width="2"><animate attributeName="x1" values="610;1150" dur="3s" repeatCount="indefinite"/><animate attributeName="x2" values="610;1150" dur="3s" repeatCount="indefinite"/></line>
+</g>
+<rect x="610" y="48" width="540" height="290" rx="10" fill="none" stroke="#1d3a26" stroke-width="2"/>
+<text x="624" y="72" font-size="13" fill="#7cff9b">CH1 beacon</text><text x="730" y="72" font-size="13" fill="#ffb454">CH2 tracker estimate</text><text x="1136" y="72" font-size="13" fill="#4d7a58" text-anchor="end">x-position vs time</text>
+<text x="610" y="378" font-size="14" fill="#4d7a58">STATE</text>
+<text x="680" y="379" font-size="22" font-weight="700" fill="#8be9fd" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.000;0.249;0.250;1" dur="12s" repeatCount="indefinite"/>SEARCH</text>
+<text x="680" y="379" font-size="22" font-weight="700" fill="#f1fa8c" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.249;0.250;0.499;0.500;1" dur="12s" repeatCount="indefinite"/>ACQUIRE</text>
+<text x="680" y="379" font-size="22" font-weight="700" fill="#7cff9b" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.499;0.500;0.749;0.750;1" dur="12s" repeatCount="indefinite"/>TRACK</text>
+<text x="680" y="379" font-size="22" font-weight="700" fill="#ff9d6e" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.749;0.750;0.999;1.000;1" dur="12s" repeatCount="indefinite"/>REACQUIRE</text>
+<circle cx="1126" cy="372" r="6" fill="#7cff9b"><animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/></circle><text x="1110" y="377" font-size="13" fill="#7cff9b" text-anchor="end">LIVE</text>
+</svg>
